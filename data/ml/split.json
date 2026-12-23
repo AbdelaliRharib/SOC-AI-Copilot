@@ -1,0 +1,33 @@
+{
+  "strategy": "dataset",
+  "train": [
+    "psh_lsass_memory_dump_comsvcs",
+    "empire_mimikatz_sam_access",
+    "empire_shell_net_localgroup_administrators",
+    "cmd_seatbelt_group_user",
+    "empire_launcher_vbs",
+    "psh_powershell_httplistener",
+    "empire_persistence_registry_modification_run_keys_standard_user",
+    "cmd_mshta_javascript_getobject_sct",
+    "empire_uac_shellapi_fodhelper",
+    "msf_record_mic"
+  ],
+  "test": [
+    "rdp_interactive_taskmanager_lsass_dump",
+    "cmd_wevtutil_modify_security_eventlog_path",
+    "covenant_dcom_registerxll",
+    "empire_smbexec_dcerpc_smb_svcctl",
+    "covenant_psremoting_command",
+    "schtask_create",
+    "nextron_win2022_evtx"
+  ],
+  "excluded_demo_scenarios": [
+    "benign_background",
+    "incident_mimikatz",
+    "incident_psexec"
+  ],
+  "excluded_demo_datasets": [
+    "empire_mimikatz_logonpasswords",
+    "empire_psexec_dcerpc_tcp_svcctl"
+  ]
+}

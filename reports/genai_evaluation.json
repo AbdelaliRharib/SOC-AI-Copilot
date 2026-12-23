@@ -1,0 +1,91 @@
+{
+  "retrained": false,
+  "ml_frozen": true,
+  "triage_method": "random_forest",
+  "model_load": {
+    "via": "api",
+    "sha256": {
+      "random_forest.joblib": "5E4EF376E1475101DD2EFAAFEE5A1140503BCF3DF72B101C3654B84665FF9D8B",
+      "xgboost.joblib": "D25EC56F3AF5C21AA4D4460779C5C856A104359A23C076CC9D960D4DE8C36374",
+      "labels.csv": "C8740C416DE1D7DB6F4DE498B6AF1D3BE9E1194850162FA5D48D20220AD9FBBE",
+      "split.json": "96E5816CA6770B14CF1C09ABC99DD6690A2379F825EB22D10F3E546F3C468BDE"
+    },
+    "health": {
+      "status": "ok",
+      "service": "SOC-AI Copilot",
+      "ollama": {
+        "available": true,
+        "url": "http://127.0.0.1:11434",
+        "model": "llama3.2",
+        "embed_model": "nomic-embed-text",
+        "models": [
+          "nomic-embed-text:latest",
+          "llama3.2:latest"
+        ],
+        "detail": "Ollama est prêt."
+      },
+      "ml": {
+        "frozen": true,
+        "sha256": {
+          "random_forest.joblib": "5E4EF376E1475101DD2EFAAFEE5A1140503BCF3DF72B101C3654B84665FF9D8B",
+          "xgboost.joblib": "D25EC56F3AF5C21AA4D4460779C5C856A104359A23C076CC9D960D4DE8C36374",
+          "labels.csv": "C8740C416DE1D7DB6F4DE498B6AF1D3BE9E1194850162FA5D48D20220AD9FBBE",
+          "split.json": "96E5816CA6770B14CF1C09ABC99DD6690A2379F825EB22D10F3E546F3C468BDE"
+        },
+        "ok": true,
+        "detail": ""
+      }
+    }
+  },
+  "sha256_after": {
+    "random_forest.joblib": "5E4EF376E1475101DD2EFAAFEE5A1140503BCF3DF72B101C3654B84665FF9D8B",
+    "xgboost.joblib": "D25EC56F3AF5C21AA4D4460779C5C856A104359A23C076CC9D960D4DE8C36374",
+    "labels.csv": "C8740C416DE1D7DB6F4DE498B6AF1D3BE9E1194850162FA5D48D20220AD9FBBE",
+    "split.json": "96E5816CA6770B14CF1C09ABC99DD6690A2379F825EB22D10F3E546F3C468BDE"
+  },
+  "scenarios": [
+    {
+      "scenario_id": "incident_mimikatz",
+      "title": "Vol d'identifiants LSASS (Mimikatz)",
+      "run_id": "c8c5b8eba16e",
+      "triage_method": "random_forest",
+      "verdict": "incident_probable",
+      "latency_ms": 32754.66,
+      "n_events": 1200,
+      "n_alerts": 6,
+      "n_phrases": 21,
+      "csv": "C:\\Users\\Ali\\Desktop\\SOC-AI Copilot\\reports\\genai\\incident_mimikatz_phrases.csv",
+      "used_llm": true,
+      "summary": "Voici un résumé des événements observés :\n\n**Contexte**\n\n* Un événement de sécurité a été détecté sur un hôte nommé \"wec.internal.cloudapp.net\".\n* L'événement est lié à un vol d'identifiants LSASS (Mimikatz) et a été classifié comme critique.\n\n**Événements clés**\n\n* 1200 événements ont été détectés, dont 3 catégories principales :\n + 6 événements de PowerShell encodé ou obfusqué (ALT-00001, ALT-00002, ALT-00003) avec des preuves liées à des techniques de cryptage et d'obfuscation de code.\n + 3 événements d'accès suspect au processus LSASS (ALT-00004, ALT-00005, ALT-00006) avec des preuves liées à des accès non autorisés au processus LSASS.\n + 1 événement de processus argument spoofé (ALT-00006) avec une preuve liée à une technique de spoofage de processus.\n\n**Techniques utilisées**\n\n* T1059.001 : PowerShell\n* T1027.010 : Command Obfuscation\n* T1546.013 : PowerShell Profile\n* T1564.010 : Process Argument Spoofing\n\n**Chronologie**\n\n* Les événements ont été détectés entre le 7 août 2020 et le 14:32:28+00:00.\n* Les événements les plus récents ont été détectés à 14:32:48+00:00.\n\n**Extraits d'événements**\n\n* Les extraits d'événements (E-...) contiennent des informations sur les événements détectés, mais ne fournissent pas de détails supplémentaires sur les événements.\n\nEn résumé, un événement de sécurité a été détecté sur un hôte nommé \"wec.internal.cloudapp.net\", lié à un vol d'identifiants LSASS (Mimikatz) et à des techniques de cryptage et d'obfuscation de code. Les événements détectés sont liés à des accès non autorisés au processus LSASS et à des spoofages de processus."
+    },
+    {
+      "scenario_id": "incident_psexec",
+      "title": "Mouvement latéral PsExec",
+      "run_id": "9cd27a8fc7af",
+      "triage_method": "random_forest",
+      "verdict": "incident_probable",
+      "latency_ms": 20235.53,
+      "n_events": 1200,
+      "n_alerts": 9,
+      "n_phrases": 22,
+      "csv": "C:\\Users\\Ali\\Desktop\\SOC-AI Copilot\\reports\\genai\\incident_psexec_phrases.csv",
+      "used_llm": true,
+      "summary": "Voici un résumé des événements observés :\n\n**Contexte**\n\nUn mouvement latéral PsExec a été détecté sur le système hôte `wec.internal.cloudapp.net`. Les alertes indiquent que des commandes PowerShell ont été exécutées avec des encodages ou des obfuscations, ce qui suggère une tentative de dissimuler les activités malveillantes.\n\n**Événements clés**\n\n* 1200 événements ont été détectés, dont 6 alertes critiques et 1 haute.\n* Les alertes critiques indiquent que des commandes PowerShell ont été exécutées avec des encodages ou des obfuscations, notamment :\n + E-incident_psexec-000023, E-incident_psexec-000025, E-incident_psexec-000027, E-incident_psexec-000028, E-incident_psexec-000030, E-incident_psexec-000031, E-incident_psexec-000033, E-incident_psexec-000089, E-incident_psexec-000091, E-incident_psexec-000092, E-incident_psexec-000095, E-incident_psexec-000096, E-incident_psexec-000098, E-incident_psexec-000100\n* L'alerte haute indique que des services distants ont été créés ou exécutés, notamment :\n + E-incident_psexec-001152, E-incident_psexec-001188, E-incident_psexec-001193\n* Des accès suspects au processus LSASS ont été détectés, notamment :\n + E-incident_psexec-001194, E-incident_psexec-001195, E-incident_psexec-001196, E-incident_psexec-001197, E-incident_psexec-001198, E-incident_psexec-001199, E-incident_psexec-001200\n\n**Techniques utilisées**\n\nLes techniques utilisées incluent :\n\n* T1059.001 PowerShell\n* T1027.010 Command Obfuscation\n* T1059.009 Cloud API\n* T1036.011 Overwrite Process Arguments\n* T1546.013 PowerShell Profile\n\n**Conclusion**\n\nLe résumé des événements suggère que des activités malveillantes ont été détectées sur le système hôte `wec.internal.cloudapp.net`, notamment des commandes PowerShell encodées ou obfusquées, des services distants créés ou exécutés et des accès suspects au processus LSASS. Il est recommandé de prendre des mesures pour investiguer et éliminer les activités malveillantes."
+    },
+    {
+      "scenario_id": "benign_background",
+      "title": "Activité Windows de fond (contrôle négatif)",
+      "run_id": "6b8b1e0d3a90",
+      "triage_method": "random_forest",
+      "verdict": "activite_benigne",
+      "latency_ms": 11983.38,
+      "n_events": 250,
+      "n_alerts": 0,
+      "n_phrases": 17,
+      "csv": "C:\\Users\\Ali\\Desktop\\SOC-AI Copilot\\reports\\genai\\benign_background_phrases.csv",
+      "used_llm": true,
+      "summary": "Résumé d'incident :\n\n**Contexte** : Activité Windows de fond (contrôle négatif)\n\n**Nombre d'événements** : 250\n\n**Alertes** :\n\n* Techniques utilisées : E-benign_background-000001 à E-benign_background-000020\n\n**Chronologie** :\n\nLes événements se sont déroulés de manière répétitive entre 14h32 et 14h32, avec une fréquence de 1 événement par seconde. Les événements sont liés à des événements de contrôle négatif Windows, qui sont généralement considérés comme innocents.\n\n**Analyse** :\n\nLes événements sont liés à des événements de contrôle négatif Windows, qui sont des événements de système qui ne contiennent pas de données sensibles. Ces événements sont généralement utilisés pour gérer les tâches de système, telles que la mise à jour des fichiers ou la gestion des ressources système.\n\nLes événements E-benign_background-000001 à E-benign_background-000020 sont des événements de contrôle négatif qui se sont déroulés de manière répétitive entre 14h32 et 14h32. Ces événements ne contiennent pas de données sensibles et ne constituent pas une menace pour la sécurité de l'organisation.\n\n**Conclusion** :\n\nLes événements observés ne constituent pas une menace pour la sécurité de l'organisation. Les événements de contrôle négatif Windows sont généralement innocents et ne nécessitent pas d'attention spéciale. Cependant, il est important de surveiller les activités système pour détecter tout événement suspect ou anormal."
+    }
+  ],
+  "annotation": "Colonne soutenue vide: à remplir manuellement (oui/non)."
+}

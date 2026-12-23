@@ -1,0 +1,352 @@
+{
+  "evaluation": "avant_correction",
+  "annotation_source": "colonne soutenue des CSV d origine, non modifiee",
+  "formule": "phrases soutenues / (1 + 0), en excluant NA",
+  "scenarios": [
+    {
+      "scenario_id": "incident_mimikatz",
+      "csv": "reports\\genai\\incident_mimikatz_phrases.csv",
+      "sha256_csv": "84B7868E88B4653440DA5183DEEC1FBE37C00F2914A4D2E6AB2DE038A04AB358",
+      "n_phrases": 21,
+      "n_1": 2,
+      "n_0": 13,
+      "n_NA": 6,
+      "phrases_scorees": 15,
+      "taux_soutien": 0.13333333333333333,
+      "formule": "phrases soutenues / (1 + 0), NA exclus",
+      "contient_au_moins_un_0": true,
+      "valeurs": [
+        {
+          "phrase_id": "P-001",
+          "soutenue": "NA",
+          "phrase": "Voici un résumé des événements observés :"
+        },
+        {
+          "phrase_id": "P-002",
+          "soutenue": "NA",
+          "phrase": "Contexte"
+        },
+        {
+          "phrase_id": "P-003",
+          "soutenue": "0",
+          "phrase": "Un événement de sécurité a été détecté sur un hôte nommé \"wec.internal.cloudapp.net\"."
+        },
+        {
+          "phrase_id": "P-004",
+          "soutenue": "0",
+          "phrase": "L'événement est lié à un vol d'identifiants LSASS (Mimikatz) et a été classifié comme critique."
+        },
+        {
+          "phrase_id": "P-005",
+          "soutenue": "NA",
+          "phrase": "Événements clés"
+        },
+        {
+          "phrase_id": "P-006",
+          "soutenue": "0",
+          "phrase": "1200 événements ont été détectés, dont 3 catégories principales :"
+        },
+        {
+          "phrase_id": "P-007",
+          "soutenue": "0",
+          "phrase": "6 événements de PowerShell encodé ou obfusqué (ALT-00001, ALT-00002, ALT-00003) avec des preuves liées à des techniques de cryptage et d'obfuscation de code."
+        },
+        {
+          "phrase_id": "P-008",
+          "soutenue": "0",
+          "phrase": "3 événements d'accès suspect au processus LSASS (ALT-00004, ALT-00005, ALT-00006) avec des preuves liées à des accès non autorisés au processus LSASS."
+        },
+        {
+          "phrase_id": "P-009",
+          "soutenue": "0",
+          "phrase": "1 événement de processus argument spoofé (ALT-00006) avec une preuve liée à une technique de spoofage de processus."
+        },
+        {
+          "phrase_id": "P-010",
+          "soutenue": "NA",
+          "phrase": "Techniques utilisées"
+        },
+        {
+          "phrase_id": "P-011",
+          "soutenue": "1",
+          "phrase": "T1059.001 : PowerShell"
+        },
+        {
+          "phrase_id": "P-012",
+          "soutenue": "1",
+          "phrase": "T1027.010 : Command Obfuscation"
+        },
+        {
+          "phrase_id": "P-013",
+          "soutenue": "0",
+          "phrase": "T1546.013 : PowerShell Profile"
+        },
+        {
+          "phrase_id": "P-014",
+          "soutenue": "0",
+          "phrase": "T1564.010 : Process Argument Spoofing"
+        },
+        {
+          "phrase_id": "P-015",
+          "soutenue": "NA",
+          "phrase": "Chronologie"
+        },
+        {
+          "phrase_id": "P-016",
+          "soutenue": "0",
+          "phrase": "Les événements ont été détectés entre le 7 août 2020 et le 14:32:28+00:00."
+        },
+        {
+          "phrase_id": "P-017",
+          "soutenue": "0",
+          "phrase": "Les événements les plus récents ont été détectés à 14:32:48+00:00."
+        },
+        {
+          "phrase_id": "P-018",
+          "soutenue": "NA",
+          "phrase": "Extraits d'événements"
+        },
+        {
+          "phrase_id": "P-019",
+          "soutenue": "0",
+          "phrase": "Les extraits d'événements (E-...) contiennent des informations sur les événements détectés, mais ne fournissent pas de détails supplémentaires sur les événements."
+        },
+        {
+          "phrase_id": "P-020",
+          "soutenue": "0",
+          "phrase": "En résumé, un événement de sécurité a été détecté sur un hôte nommé \"wec.internal.cloudapp.net\", lié à un vol d'identifiants LSASS (Mimikatz) et à des techniques de cryptage et d'obfuscation de code."
+        },
+        {
+          "phrase_id": "P-021",
+          "soutenue": "0",
+          "phrase": "Les événements détectés sont liés à des accès non autorisés au processus LSASS et à des spoofages de processus."
+        }
+      ]
+    },
+    {
+      "scenario_id": "incident_psexec",
+      "csv": "reports\\genai\\incident_psexec_phrases.csv",
+      "sha256_csv": "8F2799A29B2EBA7F9213457E38211B7AF6F4FE09F6CADF2864E03BE48E24F060",
+      "n_phrases": 22,
+      "n_1": 5,
+      "n_0": 10,
+      "n_NA": 7,
+      "phrases_scorees": 15,
+      "taux_soutien": 0.3333333333333333,
+      "formule": "phrases soutenues / (1 + 0), NA exclus",
+      "contient_au_moins_un_0": true,
+      "valeurs": [
+        {
+          "phrase_id": "P-001",
+          "soutenue": "NA",
+          "phrase": "Voici un résumé des événements observés :"
+        },
+        {
+          "phrase_id": "P-002",
+          "soutenue": "NA",
+          "phrase": "Contexte"
+        },
+        {
+          "phrase_id": "P-003",
+          "soutenue": "0",
+          "phrase": "Un mouvement latéral PsExec a été détecté sur le système hôte `wec.internal.cloudapp.net`."
+        },
+        {
+          "phrase_id": "P-004",
+          "soutenue": "0",
+          "phrase": "Les alertes indiquent que des commandes PowerShell ont été exécutées avec des encodages ou des obfuscations, ce qui suggère une tentative de dissimuler les activités malveillantes."
+        },
+        {
+          "phrase_id": "P-005",
+          "soutenue": "NA",
+          "phrase": "Événements clés"
+        },
+        {
+          "phrase_id": "P-006",
+          "soutenue": "0",
+          "phrase": "1200 événements ont été détectés, dont 6 alertes critiques et 1 haute."
+        },
+        {
+          "phrase_id": "P-007",
+          "soutenue": "0",
+          "phrase": "Les alertes critiques indiquent que des commandes PowerShell ont été exécutées avec des encodages ou des obfuscations, notamment :"
+        },
+        {
+          "phrase_id": "P-008",
+          "soutenue": "1",
+          "phrase": "E-incident_psexec-000023, E-incident_psexec-000025, E-incident_psexec-000027, E-incident_psexec-000028, E-incident_psexec-000030, E-incident_psexec-000031, E-incident_psexec-000033, E-incident_psexec-000089, E-incident_psexec-000091, E-incident_psexec-000092, E-incident_psexec-000095, E-incident_psexec-000096, E-incident_psexec-000098, E-incident_psexec-000100"
+        },
+        {
+          "phrase_id": "P-009",
+          "soutenue": "0",
+          "phrase": "L'alerte haute indique que des services distants ont été créés ou exécutés, notamment :"
+        },
+        {
+          "phrase_id": "P-010",
+          "soutenue": "1",
+          "phrase": "E-incident_psexec-001152, E-incident_psexec-001188, E-incident_psexec-001193"
+        },
+        {
+          "phrase_id": "P-011",
+          "soutenue": "0",
+          "phrase": "Des accès suspects au processus LSASS ont été détectés, notamment :"
+        },
+        {
+          "phrase_id": "P-012",
+          "soutenue": "1",
+          "phrase": "E-incident_psexec-001194, E-incident_psexec-001195, E-incident_psexec-001196, E-incident_psexec-001197, E-incident_psexec-001198, E-incident_psexec-001199, E-incident_psexec-001200"
+        },
+        {
+          "phrase_id": "P-013",
+          "soutenue": "NA",
+          "phrase": "Techniques utilisées"
+        },
+        {
+          "phrase_id": "P-014",
+          "soutenue": "NA",
+          "phrase": "Les techniques utilisées incluent :"
+        },
+        {
+          "phrase_id": "P-015",
+          "soutenue": "1",
+          "phrase": "T1059.001 PowerShell"
+        },
+        {
+          "phrase_id": "P-016",
+          "soutenue": "1",
+          "phrase": "T1027.010 Command Obfuscation"
+        },
+        {
+          "phrase_id": "P-017",
+          "soutenue": "0",
+          "phrase": "T1059.009 Cloud API"
+        },
+        {
+          "phrase_id": "P-018",
+          "soutenue": "0",
+          "phrase": "T1036.011 Overwrite Process Arguments"
+        },
+        {
+          "phrase_id": "P-019",
+          "soutenue": "0",
+          "phrase": "T1546.013 PowerShell Profile"
+        },
+        {
+          "phrase_id": "P-020",
+          "soutenue": "NA",
+          "phrase": "Conclusion"
+        },
+        {
+          "phrase_id": "P-021",
+          "soutenue": "0",
+          "phrase": "Le résumé des événements suggère que des activités malveillantes ont été détectées sur le système hôte `wec.internal.cloudapp.net`, notamment des commandes PowerShell encodées ou obfusquées, des services distants créés ou exécutés et des accès suspects au processus LSASS."
+        },
+        {
+          "phrase_id": "P-022",
+          "soutenue": "NA",
+          "phrase": "Il est recommandé de prendre des mesures pour investiguer et éliminer les activités malveillantes."
+        }
+      ]
+    },
+    {
+      "scenario_id": "benign_background",
+      "csv": "reports\\genai\\benign_background_phrases.csv",
+      "sha256_csv": "28BC86949073633F51B08F4766E55F6F59F5628C0B06BFD4FBDA246DD3553E8F",
+      "n_phrases": 17,
+      "n_1": 0,
+      "n_0": 11,
+      "n_NA": 6,
+      "phrases_scorees": 11,
+      "taux_soutien": 0.0,
+      "formule": "phrases soutenues / (1 + 0), NA exclus",
+      "contient_au_moins_un_0": true,
+      "valeurs": [
+        {
+          "phrase_id": "P-001",
+          "soutenue": "NA",
+          "phrase": "Résumé d'incident :"
+        },
+        {
+          "phrase_id": "P-002",
+          "soutenue": "0",
+          "phrase": "Contexte : Activité Windows de fond (contrôle négatif)"
+        },
+        {
+          "phrase_id": "P-003",
+          "soutenue": "0",
+          "phrase": "Nombre d'événements : 250"
+        },
+        {
+          "phrase_id": "P-004",
+          "soutenue": "NA",
+          "phrase": "Alertes :"
+        },
+        {
+          "phrase_id": "P-005",
+          "soutenue": "0",
+          "phrase": "Techniques utilisées : E-benign_background-000001 à E-benign_background-000020"
+        },
+        {
+          "phrase_id": "P-006",
+          "soutenue": "NA",
+          "phrase": "Chronologie :"
+        },
+        {
+          "phrase_id": "P-007",
+          "soutenue": "0",
+          "phrase": "Les événements se sont déroulés de manière répétitive entre 14h32 et 14h32, avec une fréquence de 1 événement par seconde."
+        },
+        {
+          "phrase_id": "P-008",
+          "soutenue": "0",
+          "phrase": "Les événements sont liés à des événements de contrôle négatif Windows, qui sont généralement considérés comme innocents."
+        },
+        {
+          "phrase_id": "P-009",
+          "soutenue": "NA",
+          "phrase": "Analyse :"
+        },
+        {
+          "phrase_id": "P-010",
+          "soutenue": "0",
+          "phrase": "Les événements sont liés à des événements de contrôle négatif Windows, qui sont des événements de système qui ne contiennent pas de données sensibles."
+        },
+        {
+          "phrase_id": "P-011",
+          "soutenue": "0",
+          "phrase": "Ces événements sont généralement utilisés pour gérer les tâches de système, telles que la mise à jour des fichiers ou la gestion des ressources système."
+        },
+        {
+          "phrase_id": "P-012",
+          "soutenue": "0",
+          "phrase": "Les événements E-benign_background-000001 à E-benign_background-000020 sont des événements de contrôle négatif qui se sont déroulés de manière répétitive entre 14h32 et 14h32."
+        },
+        {
+          "phrase_id": "P-013",
+          "soutenue": "0",
+          "phrase": "Ces événements ne contiennent pas de données sensibles et ne constituent pas une menace pour la sécurité de l'organisation."
+        },
+        {
+          "phrase_id": "P-014",
+          "soutenue": "NA",
+          "phrase": "Conclusion :"
+        },
+        {
+          "phrase_id": "P-015",
+          "soutenue": "0",
+          "phrase": "Les événements observés ne constituent pas une menace pour la sécurité de l'organisation."
+        },
+        {
+          "phrase_id": "P-016",
+          "soutenue": "0",
+          "phrase": "Les événements de contrôle négatif Windows sont généralement innocents et ne nécessitent pas d'attention spéciale."
+        },
+        {
+          "phrase_id": "P-017",
+          "soutenue": "NA",
+          "phrase": "Cependant, il est important de surveiller les activités système pour détecter tout événement suspect ou anormal."
+        }
+      ]
+    }
+  ]
+}

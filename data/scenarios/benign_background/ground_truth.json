@@ -1,0 +1,11 @@
+{
+  "scenario_id": "benign_background",
+  "title": "Activité Windows de fond (contrôle négatif)",
+  "kind": "benign",
+  "expected_techniques": [],
+  "expected_min_priority": "info",
+  "n_events": 250,
+  "source_url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/empire_mimikatz_logonpasswords.zip",
+  "construction": "Fenêtre d'événements de fond extraite d'une capture OTRF, avant les indicateurs d'attaque. Le dépôt OTRF actuel n'expose pas de dossier benign dédié.",
+  "label_incident": 0
+}

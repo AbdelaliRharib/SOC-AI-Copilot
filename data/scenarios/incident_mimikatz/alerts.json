@@ -1,0 +1,200 @@
+[
+  {
+    "alert_id": "ALT-00001",
+    "timestamp": "2020-08-07T14:32:28.365000+00:00",
+    "title": "PowerShell encodé ou obfusqué",
+    "severity": "haute",
+    "host": "wec.internal.cloudapp.net",
+    "user": null,
+    "source": "R-ENCPS",
+    "raw": {
+      "rule_id": "R-ENCPS",
+      "event_id": 800,
+      "process": null,
+      "command_line": null,
+      "target_image": null
+    },
+    "evidence_event_uids": [
+      "E-000014",
+      "E-000015",
+      "E-000016",
+      "E-000017",
+      "E-000018",
+      "E-000019",
+      "E-000020",
+      "E-000022",
+      "E-000024",
+      "E-000033",
+      "E-000034",
+      "E-000055",
+      "E-000056",
+      "E-000057",
+      "E-000058",
+      "E-000059",
+      "E-000060",
+      "E-000061",
+      "E-000062",
+      "E-000063",
+      "E-000067",
+      "E-000068"
+    ],
+    "description": "PowerShell encodé ou obfusqué | hôte=wec.internal.cloudapp.net | EventID=800"
+  },
+  {
+    "alert_id": "ALT-00002",
+    "timestamp": "2020-08-07T14:32:36.408000+00:00",
+    "title": "PowerShell encodé ou obfusqué",
+    "severity": "haute",
+    "host": "wec.internal.cloudapp.net",
+    "user": null,
+    "source": "R-ENCPS",
+    "raw": {
+      "rule_id": "R-ENCPS",
+      "event_id": 800,
+      "process": null,
+      "command_line": null,
+      "target_image": null
+    },
+    "evidence_event_uids": [
+      "E-000070",
+      "E-000073",
+      "E-000074",
+      "E-000097",
+      "E-000101"
+    ],
+    "description": "PowerShell encodé ou obfusqué | hôte=wec.internal.cloudapp.net | EventID=800"
+  },
+  {
+    "alert_id": "ALT-00003",
+    "timestamp": "2020-08-07T14:32:46.498000+00:00",
+    "title": "PowerShell encodé ou obfusqué",
+    "severity": "haute",
+    "host": "wec.internal.cloudapp.net",
+    "user": null,
+    "source": "R-ENCPS",
+    "raw": {
+      "rule_id": "R-ENCPS",
+      "event_id": 800,
+      "process": null,
+      "command_line": null,
+      "target_image": null
+    },
+    "evidence_event_uids": [
+      "E-000128",
+      "E-000129",
+      "E-000130",
+      "E-000131",
+      "E-000132",
+      "E-000133",
+      "E-000134",
+      "E-000135",
+      "E-000136",
+      "E-000137",
+      "E-000138",
+      "E-000139",
+      "E-000140",
+      "E-000141",
+      "E-000142",
+      "E-000143",
+      "E-000144",
+      "E-000145",
+      "E-000146",
+      "E-000147",
+      "E-000148",
+      "E-000149",
+      "E-000150",
+      "E-000151",
+      "E-000152",
+      "E-000153",
+      "E-000154",
+      "E-000155",
+      "E-000156",
+      "E-000157",
+      "E-000158",
+      "E-000159",
+      "E-000160",
+      "E-000161",
+      "E-000162",
+      "E-000163",
+      "E-000164",
+      "E-000165",
+      "E-000166",
+      "E-000167",
+      "E-000168",
+      "E-000169",
+      "E-000170",
+      "E-000171",
+      "E-000172",
+      "E-000173",
+      "E-000174",
+      "E-000175",
+      "E-000176",
+      "E-000177",
+      "E-000178",
+      "E-000179",
+      "E-000180"
+    ],
+    "description": "PowerShell encodé ou obfusqué | hôte=wec.internal.cloudapp.net | EventID=800"
+  },
+  {
+    "alert_id": "ALT-00004",
+    "timestamp": "2020-08-07T14:32:48.988000+00:00",
+    "title": "Accès suspect au processus LSASS",
+    "severity": "critique",
+    "host": "wec.internal.cloudapp.net",
+    "user": "SYSTEM",
+    "source": "R-LSASS",
+    "raw": {
+      "rule_id": "R-LSASS",
+      "event_id": 10,
+      "process": "C:\\windows\\system32\\svchost.exe",
+      "command_line": null,
+      "target_image": "C:\\windows\\system32\\lsass.exe"
+    },
+    "evidence_event_uids": [
+      "E-000393",
+      "E-000395"
+    ],
+    "description": "Accès suspect au processus LSASS | hôte=wec.internal.cloudapp.net | EventID=10 | processus=C:\\windows\\system32\\svchost.exe | cible=C:\\windows\\system32\\lsass.exe"
+  },
+  {
+    "alert_id": "ALT-00005",
+    "timestamp": "2020-08-07T14:32:57.589000+00:00",
+    "title": "Accès suspect au processus LSASS",
+    "severity": "critique",
+    "host": "wec.internal.cloudapp.net",
+    "user": "SYSTEM",
+    "source": "R-LSASS",
+    "raw": {
+      "rule_id": "R-LSASS",
+      "event_id": 10,
+      "process": "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "command_line": null,
+      "target_image": "C:\\windows\\system32\\lsass.exe"
+    },
+    "evidence_event_uids": [
+      "E-000438"
+    ],
+    "description": "Accès suspect au processus LSASS | hôte=wec.internal.cloudapp.net | EventID=10 | processus=C:\\windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe | cible=C:\\windows\\system32\\lsass.exe"
+  },
+  {
+    "alert_id": "ALT-00006",
+    "timestamp": "2020-08-07T14:33:45.279000+00:00",
+    "title": "Accès suspect au processus LSASS",
+    "severity": "critique",
+    "host": "wec.internal.cloudapp.net",
+    "user": "SYSTEM",
+    "source": "R-LSASS",
+    "raw": {
+      "rule_id": "R-LSASS",
+      "event_id": 10,
+      "process": "C:\\windows\\system32\\svchost.exe",
+      "command_line": null,
+      "target_image": "C:\\windows\\system32\\lsass.exe"
+    },
+    "evidence_event_uids": [
+      "E-000872"
+    ],
+    "description": "Accès suspect au processus LSASS | hôte=wec.internal.cloudapp.net | EventID=10 | processus=C:\\windows\\system32\\svchost.exe | cible=C:\\windows\\system32\\lsass.exe"
+  }
+]

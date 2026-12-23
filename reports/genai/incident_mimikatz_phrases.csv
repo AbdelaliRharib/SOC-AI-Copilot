@@ -1,0 +1,22 @@
+﻿scenario_id,run_id,phrase_id,phrase,citations,texte_preuves,soutenue
+incident_mimikatz,c8c5b8eba16e,P-001,Voici un résumé des événements observés :,,,NA
+incident_mimikatz,c8c5b8eba16e,P-002,Contexte,,,NA
+incident_mimikatz,c8c5b8eba16e,P-003,"Un événement de sécurité a été détecté sur un hôte nommé ""wec.internal.cloudapp.net"".",,,0
+incident_mimikatz,c8c5b8eba16e,P-004,L'événement est lié à un vol d'identifiants LSASS (Mimikatz) et a été classifié comme critique.,,,0
+incident_mimikatz,c8c5b8eba16e,P-005,Événements clés,,,NA
+incident_mimikatz,c8c5b8eba16e,P-006,"1200 événements ont été détectés, dont 3 catégories principales :",,,0
+incident_mimikatz,c8c5b8eba16e,P-007,"6 événements de PowerShell encodé ou obfusqué (ALT-00001, ALT-00002, ALT-00003) avec des preuves liées à des techniques de cryptage et d'obfuscation de code.",,,0
+incident_mimikatz,c8c5b8eba16e,P-008,"3 événements d'accès suspect au processus LSASS (ALT-00004, ALT-00005, ALT-00006) avec des preuves liées à des accès non autorisés au processus LSASS.",,,0
+incident_mimikatz,c8c5b8eba16e,P-009,1 événement de processus argument spoofé (ALT-00006) avec une preuve liée à une technique de spoofage de processus.,,,0
+incident_mimikatz,c8c5b8eba16e,P-010,Techniques utilisées,,,NA
+incident_mimikatz,c8c5b8eba16e,P-011,T1059.001 : PowerShell,T1059.001,T1059.001 PowerShell,1
+incident_mimikatz,c8c5b8eba16e,P-012,T1027.010 : Command Obfuscation,T1027.010,T1027.010 Command Obfuscation,1
+incident_mimikatz,c8c5b8eba16e,P-013,T1546.013 : PowerShell Profile,T1546.013,T1546.013 PowerShell Profile,0
+incident_mimikatz,c8c5b8eba16e,P-014,T1564.010 : Process Argument Spoofing,T1564.010,T1564.010 Process Argument Spoofing,0
+incident_mimikatz,c8c5b8eba16e,P-015,Chronologie,,,NA
+incident_mimikatz,c8c5b8eba16e,P-016,Les événements ont été détectés entre le 7 août 2020 et le 14:32:28+00:00.,,,0
+incident_mimikatz,c8c5b8eba16e,P-017,Les événements les plus récents ont été détectés à 14:32:48+00:00.,,,0
+incident_mimikatz,c8c5b8eba16e,P-018,Extraits d'événements,,,NA
+incident_mimikatz,c8c5b8eba16e,P-019,"Les extraits d'événements (E-...) contiennent des informations sur les événements détectés, mais ne fournissent pas de détails supplémentaires sur les événements.",,,0
+incident_mimikatz,c8c5b8eba16e,P-020,"En résumé, un événement de sécurité a été détecté sur un hôte nommé ""wec.internal.cloudapp.net"", lié à un vol d'identifiants LSASS (Mimikatz) et à des techniques de cryptage et d'obfuscation de code.",,,0
+incident_mimikatz,c8c5b8eba16e,P-021,Les événements détectés sont liés à des accès non autorisés au processus LSASS et à des spoofages de processus.,,,0

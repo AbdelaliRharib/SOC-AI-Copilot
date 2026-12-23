@@ -1,0 +1,3654 @@
+timestamp,host,user,event_id,channel,process,parent_process,command_line,target_image,source_ip,dest_ip,message
+2020-08-07T14:32:25.358000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:22.692
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-5a6a-5f2b-a900-000000000400}
+TargetProcessId: 3052
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+e575|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:25.359000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:22.692
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-5a6a-5f2b-a900-000000000400}
+TargetProcessId: 3052
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+ebf0|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:25.359000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:22.692
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-5a6a-5f2b-a900-000000000400}
+TargetProcessId: 3052
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+ea4e|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:25.359000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:22.822
+ProcessGuid: {297bc33e-65d0-5f2d-8207-000000000400}
+ProcessId: 1648
+Image: C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe
+TargetObject: HKU\S-1-5-21-1363495622-3806888128-621328882-1104\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Connections"
+2020-08-07T14:32:25.359000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		1648
+	Application Name:	\device\harddiskvolume2\windows\system32\windowspowershell\v1.0\powershell.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		65372
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:25.359000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,172.18.39.5,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		1648
+	Application Name:	\device\harddiskvolume2\windows\system32\windowspowershell\v1.0\powershell.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		172.18.39.5
+	Source Port:		65372
+	Destination Address:	10.10.10.5
+	Destination Port:		80
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	69420
+	Layer Name:		Connect
+	Layer Run-Time ID:	48"
+2020-08-07T14:32:26.361000+00:00,wec.internal.cloudapp.net,THESHIRE\pgustavo,3,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,172.18.39.5,10.10.10.5,"Network connection detected:
+RuleName: -
+UtcTime: 2020-08-07 14:32:22.751
+ProcessGuid: {297bc33e-65d0-5f2d-8207-000000000400}
+ProcessId: 1648
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+User: THESHIRE\pgustavo
+Protocol: tcp
+Initiated: true
+SourceIsIpv6: false
+SourceIp: 172.18.39.5
+SourceHostname: -
+SourcePort: 65372
+SourcePortName: -
+DestinationIsIpv6: false
+DestinationIp: 10.10.10.5
+DestinationHostname: -
+DestinationPort: 80
+DestinationPortName: -"
+2020-08-07T14:32:27.361000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62596
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:27.362000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\System32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:24.960
+ProcessGuid: {49a15388-5ccf-5f2b-5502-000000000400}
+ProcessId: 3120
+Image: C:\windows\System32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Internet Settings\Connections"
+2020-08-07T14:32:28.364000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,172.18.39.5,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		3472
+	Application Name:	\device\harddiskvolume2\packages\plugins\microsoft.azure.networkwatcher.networkwatcheragentwindows\1.4.1587.1\networkwatcheragent\networkwatcheragent.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		172.18.39.5
+	Source Port:		52810
+	Destination Address:	169.254.169.254
+	Destination Port:		80
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	69424
+	Layer Name:		Connect
+	Layer Run-Time ID:	48"
+2020-08-07T14:32:28.364000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,172.18.39.5,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		3472
+	Application Name:	\device\harddiskvolume2\packages\plugins\microsoft.azure.networkwatcher.networkwatcheragentwindows\1.4.1587.1\networkwatcheragent\networkwatcheragent.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		172.18.39.5
+	Source Port:		52810
+	Destination Address:	169.254.169.254
+	Destination Port:		80
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	69424
+	Layer Name:		Connect
+	Layer Run-Time ID:	48"
+2020-08-07T14:32:28.364000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,172.18.39.6,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		3548
+	Application Name:	\device\harddiskvolume2\packages\plugins\microsoft.azure.networkwatcher.networkwatcheragentwindows\1.4.1587.1\networkwatcheragent\networkwatcheragent.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		172.18.39.6
+	Source Port:		50110
+	Destination Address:	169.254.169.254
+	Destination Port:		80
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	69426
+	Layer Name:		Connect
+	Layer Run-Time ID:	48"
+2020-08-07T14:32:28.364000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,172.18.39.6,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		3548
+	Application Name:	\device\harddiskvolume2\packages\plugins\microsoft.azure.networkwatcher.networkwatcheragentwindows\1.4.1587.1\networkwatcheragent\networkwatcheragent.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		172.18.39.6
+	Source Port:		50110
+	Destination Address:	169.254.169.254
+	Destination Port:		80
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	69426
+	Layer Name:		Connect
+	Layer Run-Time ID:	48"
+2020-08-07T14:32:28.368000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,::,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3532
+	Application Name:	\device\harddiskvolume2\windows\adws\microsoft.activedirectory.webservices.exe
+
+Network Information:
+	Source Address:		::
+	Source Port:		54212
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	38"
+2020-08-07T14:32:28.369000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,::1,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		3532
+	Application Name:	\device\harddiskvolume2\windows\adws\microsoft.activedirectory.webservices.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		::1
+	Source Port:		54212
+	Destination Address:	::1
+	Destination Port:		389
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	65853
+	Layer Name:		Connect
+	Layer Run-Time ID:	50"
+2020-08-07T14:32:29.368000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,::1,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		704
+	Application Name:	\device\harddiskvolume2\windows\system32\lsass.exe
+
+Network Information:
+	Direction:		Inbound
+	Source Address:		::1
+	Source Port:		54212
+	Destination Address:	::1
+	Destination Port:		389
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	65851
+	Layer Name:		Receive/Accept
+	Layer Run-Time ID:	46"
+2020-08-07T14:32:29.368000+00:00,wec.internal.cloudapp.net,MORDORDC$,4672,Security,,,,,,,"Special privileges assigned to new logon.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x2B6B6C5
+
+Privileges:		SeSecurityPrivilege
+			SeBackupPrivilege
+			SeRestorePrivilege
+			SeTakeOwnershipPrivilege
+			SeDebugPrivilege
+			SeSystemEnvironmentPrivilege
+			SeLoadDriverPrivilege
+			SeImpersonatePrivilege
+			SeDelegateSessionUserImpersonatePrivilege
+			SeEnableDelegationPrivilege"
+2020-08-07T14:32:29.368000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\ADWS\Microsoft.ActiveDirectory.WebServices.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:26.946
+ProcessGuid: {9f85ce58-59ed-5f2b-4b00-000000000400}
+ProcessId: 3532
+Image: C:\windows\ADWS\Microsoft.ActiveDirectory.WebServices.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters"
+2020-08-07T14:32:29.369000+00:00,wec.internal.cloudapp.net,MORDORDC$,4624,Security,-,,,,::1,,"An account was successfully logged on.
+
+Subject:
+	Security ID:		S-1-0-0
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Information:
+	Logon Type:		3
+	Restricted Admin Mode:	-
+	Virtual Account:		No
+	Elevated Token:		Yes
+
+Impersonation Level:		Impersonation
+
+New Logon:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE.LOCAL
+	Logon ID:		0x2B6B6C5
+	Linked Logon ID:		0x0
+	Network Account Name:	-
+	Network Account Domain:	-
+	Logon GUID:		{b11b2054-2976-9513-aba5-ec34450ba878}
+
+Process Information:
+	Process ID:		0x0
+	Process Name:		-
+
+Network Information:
+	Workstation Name:	-
+	Source Network Address:	::1
+	Source Port:		54212
+
+Detailed Authentication Information:
+	Logon Process:		Kerberos
+	Authentication Package:	Kerberos
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon session is created. It is generated on the computer that was accessed.
+
+The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+
+The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+
+The network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The impersonation level field indicates the extent to which a process in the logon session can impersonate.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+2020-08-07T14:32:29.370000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\ADWS\Microsoft.ActiveDirectory.WebServices.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:26.946
+ProcessGuid: {9f85ce58-59ed-5f2b-4b00-000000000400}
+ProcessId: 3532
+Image: C:\windows\ADWS\Microsoft.ActiveDirectory.WebServices.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters"
+2020-08-07T14:32:29.370000+00:00,wec.internal.cloudapp.net,MORDORDC$,4627,Security,,,,,,,"Group membership information.
+
+Subject:
+	Security ID:		S-1-0-0
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Type:			3
+
+New Logon:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE.LOCAL
+	Logon ID:		0x2B6B6C5
+
+Event in sequence:		1 of 1
+
+Group Membership:			
+		%{S-1-5-32-544}
+		%{S-1-1-0}
+		%{S-1-5-32-554}
+		%{S-1-5-32-545}
+		%{S-1-5-32-555}
+		%{S-1-5-32-560}
+		%{S-1-5-2}
+		%{S-1-5-11}
+		%{S-1-5-15}
+		%{S-1-5-21-1363495622-3806888128-621328882-1000}
+		%{S-1-5-21-1363495622-3806888128-621328882-516}
+		%{S-1-5-9}
+		%{S-1-18-1}
+		%{S-1-5-21-1363495622-3806888128-621328882-572}
+		%{S-1-16-16384}
+
+The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+
+The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+
+This event is generated when the Audit Group Membership subcategory is configured.  The Logon ID field can be used to correlate this event with the corresponding user logon event as well as to any other security audit events generated during this logon session."
+2020-08-07T14:32:29.370000+00:00,wec.internal.cloudapp.net,MORDORDC$,4634,Security,,,,,,,"An account was logged off.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x2B6B6C5
+
+Logon Type:			3
+
+This event is generated when a logon session is destroyed. It may be positively correlated with a logon event using the Logon ID value. Logon IDs are only unique between reboots on the same computer."
+2020-08-07T14:32:29.370000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,172.18.39.5,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		3616
+	Application Name:	\device\harddiskvolume2\windows\system32\dns.exe
+
+Network Information:
+	Direction:		Inbound
+	Source Address:		172.18.39.5
+	Source Port:		56142
+	Destination Address:	172.18.38.5
+	Destination Port:		53
+	Protocol:		17
+
+Filter Information:
+	Filter Run-Time ID:	67835
+	Layer Name:		Receive/Accept
+	Layer Run-Time ID:	44"
+2020-08-07T14:32:29.372000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3280
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		65373
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:29.373000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:27.675
+ProcessGuid: {297bc33e-5c31-5f2b-2200-000000000400}
+ProcessId: 1448
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters"
+2020-08-07T14:32:29.373000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3280
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		65374
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:29.373000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:27.916
+ProcessGuid: {297bc33e-65d0-5f2d-8207-000000000400}
+ProcessId: 1648
+Image: C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe
+TargetObject: HKU\S-1-5-21-1363495622-3806888128-621328882-1104\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Connections"
+2020-08-07T14:32:30.373000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3280
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		65375
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:30.373000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3280
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		65376
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:30.373000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,::,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		1448
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		::
+	Source Port:		56142
+	Protocol:		17
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:30.373000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,::,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		1448
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		::
+	Source Port:		56142
+	Protocol:		17
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	38"
+2020-08-07T14:32:30.373000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,172.18.39.5,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		1448
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		172.18.39.5
+	Source Port:		56142
+	Destination Address:	172.18.38.5
+	Destination Port:		53
+	Protocol:		17
+
+Filter Information:
+	Filter Run-Time ID:	69420
+	Layer Name:		Connect
+	Layer Run-Time ID:	48"
+2020-08-07T14:32:30.373000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3280
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		65377
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:30.373000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3280
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		65378
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:30.373000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		1648
+	Application Name:	\device\harddiskvolume2\windows\system32\windowspowershell\v1.0\powershell.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		65379
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:30.373000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,172.18.39.5,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		1648
+	Application Name:	\device\harddiskvolume2\windows\system32\windowspowershell\v1.0\powershell.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		172.18.39.5
+	Source Port:		65379
+	Destination Address:	10.10.10.5
+	Destination Port:		80
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	69420
+	Layer Name:		Connect
+	Layer Run-Time ID:	48"
+2020-08-07T14:32:30.374000+00:00,wec.internal.cloudapp.net,NT AUTHORITY\SYSTEM,3,Microsoft-Windows-Sysmon/Operational,C:\Windows\ADWS\Microsoft.ActiveDirectory.WebServices.exe,,,,0:0:0:0:0:0:0:1,0:0:0:0:0:0:0:1,"Network connection detected:
+RuleName: -
+UtcTime: 2020-08-07 14:32:18.896
+ProcessGuid: {9f85ce58-59ed-5f2b-4b00-000000000400}
+ProcessId: 3532
+Image: C:\Windows\ADWS\Microsoft.ActiveDirectory.WebServices.exe
+User: NT AUTHORITY\SYSTEM
+Protocol: tcp
+Initiated: true
+SourceIsIpv6: true
+SourceIp: 0:0:0:0:0:0:0:1
+SourceHostname: -
+SourcePort: 54212
+SourcePortName: -
+DestinationIsIpv6: true
+DestinationIp: 0:0:0:0:0:0:0:1
+DestinationHostname: -
+DestinationPort: 389
+DestinationPortName: -"
+2020-08-07T14:32:30.374000+00:00,wec.internal.cloudapp.net,NT AUTHORITY\SYSTEM,3,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\lsass.exe,,,,0:0:0:0:0:0:0:1,0:0:0:0:0:0:0:1,"Network connection detected:
+RuleName: -
+UtcTime: 2020-08-07 14:32:18.896
+ProcessGuid: {9f85ce58-59d8-5f2b-0c00-000000000400}
+ProcessId: 704
+Image: C:\Windows\System32\lsass.exe
+User: NT AUTHORITY\SYSTEM
+Protocol: tcp
+Initiated: false
+SourceIsIpv6: true
+SourceIp: 0:0:0:0:0:0:0:1
+SourceHostname: -
+SourcePort: 54212
+SourcePortName: -
+DestinationIsIpv6: true
+DestinationIp: 0:0:0:0:0:0:0:1
+DestinationHostname: -
+DestinationPort: 389
+DestinationPortName: -"
+2020-08-07T14:32:31.382000+00:00,wec.internal.cloudapp.net,THESHIRE\pgustavo,3,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,172.18.39.5,10.10.10.5,"Network connection detected:
+RuleName: -
+UtcTime: 2020-08-07 14:32:27.843
+ProcessGuid: {297bc33e-65d0-5f2d-8207-000000000400}
+ProcessId: 1648
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+User: THESHIRE\pgustavo
+Protocol: tcp
+Initiated: true
+SourceIsIpv6: false
+SourceIp: 172.18.39.5
+SourceHostname: -
+SourcePort: 65379
+SourcePortName: -
+DestinationIsIpv6: false
+DestinationIp: 10.10.10.5
+DestinationHostname: -
+DestinationPort: 80
+DestinationPortName: -"
+2020-08-07T14:32:31.382000+00:00,wec.internal.cloudapp.net,SYSTEM,11,Microsoft-Windows-Sysmon/Operational,C:\windows\System32\svchost.exe,,,C:\Windows\ServiceState\EventLog\Data\lastalive0.dat,,,"File created:
+RuleName: -
+UtcTime: 2020-08-07 14:32:29.677
+ProcessGuid: {49a15388-5c3b-5f2b-2300-000000000400}
+ProcessId: 1436
+Image: C:\windows\System32\svchost.exe
+TargetFilename: C:\Windows\ServiceState\EventLog\Data\lastalive0.dat
+CreationUtcTime: 2020-08-06 01:26:19.879"
+2020-08-07T14:32:31.382000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\svchost.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:29.733
+ProcessGuid: {9f85ce58-5cd3-5f2b-7402-000000000400}
+ProcessId: 4164
+Image: C:\Windows\System32\svchost.exe
+ImageLoaded: C:\Windows\System32\wmidcom.dll
+FileVersion: 10.0.17763.1 (WinBuild.160101.0800)
+Description: WMI
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: wmidcom.dll
+Hashes: SHA1=4C7308C2A323D850C3E5DCB88A32A1C7DF9CBE4F,MD5=A9BC5F3E3C6406C3C5ABE804FBF7BC76,SHA256=A0177FD4B7690A680E5EAC9BDC78E21117B523622607BCA47305EB74984CF901,IMPHASH=8461651332BA942E21A64DBF3E9E80F8
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:31.382000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\svchost.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:29.733
+ProcessGuid: {9f85ce58-5cd3-5f2b-7402-000000000400}
+ProcessId: 4164
+Image: C:\Windows\System32\svchost.exe
+ImageLoaded: C:\Windows\System32\dpapi.dll
+FileVersion: 10.0.17763.1 (WinBuild.160101.0800)
+Description: Data Protection API
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: dpapi.dll
+Hashes: SHA1=C50FDD4A17CA9451C66413BA04ED2CC79883AD16,MD5=CF864B08CEA15894A4E6E676A7FE89A3,SHA256=0D1488B2FF471C1EF2F8F2742D685A8778B2C1512A044BDF2606C3ED92E0B512,IMPHASH=C591E3A4DDFE145A26EEC16DB70623B7
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:31.383000+00:00,wec.internal.cloudapp.net,NT AUTHORITY\SYSTEM,3,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\dns.exe,,,,172.18.38.5,172.18.39.5,"Network connection detected:
+RuleName: -
+UtcTime: 2020-08-07 14:32:19.629
+ProcessGuid: {9f85ce58-59ed-5f2b-5000-000000000400}
+ProcessId: 3616
+Image: C:\Windows\System32\dns.exe
+User: NT AUTHORITY\SYSTEM
+Protocol: udp
+Initiated: false
+SourceIsIpv6: false
+SourceIp: 172.18.38.5
+SourceHostname: -
+SourcePort: 53
+SourcePortName: -
+DestinationIsIpv6: false
+DestinationIp: 172.18.39.5
+DestinationHostname: -
+DestinationPort: 56142
+DestinationPortName: -"
+2020-08-07T14:32:35.397000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:33.040
+ProcessGuid: {297bc33e-65d0-5f2d-8207-000000000400}
+ProcessId: 1648
+Image: C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe
+TargetObject: HKU\S-1-5-21-1363495622-3806888128-621328882-1104\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Connections"
+2020-08-07T14:32:35.397000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		1648
+	Application Name:	\device\harddiskvolume2\windows\system32\windowspowershell\v1.0\powershell.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		65380
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:35.397000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,172.18.39.5,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		1648
+	Application Name:	\device\harddiskvolume2\windows\system32\windowspowershell\v1.0\powershell.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		172.18.39.5
+	Source Port:		65380
+	Destination Address:	10.10.10.5
+	Destination Port:		80
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	69420
+	Layer Name:		Connect
+	Layer Run-Time ID:	48"
+2020-08-07T14:32:36.407000+00:00,wec.internal.cloudapp.net,THESHIRE\pgustavo,3,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,172.18.39.5,10.10.10.5,"Network connection detected:
+RuleName: -
+UtcTime: 2020-08-07 14:32:32.969
+ProcessGuid: {297bc33e-65d0-5f2d-8207-000000000400}
+ProcessId: 1648
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+User: THESHIRE\pgustavo
+Protocol: tcp
+Initiated: true
+SourceIsIpv6: false
+SourceIp: 172.18.39.5
+SourceHostname: -
+SourcePort: 65380
+SourcePortName: -
+DestinationIsIpv6: false
+DestinationIp: 10.10.10.5
+DestinationHostname: -
+DestinationPort: 80
+DestinationPortName: -"
+2020-08-07T14:32:38.421000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,172.18.39.5,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		3472
+	Application Name:	\device\harddiskvolume2\packages\plugins\microsoft.azure.networkwatcher.networkwatcheragentwindows\1.4.1587.1\networkwatcheragent\networkwatcheragent.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		172.18.39.5
+	Source Port:		52810
+	Destination Address:	169.254.169.254
+	Destination Port:		80
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	69424
+	Layer Name:		Connect
+	Layer Run-Time ID:	48"
+2020-08-07T14:32:38.421000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,172.18.39.5,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		3472
+	Application Name:	\device\harddiskvolume2\packages\plugins\microsoft.azure.networkwatcher.networkwatcheragentwindows\1.4.1587.1\networkwatcheragent\networkwatcheragent.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		172.18.39.5
+	Source Port:		52810
+	Destination Address:	169.254.169.254
+	Destination Port:		80
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	69424
+	Layer Name:		Connect
+	Layer Run-Time ID:	48"
+2020-08-07T14:32:38.422000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,172.18.39.6,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		3548
+	Application Name:	\device\harddiskvolume2\packages\plugins\microsoft.azure.networkwatcher.networkwatcheragentwindows\1.4.1587.1\networkwatcheragent\networkwatcheragent.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		172.18.39.6
+	Source Port:		50110
+	Destination Address:	169.254.169.254
+	Destination Port:		80
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	69426
+	Layer Name:		Connect
+	Layer Run-Time ID:	48"
+2020-08-07T14:32:38.422000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,172.18.39.6,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		3548
+	Application Name:	\device\harddiskvolume2\packages\plugins\microsoft.azure.networkwatcher.networkwatcheragentwindows\1.4.1587.1\networkwatcheragent\networkwatcheragent.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		172.18.39.6
+	Source Port:		50110
+	Destination Address:	169.254.169.254
+	Destination Port:		80
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	69426
+	Layer Name:		Connect
+	Layer Run-Time ID:	48"
+2020-08-07T14:32:38.423000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62597
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:38.423000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62598
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:38.423000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62599
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:38.423000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62600
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:38.423000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62601
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:38.423000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62602
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:38.423000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62603
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:38.424000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62604
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:38.424000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62605
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:38.424000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62606
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:38.424000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62607
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:38.424000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62608
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:38.425000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62609
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:38.425000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62610
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:38.425000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62611
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:38.425000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62612
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:38.425000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62613
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:38.425000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3120
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		62614
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:38.426000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:37.019
+ProcessGuid: {49a15388-5c3b-5f2b-2600-000000000400}
+ProcessId: 1492
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters"
+2020-08-07T14:32:39.436000+00:00,wec.internal.cloudapp.net,SYSTEM,5,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\SearchProtocolHost.exe,,,,,,"Process terminated:
+RuleName: -
+UtcTime: 2020-08-07 14:32:37.396
+ProcessGuid: {297bc33e-65c4-5f2d-7b07-000000000400}
+ProcessId: 5500
+Image: C:\Windows\System32\SearchProtocolHost.exe"
+2020-08-07T14:32:39.438000+00:00,wec.internal.cloudapp.net,SYSTEM,5,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\SearchFilterHost.exe,,,,,,"Process terminated:
+RuleName: -
+UtcTime: 2020-08-07 14:32:37.396
+ProcessGuid: {297bc33e-65c4-5f2d-7c07-000000000400}
+ProcessId: 2452
+Image: C:\Windows\System32\SearchFilterHost.exe"
+2020-08-07T14:32:39.438000+00:00,wec.internal.cloudapp.net,pgustavo,4689,Security,C:\Windows\System32\SearchProtocolHost.exe,,,,,,"A process has exited.
+
+Subject:
+	Security ID:		S-1-5-21-1363495622-3806888128-621328882-1104
+	Account Name:		pgustavo
+	Account Domain:		THESHIRE
+	Logon ID:		0x2BC327
+
+Process Information:
+	Process ID:	0x157c
+	Process Name:	C:\Windows\System32\SearchProtocolHost.exe
+	Exit Status:	0x0"
+2020-08-07T14:32:39.438000+00:00,wec.internal.cloudapp.net,WORKSTATION5$,4689,Security,C:\Windows\System32\SearchFilterHost.exe,,,,,,"A process has exited.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		WORKSTATION5$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:	0x994
+	Process Name:	C:\Windows\System32\SearchFilterHost.exe
+	Exit Status:	0x0"
+2020-08-07T14:32:41.453000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,MemCompression,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:38.833
+SourceProcessGUID: {297bc33e-5c31-5f2b-2b00-000000000400}
+SourceProcessId: 1784
+SourceThreadId: 1876
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {297bc33e-5c32-5f2b-2e00-000000000400}
+TargetProcessId: 1944
+TargetImage: MemCompression
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c534|C:\windows\System32\KERNELBASE.dll+2726e|c:\windows\system32\sysmain.dll+48817|c:\windows\system32\sysmain.dll+24cb1|c:\windows\system32\sysmain.dll+251fa|c:\windows\system32\sysmain.dll+40548|c:\windows\system32\sysmain.dll+1b924|c:\windows\system32\sysmain.dll+1b2ff|c:\windows\system32\sysmain.dll+1b12c|c:\windows\system32\sysmain.dll+1c267|c:\windows\system32\sysmain.dll+1bf95|c:\windows\system32\sysmain.dll+74b0d|c:\windows\system32\sysmain.dll+73b32|c:\windows\system32\sysmain.dll+601a3|C:\windows\system32\svchost.exe+314c|C:\windows\System32\sechost.dll+2de2|C:\windows\System32\KERNEL32.DLL+17bd4|C:\windows\SYSTEM32\ntdll.dll+6ce51"
+2020-08-07T14:32:41.453000+00:00,wec.internal.cloudapp.net,WORKSTATION5$,4703,Security,C:\Windows\System32\svchost.exe,,,,,,"A token right was adjusted.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		WORKSTATION5$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Target Account:
+	Security ID:		S-1-5-18
+	Account Name:		WORKSTATION5$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Process Information:
+	Process ID:		0x6f8
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Enabled Privileges:
+			SeTakeOwnershipPrivilege
+
+Disabled Privileges:
+			-"
+2020-08-07T14:32:41.454000+00:00,wec.internal.cloudapp.net,SYSTEM,9,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\svchost.exe,,,,,,"RawAccessRead detected:
+RuleName: -
+UtcTime: 2020-08-07 14:32:39.489
+ProcessGuid: {297bc33e-5c31-5f2b-2b00-000000000400}
+ProcessId: 1784
+Image: C:\Windows\System32\svchost.exe
+Device: \Device\HarddiskVolume2"
+2020-08-07T14:32:41.454000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3280
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		65381
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:41.454000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\System32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:39.599
+ProcessGuid: {297bc33e-5ccd-5f2b-5602-000000000400}
+ProcessId: 3280
+Image: C:\windows\System32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Internet Settings\Connections"
+2020-08-07T14:32:43.467000+00:00,wec.internal.cloudapp.net,SYSTEM,11,Microsoft-Windows-Sysmon/Operational,C:\windows\System32\svchost.exe,,,C:\Windows\ServiceState\EventLog\Data\lastalive0.dat,,,"File created:
+RuleName: -
+UtcTime: 2020-08-07 14:32:41.177
+ProcessGuid: {9f85ce58-59de-5f2b-2300-000000000400}
+ProcessId: 1560
+Image: C:\windows\System32\svchost.exe
+TargetFilename: C:\Windows\ServiceState\EventLog\Data\lastalive0.dat
+CreationUtcTime: 2020-08-06 01:16:14.885"
+2020-08-07T14:32:45.478000+00:00,wec.internal.cloudapp.net,pgustavo,4689,Security,C:\Windows\System32\backgroundTaskHost.exe,,,,,,"A process has exited.
+
+Subject:
+	Security ID:		S-1-5-21-1363495622-3806888128-621328882-1104
+	Account Name:		pgustavo
+	Account Domain:		THESHIRE
+	Logon ID:		0x2BC327
+
+Process Information:
+	Process ID:	0x8e0
+	Process Name:	C:\Windows\System32\backgroundTaskHost.exe
+	Exit Status:	0x1"
+2020-08-07T14:32:45.478000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\system32\backgroundTaskHost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:44.286
+SourceProcessGUID: {297bc33e-5c2f-5f2b-1000-000000000400}
+SourceProcessId: 908
+SourceThreadId: 6788
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {297bc33e-65d0-5f2d-8107-000000000400}
+TargetProcessId: 2272
+TargetImage: C:\windows\system32\backgroundTaskHost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c534|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+dbeb|C:\windows\SYSTEM32\ntdll.dll+3081d|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17bd4|C:\windows\SYSTEM32\ntdll.dll+6ce51"
+2020-08-07T14:32:45.479000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:44.286
+ProcessGuid: {297bc33e-5c2f-5f2b-1000-000000000400}
+ProcessId: 908
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\Windows Error Reporting\TermReason\2272"
+2020-08-07T14:32:45.479000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:44.286
+ProcessGuid: {297bc33e-5c2f-5f2b-1000-000000000400}
+ProcessId: 908
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\Windows Error Reporting\TermReason\2272\Terminator
+Details: HAM"
+2020-08-07T14:32:45.479000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:44.286
+ProcessGuid: {297bc33e-5c2f-5f2b-1000-000000000400}
+ProcessId: 908
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\Windows Error Reporting\TermReason\2272\Reason
+Details: DWORD (0x00000004)"
+2020-08-07T14:32:45.480000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:44.286
+ProcessGuid: {297bc33e-5c2f-5f2b-1000-000000000400}
+ProcessId: 908
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\Windows Error Reporting\TermReason\2272\CreationTime
+Details: QWORD (0x01d66cc7-0x9d084c59)"
+2020-08-07T14:32:45.480000+00:00,wec.internal.cloudapp.net,SYSTEM,5,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\backgroundTaskHost.exe,,,,,,"Process terminated:
+RuleName: -
+UtcTime: 2020-08-07 14:32:44.286
+ProcessGuid: {297bc33e-65d0-5f2d-8107-000000000400}
+ProcessId: 2272
+Image: C:\Windows\System32\backgroundTaskHost.exe"
+2020-08-07T14:32:45.481000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\backgroundTaskHost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:44.286
+ProcessGuid: {297bc33e-65d0-5f2d-8107-000000000400}
+ProcessId: 2272
+Image: C:\windows\system32\backgroundTaskHost.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\bam\State\UserSettings\S-1-5-21-1363495622-3806888128-621328882-1104\Microsoft.Windows.Cortana_cw5n1h2txyewy
+Details: Binary Data"
+2020-08-07T14:32:45.481000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:44.286
+ProcessGuid: {297bc33e-5c2f-5f2b-1000-000000000400}
+ProcessId: 908
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKU\S-1-5-21-1363495622-3806888128-621328882-1104\Software\Microsoft\Windows NT\CurrentVersion\HostActivityManager"
+2020-08-07T14:32:45.481000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:44.286
+ProcessGuid: {297bc33e-5c2f-5f2b-1000-000000000400}
+ProcessId: 908
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKU\S-1-5-21-1363495622-3806888128-621328882-1104\Software\Microsoft\Windows NT\CurrentVersion\HostActivityManager"
+2020-08-07T14:32:45.482000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:44.286
+ProcessGuid: {297bc33e-5c2f-5f2b-1000-000000000400}
+ProcessId: 908
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKU\S-1-5-21-1363495622-3806888128-621328882-1104\Software\Microsoft\Windows NT\CurrentVersion\HostActivityManager\CommitHistory"
+2020-08-07T14:32:45.482000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:44.286
+ProcessGuid: {297bc33e-5c2f-5f2b-1000-000000000400}
+ProcessId: 908
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKU\S-1-5-21-1363495622-3806888128-621328882-1104\Software\Microsoft\Windows NT\CurrentVersion\HostActivityManager\CommitHistory\Microsoft.Windows.Cortana_cw5n1h2txyewy!CortanaUI"
+2020-08-07T14:32:45.482000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:44.286
+ProcessGuid: {297bc33e-5c2f-5f2b-1000-000000000400}
+ProcessId: 908
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKU\S-1-5-21-1363495622-3806888128-621328882-1104\Software\Microsoft\Windows NT\CurrentVersion\HostActivityManager\CommitHistory\Microsoft.Windows.Cortana_cw5n1h2txyewy!CortanaUI\Pure
+Details: QWORD (0x00000000-0x01400000)"
+2020-08-07T14:32:45.483000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:44.286
+ProcessGuid: {297bc33e-5c2f-5f2b-1000-000000000400}
+ProcessId: 908
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKU\S-1-5-21-1363495622-3806888128-621328882-1104_Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\SystemAppData\Microsoft.Windows.Cortana_cw5n1h2txyewy"
+2020-08-07T14:32:45.483000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:44.286
+ProcessGuid: {297bc33e-5c2f-5f2b-1000-000000000400}
+ProcessId: 908
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKU\S-1-5-21-1363495622-3806888128-621328882-1104_Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\SystemAppData\Microsoft.Windows.Cortana_cw5n1h2txyewy\HAM\AUI"
+2020-08-07T14:32:45.483000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:44.286
+ProcessGuid: {297bc33e-5c2f-5f2b-1000-000000000400}
+ProcessId: 908
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKU\S-1-5-21-1363495622-3806888128-621328882-1104_Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\SystemAppData\Microsoft.Windows.Cortana_cw5n1h2txyewy\HAM\AUI\CortanaUI"
+2020-08-07T14:32:45.483000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:44.286
+ProcessGuid: {297bc33e-5c2f-5f2b-1000-000000000400}
+ProcessId: 908
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKU\S-1-5-21-1363495622-3806888128-621328882-1104_Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\SystemAppData\Microsoft.Windows.Cortana_cw5n1h2txyewy\HAM\AUI\CortanaUI\V1"
+2020-08-07T14:32:45.484000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:44.286
+ProcessGuid: {297bc33e-5c2f-5f2b-1000-000000000400}
+ProcessId: 908
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKU\S-1-5-21-1363495622-3806888128-621328882-1104_Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\SystemAppData\Microsoft.Windows.Cortana_cw5n1h2txyewy\HAM\AUI\CortanaUI\V1\LU"
+2020-08-07T14:32:46.497000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:44.286
+ProcessGuid: {297bc33e-5c2f-5f2b-1000-000000000400}
+ProcessId: 908
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKU\S-1-5-21-1363495622-3806888128-621328882-1104_Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\SystemAppData\Microsoft.Windows.Cortana_cw5n1h2txyewy\HAM\AUI\CortanaUI\V1\LU\PCT
+Details: QWORD (0x01d66b93-0x7767cd93)"
+2020-08-07T14:32:46.497000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:44.286
+ProcessGuid: {297bc33e-5c2f-5f2b-1000-000000000400}
+ProcessId: 908
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKU\S-1-5-21-1363495622-3806888128-621328882-1104_Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\SystemAppData\Microsoft.Windows.Cortana_cw5n1h2txyewy\HAM\AUI\CortanaUI\V1\LU\ICT
+Details: QWORD (0x01d66cc7-0x75d0335a)"
+2020-08-07T14:32:47.550000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.616
+ProcessGuid: {297bc33e-65d0-5f2d-8207-000000000400}
+ProcessId: 1648
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ImageLoaded: C:\Windows\assembly\NativeImages_v4.0.30319_64\Microsoft.M870d558a#\f3df123a7393f2bba20f25d8c6fc8226\Microsoft.Management.Infrastructure.Native.ni.dll
+FileVersion: 10.0.18362.1 (WinBuild.160101.0800)
+Description: Microsoft.Management.Infrastructure.Native.dll
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: Microsoft.Management.Infrastructure.Native.dll
+Hashes: SHA1=E41FA0CA18FC19F38F5FDCB63F6430694790964E,MD5=F6BFD41092BBF419938ED91D0BBB919C,SHA256=C71884B579C24A7A88479E5FEA921EB973994D3DEE7C605C5E25DAE964050B85,IMPHASH=00000000000000000000000000000000
+Signed: false
+Signature: -
+SignatureStatus: Unavailable"
+2020-08-07T14:32:47.550000+00:00,wec.internal.cloudapp.net,SYSTEM,11,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\wbem\wmiprvse.exe,,,C:\Windows\System32\Configuration\DSCEngineCache.mof,,,"File created:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.683
+ProcessGuid: {9f85ce58-65cf-5f2d-0107-000000000400}
+ProcessId: 5680
+Image: C:\windows\system32\wbem\wmiprvse.exe
+TargetFilename: C:\Windows\System32\Configuration\DSCEngineCache.mof
+CreationUtcTime: 2020-08-07 14:31:47.334"
+2020-08-07T14:32:47.552000+00:00,wec.internal.cloudapp.net,SYSTEM,11,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\wbem\wmiprvse.exe,,,C:\Windows\System32\Configuration\DSCResourceStateCache.mof,,,"File created:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.683
+ProcessGuid: {9f85ce58-65cf-5f2d-0107-000000000400}
+ProcessId: 5680
+Image: C:\windows\system32\wbem\wmiprvse.exe
+TargetFilename: C:\Windows\System32\Configuration\DSCResourceStateCache.mof
+CreationUtcTime: 2020-08-06 01:15:39.252"
+2020-08-07T14:32:47.552000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.436
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-59de-5f2b-2900-000000000400}
+TargetProcessId: 1824
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+e575|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:47.553000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.436
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-59de-5f2b-2900-000000000400}
+TargetProcessId: 1824
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+ebf0|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:47.553000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.739
+ProcessGuid: {297bc33e-65d0-5f2d-8207-000000000400}
+ProcessId: 1648
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ImageLoaded: C:\Windows\assembly\NativeImages_v4.0.30319_64\Microsoft.P1706cafe#\08ebebb8be52f5958e70e2d2cb58ca66\Microsoft.PowerShell.Commands.Diagnostics.ni.dll
+FileVersion: 10.0.18362.1
+Description:  
+Product: Microsoft (R) Windows (R) Operating System
+Company: Microsoft Corporation
+OriginalFileName: Microsoft.PowerShell.Commands.Diagnostics.dll
+Hashes: SHA1=2CC374FB485064B1C509B7F93C6C2FB25B6C4BE2,MD5=06EB8F6EF5DD91C8A6EB3057139C27BA,SHA256=B849ED13127FC62D5166B96BB1651EF1A26A245E7282B5D5707ED17CAB2C86F7,IMPHASH=00000000000000000000000000000000
+Signed: false
+Signature: -
+SignatureStatus: Unavailable"
+2020-08-07T14:32:47.553000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.436
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-59de-5f2b-2900-000000000400}
+TargetProcessId: 1824
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+ea4e|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:47.555000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.436
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-59de-5f2b-2900-000000000400}
+TargetProcessId: 1824
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+e575|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:47.555000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:45.802
+ProcessGuid: {297bc33e-65d0-5f2d-8207-000000000400}
+ProcessId: 1648
+Image: C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe
+TargetObject: HKU\S-1-5-21-1363495622-3806888128-621328882-1104\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Connections"
+2020-08-07T14:32:47.556000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.436
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-59de-5f2b-2900-000000000400}
+TargetProcessId: 1824
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+ebf0|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:47.556000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.436
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-59de-5f2b-2900-000000000400}
+TargetProcessId: 1824
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+ea4e|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:47.558000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.436
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy"
+2020-08-07T14:32:47.558000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.436
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\Cache"
+2020-08-07T14:32:47.559000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\lsass.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.436
+ProcessGuid: {9f85ce58-59d8-5f2b-0c00-000000000400}
+ProcessId: 704
+Image: C:\windows\system32\lsass.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters"
+2020-08-07T14:32:47.559000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.436
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-59de-5f2b-2900-000000000400}
+TargetProcessId: 1824
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+e575|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:47.560000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.436
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-59de-5f2b-2900-000000000400}
+TargetProcessId: 1824
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+ebf0|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:47.560000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.436
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-59de-5f2b-2900-000000000400}
+TargetProcessId: 1824
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+ea4e|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:47.564000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.436
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-59de-5f2b-2900-000000000400}
+TargetProcessId: 1824
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+e575|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:47.564000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.755
+ProcessGuid: {297bc33e-65d0-5f2d-8207-000000000400}
+ProcessId: 1648
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ImageLoaded: C:\Windows\assembly\NativeImages_v4.0.30319_64\Microsoft.We0722664#\9d163c80342df68d51012d1f694694eb\Microsoft.WSMan.Management.ni.dll
+FileVersion: 10.0.18362.1
+Description:  
+Product: Microsoft (R) Windows (R) Operating System
+Company: Microsoft Corporation
+OriginalFileName: Microsoft.WSMan.Management.dll
+Hashes: SHA1=F161B68671DE32CCD1F49D4EC2B368DC12877F9E,MD5=194AD7187E65A8E27E1F82D408EBDAF2,SHA256=45EEBCAC9CFBCE29602713648CBDF23FE898FBA6EE69C529148D35ED0ED732EC,IMPHASH=00000000000000000000000000000000
+Signed: false
+Signature: -
+SignatureStatus: Unavailable"
+2020-08-07T14:32:47.565000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.436
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-59de-5f2b-2900-000000000400}
+TargetProcessId: 1824
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+ebf0|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:47.566000+00:00,wec.internal.cloudapp.net,SYSTEM,17,Microsoft-Windows-Sysmon/Operational,C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,"Pipe Created:
+RuleName: -
+EventType: CreatePipe
+UtcTime: 2020-08-07 14:32:45.880
+ProcessGuid: {297bc33e-65d0-5f2d-8207-000000000400}
+ProcessId: 1648
+PipeName: <Anonymous Pipe>
+Image: C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+2020-08-07T14:32:47.566000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.436
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-59de-5f2b-2900-000000000400}
+TargetProcessId: 1824
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+ea4e|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:47.567000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.436
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKU\.DEFAULT\Software\Microsoft\Windows NT\CurrentVersion\Network\Location Awareness"
+2020-08-07T14:32:47.567000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.436
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\History"
+2020-08-07T14:32:47.568000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:46.436
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\History\DCName
+Details: \\MORDORDC.theshire.local"
+2020-08-07T14:32:47.568000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:46.436
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\History\NetworkName
+Details: xy02pjxoadnuxctotb3ij2ly5b.bx.internal.cloudapp.net"
+2020-08-07T14:32:47.568000+00:00,wec.internal.cloudapp.net,SYSTEM,18,Microsoft-Windows-Sysmon/Operational,C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,"Pipe Connected:
+RuleName: -
+EventType: ConnectPipe
+UtcTime: 2020-08-07 14:32:45.880
+ProcessGuid: {297bc33e-65d0-5f2d-8207-000000000400}
+ProcessId: 1648
+PipeName: <Anonymous Pipe>
+Image: C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+2020-08-07T14:32:47.569000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.436
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-59de-5f2b-2900-000000000400}
+TargetProcessId: 1824
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+e575|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:47.570000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.436
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-59de-5f2b-2900-000000000400}
+TargetProcessId: 1824
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+ebf0|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:47.571000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.436
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-59de-5f2b-2900-000000000400}
+TargetProcessId: 1824
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+ea4e|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:47.571000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.436
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters"
+2020-08-07T14:32:47.572000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.436
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters"
+2020-08-07T14:32:47.572000+00:00,wec.internal.cloudapp.net,SYSTEM,18,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Pipe Connected:
+RuleName: -
+EventType: ConnectPipe
+UtcTime: 2020-08-07 14:32:46.452
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+PipeName: \lsass
+Image: C:\windows\system32\svchost.exe"
+2020-08-07T14:32:47.572000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\lsass.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.452
+ProcessGuid: {9f85ce58-59d8-5f2b-0c00-000000000400}
+ProcessId: 704
+Image: C:\windows\system32\lsass.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters"
+2020-08-07T14:32:47.573000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.545
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\History"
+2020-08-07T14:32:47.573000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:46.545
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\History\IsSlowLink
+Details: DWORD (0x00000000)"
+2020-08-07T14:32:47.573000+00:00,wec.internal.cloudapp.net,SYSTEM,9,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\lsass.exe,,,,,,"RawAccessRead detected:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.545
+ProcessGuid: {9f85ce58-59d8-5f2b-0c00-000000000400}
+ProcessId: 704
+Image: C:\Windows\System32\lsass.exe
+Device: \Device\HarddiskVolume1"
+2020-08-07T14:32:47.574000+00:00,wec.internal.cloudapp.net,SYSTEM,9,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\lsass.exe,,,,,,"RawAccessRead detected:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.545
+ProcessGuid: {9f85ce58-59d8-5f2b-0c00-000000000400}
+ProcessId: 704
+Image: C:\Windows\System32\lsass.exe
+Device: \Device\HarddiskVolume1"
+2020-08-07T14:32:47.574000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.545
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-59de-5f2b-2900-000000000400}
+TargetProcessId: 1824
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+e575|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:47.575000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.545
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-59de-5f2b-2900-000000000400}
+TargetProcessId: 1824
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+ebf0|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:47.576000+00:00,wec.internal.cloudapp.net,SYSTEM,17,Microsoft-Windows-Sysmon/Operational,C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,"Pipe Created:
+RuleName: -
+EventType: CreatePipe
+UtcTime: 2020-08-07 14:32:45.880
+ProcessGuid: {297bc33e-65d0-5f2d-8207-000000000400}
+ProcessId: 1648
+PipeName: <Anonymous Pipe>
+Image: C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+2020-08-07T14:32:47.576000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\windows\System32\svchost.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:46.545
+SourceProcessGUID: {9f85ce58-59dc-5f2b-1000-000000000400}
+SourceProcessId: 340
+SourceThreadId: 992
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {9f85ce58-59de-5f2b-2900-000000000400}
+TargetProcessId: 1824
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9fc24|C:\windows\System32\KERNELBASE.dll+6c175|c:\windows\system32\lsm.dll+ea4e|C:\windows\System32\RPCRT4.dll+77803|C:\windows\System32\RPCRT4.dll+db4a6|C:\windows\System32\RPCRT4.dll+10d20|C:\windows\System32\RPCRT4.dll+54a18|C:\windows\System32\RPCRT4.dll+30490|C:\windows\System32\RPCRT4.dll+2fe3b|C:\windows\System32\RPCRT4.dll+221ff|C:\windows\System32\RPCRT4.dll+2165a|C:\windows\System32\RPCRT4.dll+20c21|C:\windows\System32\RPCRT4.dll+20692|C:\windows\System32\RPCRT4.dll+17465|C:\windows\SYSTEM32\ntdll.dll+4f4d0|C:\windows\SYSTEM32\ntdll.dll+50358|C:\windows\System32\KERNEL32.DLL+17974|C:\windows\SYSTEM32\ntdll.dll+6a271"
+2020-08-07T14:32:47.576000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.545
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\DataStore\Machine"
+2020-08-07T14:32:47.579000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.545
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\DataStore\Machine"
+2020-08-07T14:32:47.580000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.545
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\DataStore\Machine\0"
+2020-08-07T14:32:47.580000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:46.545
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\DataStore\Machine\0\szName
+Details: THESHIRE\MORDORDC$"
+2020-08-07T14:32:47.582000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.545
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\DataStore\Machine"
+2020-08-07T14:32:47.582000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.545
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\DataStore\Machine"
+2020-08-07T14:32:47.582000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.545
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\DataStore\Machine\0"
+2020-08-07T14:32:47.582000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:46.545
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\DataStore\Machine\0\szTargetName
+Details: MORDORDC"
+2020-08-07T14:32:47.583000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.545
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\ServiceInstances"
+2020-08-07T14:32:47.583000+00:00,wec.internal.cloudapp.net,pgustavo,4690,Security,,,,,,,"An attempt was made to duplicate a handle to an object.
+
+Subject:
+	Security ID:		S-1-5-21-1363495622-3806888128-621328882-1104
+	Account Name:		pgustavo
+	Account Domain:		THESHIRE
+	Logon ID:		0x2BA622
+
+Source Handle Information:
+	Source Handle ID:	0xb30
+	Source Process ID:	0x670
+
+New Handle Information:
+	Target Handle ID:	0xc34
+	Target Process ID:	0x4"
+2020-08-07T14:32:47.584000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:46.561
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\State\Machine\NextRefreshMode
+Details: DWORD (0x00000001)"
+2020-08-07T14:32:47.584000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:46.561
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\State\Machine\NextRefreshReason
+Details: DWORD (0x00000007)"
+2020-08-07T14:32:47.585000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:46.561
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\State\Machine\LastExtensionMadeSyncRequest
+Details: {00000000-0000-0000-0000-000000000000}"
+2020-08-07T14:32:47.585000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.561
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\State\Machine"
+2020-08-07T14:32:47.585000+00:00,wec.internal.cloudapp.net,pgustavo,4658,Security,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,"The handle to an object was closed.
+
+Subject :
+	Security ID:		S-1-5-21-1363495622-3806888128-621328882-1104
+	Account Name:		pgustavo
+	Account Domain:		THESHIRE
+	Logon ID:		0x2BA622
+
+Object:
+	Object Server:		Security
+	Handle ID:		0xc34
+
+Process Information:
+	Process ID:		0x670
+	Process Name:		C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+2020-08-07T14:32:47.587000+00:00,wec.internal.cloudapp.net,SYSTEM,18,Microsoft-Windows-Sysmon/Operational,C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,"Pipe Connected:
+RuleName: -
+EventType: ConnectPipe
+UtcTime: 2020-08-07 14:32:45.880
+ProcessGuid: {297bc33e-65d0-5f2d-8207-000000000400}
+ProcessId: 1648
+PipeName: <Anonymous Pipe>
+Image: C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+2020-08-07T14:32:47.587000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.561
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\State\Machine\Extension-List"
+2020-08-07T14:32:47.587000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.561
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\State\Machine\Extension-List\{00000000-0000-0000-0000-000000000000}"
+2020-08-07T14:32:47.587000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:46.561
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\State\Machine\Extension-List\{00000000-0000-0000-0000-000000000000}\StartTimeLo
+Details: DWORD (0x9e504fd7)"
+2020-08-07T14:32:47.588000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:46.561
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\State\Machine\Extension-List\{00000000-0000-0000-0000-000000000000}\StartTimeHi
+Details: DWORD (0x01d66cc7)"
+2020-08-07T14:32:47.588000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:46.561
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\State\Machine\Extension-List\{00000000-0000-0000-0000-000000000000}\EndTimeLo
+Details: DWORD (0x9e6364a5)"
+2020-08-07T14:32:47.589000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:46.561
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\State\Machine\Extension-List\{00000000-0000-0000-0000-000000000000}\EndTimeHi
+Details: DWORD (0x01d66cc7)"
+2020-08-07T14:32:47.589000+00:00,wec.internal.cloudapp.net,pgustavo,4656,Security,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,"A handle to an object was requested.
+
+Subject:
+	Security ID:		S-1-5-21-1363495622-3806888128-621328882-1104
+	Account Name:		pgustavo
+	Account Domain:		THESHIRE
+	Logon ID:		0x2BA622
+
+Object:
+	Object Server:		Security
+	Object Type:		Key
+	Object Name:		\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Session Manager\Environment
+	Handle ID:		0xb30
+	Resource Attributes:	-
+
+Process Information:
+	Process ID:		0x670
+	Process Name:		C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+
+Access Request Information:
+	Transaction ID:		{00000000-0000-0000-0000-000000000000}
+	Accesses:		READ_CONTROL
+				Query key value
+				Enumerate sub-keys
+				Notify about changes to keys
+				
+	Access Reasons:		-
+	Access Mask:		0x20019
+	Privileges Used for Access Check:	-
+	Restricted SID Count:	0"
+2020-08-07T14:32:47.591000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:46.561
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\State\Machine\Extension-List\{00000000-0000-0000-0000-000000000000}\Status
+Details: DWORD (0x00000000)"
+2020-08-07T14:32:47.592000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:46.561
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\State\Machine\Extension-List\{00000000-0000-0000-0000-000000000000}\LoggingStatus
+Details: DWORD (0x00000000)"
+2020-08-07T14:32:47.597000+00:00,wec.internal.cloudapp.net,pgustavo,4663,Security,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,"An attempt was made to access an object.
+
+Subject:
+	Security ID:		S-1-5-21-1363495622-3806888128-621328882-1104
+	Account Name:		pgustavo
+	Account Domain:		THESHIRE
+	Logon ID:		0x2BA622
+
+Object:
+	Object Server:		Security
+	Object Type:		Key
+	Object Name:		\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Session Manager\Environment
+	Handle ID:		0xb30
+	Resource Attributes:	-
+
+Process Information:
+	Process ID:		0x670
+	Process Name:		C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+
+Access Request Information:
+	Accesses:		Query key value
+				
+	Access Mask:		0x1"
+2020-08-07T14:32:47.598000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,C:\windows\system32\whoami.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.880
+SourceProcessGUID: {297bc33e-65d0-5f2d-8207-000000000400}
+SourceProcessId: 1648
+SourceThreadId: 7324
+SourceImage: C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe
+TargetProcessGUID: {297bc33e-660d-5f2d-8407-000000000400}
+TargetProcessId: 6504
+TargetImage: C:\windows\system32\whoami.exe
+GrantedAccess: 0x1FFFFF
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9d8e4|C:\windows\System32\KERNELBASE.dll+5f36a|C:\windows\System32\KERNELBASE.dll+5bd06|C:\windows\System32\KERNEL32.DLL+1be93|C:\windows\assembly\NativeImages_v4.0.30319_64\System\36b90e5ba6d9ea1017ac036f93fce3e0\System.ni.dll+384236|C:\windows\assembly\NativeImages_v4.0.30319_64\System\36b90e5ba6d9ea1017ac036f93fce3e0\System.ni.dll+2c4809|C:\windows\assembly\NativeImages_v4.0.30319_64\System\36b90e5ba6d9ea1017ac036f93fce3e0\System.ni.dll+2c4179|C:\windows\assembly\NativeImages_v4.0.30319_64\System.Manaa57fc8cc#\9fa5687516b51cdf6fb1317b592061b8\System.Management.Automation.ni.dll+4523dc64(wow64)|C:\windows\assembly\NativeImages_v4.0.30319_64\System.Manaa57fc8cc#\9fa5687516b51cdf6fb1317b592061b8\System.Management.Automation.ni.dll+45194f95(wow64)|C:\windows\assembly\NativeImages_v4.0.30319_64\System.Manaa57fc8cc#\9fa5687516b51cdf6fb1317b592061b8\System.Management.Automation.ni.dll+4521f5c8(wow64)|C:\windows\assembly\NativeImages_v4.0.30319_64\System.Manaa57fc8cc#\9fa5687516b51cdf6fb1317b592061b8\System.Management.Automation.ni.dll+4521f286(wow64)|C:\windows\assembly\NativeImages_v4.0.30319_64\System.Manaa57fc8cc#\9fa5687516b51cdf6fb1317b592061b8\System.Management.Automation.ni.dll+4532265a(wow64)|UNKNOWN(00007FF8107465A1)"
+2020-08-07T14:32:47.598000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:46.561
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\History"
+2020-08-07T14:32:47.598000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\csrss.exe,,,C:\windows\system32\whoami.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.880
+SourceProcessGUID: {297bc33e-60ec-5f2b-6d02-000000000400}
+SourceProcessId: 2808
+SourceThreadId: 8136
+SourceImage: C:\windows\system32\csrss.exe
+TargetProcessGUID: {297bc33e-660d-5f2d-8407-000000000400}
+TargetProcessId: 6504
+TargetImage: C:\windows\system32\whoami.exe
+GrantedAccess: 0x1FFFFF
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c534|C:\windows\system32\basesrv.DLL+2fba|C:\windows\SYSTEM32\CSRSRV.dll+5af4|C:\windows\SYSTEM32\ntdll.dll+6ce5f"
+2020-08-07T14:32:47.599000+00:00,wec.internal.cloudapp.net,pgustavo,4658,Security,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,"The handle to an object was closed.
+
+Subject :
+	Security ID:		S-1-5-21-1363495622-3806888128-621328882-1104
+	Account Name:		pgustavo
+	Account Domain:		THESHIRE
+	Logon ID:		0x2BA622
+
+Object:
+	Object Server:		Security
+	Handle ID:		0xb30
+
+Process Information:
+	Process ID:		0x670
+	Process Name:		C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+2020-08-07T14:32:47.600000+00:00,wec.internal.cloudapp.net,SYSTEM,13,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,,,,"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-08-07 14:32:46.561
+ProcessGuid: {9f85ce58-59de-5f2b-2400-000000000400}
+ProcessId: 1696
+Image: C:\windows\system32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy\History\PolicyOverdue
+Details: DWORD (0x00000000)"
+2020-08-07T14:32:47.600000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.880
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\ntdll.dll
+FileVersion: 10.0.18362.815 (WinBuild.160101.0800)
+Description: NT Layer DLL
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: ntdll.dll
+Hashes: SHA1=DA6F07ACD354EBADE6A2BF11BD07636743E5D533,MD5=EFEB7F6C44B3EF7F5ADAAD87D52BBBF4,SHA256=BD6F1360F1C3BBD80117CF17E5FB0B5FE48141E1DEEA217D406CB4DB31B45EEB,IMPHASH=00000000000000000000000000000000
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.602000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		1648
+	Application Name:	\device\harddiskvolume2\windows\system32\windowspowershell\v1.0\powershell.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		65382
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:47.602000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.880
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\kernel32.dll
+FileVersion: 10.0.18362.959 (WinBuild.160101.0800)
+Description: Windows NT BASE API Client DLL
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: kernel32
+Hashes: SHA1=861B3BED1C7A310693C4DBE6B83D2241799B8ADF,MD5=30FB387E4FE35F85A609C916A828632C,SHA256=A3A98D05125F1BABF3D9F2D2C50A4D2EF5FE240BE97BD8E0B285F3BDCAE6E79F,IMPHASH=F9F97E60CFCD78BE051D9570C88FFB6F
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.602000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,172.18.39.5,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		1648
+	Application Name:	\device\harddiskvolume2\windows\system32\windowspowershell\v1.0\powershell.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		172.18.39.5
+	Source Port:		65382
+	Destination Address:	10.10.10.5
+	Destination Port:		80
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	69420
+	Layer Name:		Connect
+	Layer Run-Time ID:	48"
+2020-08-07T14:32:47.604000+00:00,wec.internal.cloudapp.net,-,4688,Security,C:\Windows\System32\whoami.exe,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,"""C:\windows\system32\whoami.exe"" /user",,,,"A new process has been created.
+
+Creator Subject:
+	Security ID:		S-1-5-21-1363495622-3806888128-621328882-1104
+	Account Name:		pgustavo
+	Account Domain:		THESHIRE
+	Logon ID:		0x2BA622
+
+Target Subject:
+	Security ID:		S-1-0-0
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x1968
+	New Process Name:	C:\Windows\System32\whoami.exe
+	Token Elevation Type:	%%1937
+	Mandatory Label:		S-1-16-12288
+	Creator Process ID:	0x670
+	Creator Process Name:	C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+	Process Command Line:	""C:\windows\system32\whoami.exe"" /user
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator."
+2020-08-07T14:32:47.605000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.880
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\KernelBase.dll
+FileVersion: 10.0.18362.959 (WinBuild.160101.0800)
+Description: Windows NT BASE API Client DLL
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: Kernelbase.dll
+Hashes: SHA1=7EB3D299175654830C4EA067287E1DB6AE2910FE,MD5=DCF8378DFF8EE1AE20149C9FD3E8F272,SHA256=9C495442B2F0BE678EB4F28A04290B2CEB11197B46B7332F957BCC8D6FD7AEF1,IMPHASH=EE04B80B0375B4716981CFBD3F0E9003
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.608000+00:00,wec.internal.cloudapp.net,pgustavo,4690,Security,,,,,,,"An attempt was made to duplicate a handle to an object.
+
+Subject:
+	Security ID:		S-1-5-21-1363495622-3806888128-621328882-1104
+	Account Name:		pgustavo
+	Account Domain:		THESHIRE
+	Logon ID:		0x2BA622
+
+Source Handle Information:
+	Source Handle ID:	0xe0
+	Source Process ID:	0x1968
+
+New Handle Information:
+	Target Handle ID:	0x23dc
+	Target Process ID:	0x4"
+2020-08-07T14:32:47.608000+00:00,wec.internal.cloudapp.net,SYSTEM,10,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\conhost.exe,,,C:\windows\system32\whoami.exe,,,"Process accessed:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+SourceProcessGUID: {297bc33e-65ce-5f2d-8007-000000000400}
+SourceProcessId: 7628
+SourceThreadId: 5644
+SourceImage: C:\windows\system32\conhost.exe
+TargetProcessGUID: {297bc33e-660d-5f2d-8407-000000000400}
+TargetProcessId: 6504
+TargetImage: C:\windows\system32\whoami.exe
+GrantedAccess: 0x1FFFFF
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c534|C:\windows\System32\KERNELBASE.dll+2726e|C:\windows\system32\conhost.exe+1260d|C:\windows\system32\conhost.exe+12505|C:\windows\system32\conhost.exe+895c|C:\windows\system32\conhost.exe+f2e6|C:\windows\System32\KERNEL32.DLL+17bd4|C:\windows\SYSTEM32\ntdll.dll+6ce51"
+2020-08-07T14:32:47.609000+00:00,wec.internal.cloudapp.net,pgustavo,4658,Security,C:\Windows\System32\whoami.exe,,,,,,"The handle to an object was closed.
+
+Subject :
+	Security ID:		S-1-5-21-1363495622-3806888128-621328882-1104
+	Account Name:		pgustavo
+	Account Domain:		THESHIRE
+	Logon ID:		0x2BA622
+
+Object:
+	Object Server:		Security
+	Handle ID:		0x23dc
+
+Process Information:
+	Process ID:		0x1968
+	Process Name:		C:\Windows\System32\whoami.exe"
+2020-08-07T14:32:47.609000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\advapi32.dll
+FileVersion: 10.0.18362.752 (WinBuild.160101.0800)
+Description: Advanced Windows 32 Base API
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: advapi32.dll
+Hashes: SHA1=35C61DDE6F8F4ED05F9C4837E2B91C886CA79F82,MD5=EA4F6E7961B4A402F6F5EC33C655260A,SHA256=5E2D103E7E1FD7CA0492E541F082D274EF6259AF2158A3562986C796C5C869DD,IMPHASH=8EEA175C33205685FB8A14876D7564DB
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.610000+00:00,wec.internal.cloudapp.net,pgustavo,4656,Security,C:\Windows\System32\whoami.exe,,,,,,"A handle to an object was requested.
+
+Subject:
+	Security ID:		S-1-5-21-1363495622-3806888128-621328882-1104
+	Account Name:		pgustavo
+	Account Domain:		THESHIRE
+	Logon ID:		0x2BA622
+
+Object:
+	Object Server:		Security
+	Object Type:		Key
+	Object Name:		\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa
+	Handle ID:		0xe0
+	Resource Attributes:	-
+
+Process Information:
+	Process ID:		0x1968
+	Process Name:		C:\Windows\System32\whoami.exe
+
+Access Request Information:
+	Transaction ID:		{00000000-0000-0000-0000-000000000000}
+	Accesses:		Query key value
+				
+	Access Reasons:		-
+	Access Mask:		0x1
+	Privileges Used for Access Check:	-
+	Restricted SID Count:	0"
+2020-08-07T14:32:47.616000+00:00,wec.internal.cloudapp.net,pgustavo,4663,Security,C:\Windows\System32\whoami.exe,,,,,,"An attempt was made to access an object.
+
+Subject:
+	Security ID:		S-1-5-21-1363495622-3806888128-621328882-1104
+	Account Name:		pgustavo
+	Account Domain:		THESHIRE
+	Logon ID:		0x2BA622
+
+Object:
+	Object Server:		Security
+	Object Type:		Key
+	Object Name:		\REGISTRY\MACHINE\SYSTEM\ControlSet001\Control\Lsa
+	Handle ID:		0xe0
+	Resource Attributes:	-
+
+Process Information:
+	Process ID:		0x1968
+	Process Name:		C:\Windows\System32\whoami.exe
+
+Access Request Information:
+	Accesses:		Query key value
+				
+	Access Mask:		0x1"
+2020-08-07T14:32:47.616000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\msvcrt.dll
+FileVersion: 7.0.18362.1 (WinBuild.160101.0800)
+Description: Windows NT CRT DLL
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: msvcrt.dll
+Hashes: SHA1=0EA4B3CFB14E49CEC0D42FF0F1FA989E69647A8F,MD5=36354D9B5B0A58A4B9A19103852C00A2,SHA256=E5A863D3F4BFEFED7D73A7B1499F81B7235BC9AE3C108065041BCB8E5446B1BB,IMPHASH=1273683626EBBA703979F188A1E64237
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.617000+00:00,wec.internal.cloudapp.net,pgustavo,4658,Security,C:\Windows\System32\whoami.exe,,,,,,"The handle to an object was closed.
+
+Subject :
+	Security ID:		S-1-5-21-1363495622-3806888128-621328882-1104
+	Account Name:		pgustavo
+	Account Domain:		THESHIRE
+	Logon ID:		0x2BA622
+
+Object:
+	Object Server:		Security
+	Handle ID:		0xe0
+
+Process Information:
+	Process ID:		0x1968
+	Process Name:		C:\Windows\System32\whoami.exe"
+2020-08-07T14:32:47.617000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\sechost.dll
+FileVersion: 10.0.18362.959 (WinBuild.160101.0800)
+Description: Host for SCM/SDDL/LSA Lookup APIs
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: sechost.dll
+Hashes: SHA1=A330EDE32DFA03AE6808EE7FB6916D8DEB8F5DDE,MD5=A094E2B38D3DD864B07580D243CB6E43,SHA256=C441E19D20961D4E990E117A300ED318BEDBF2F8BA0FF07BEE7832AC502CDDF2,IMPHASH=CE4BD072766253F6A267D0284CA82002
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.619000+00:00,wec.internal.cloudapp.net,pgustavo,4689,Security,C:\Windows\System32\whoami.exe,,,,,,"A process has exited.
+
+Subject:
+	Security ID:		S-1-5-21-1363495622-3806888128-621328882-1104
+	Account Name:		pgustavo
+	Account Domain:		THESHIRE
+	Logon ID:		0x2BA622
+
+Process Information:
+	Process ID:	0x1968
+	Process Name:	C:\Windows\System32\whoami.exe
+	Exit Status:	0x0"
+2020-08-07T14:32:47.619000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.880
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\whoami.exe
+FileVersion: 10.0.18362.1 (WinBuild.160101.0800)
+Description: whoami - displays logged on user information
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: whoami.exe
+Hashes: SHA1=8F1F9E265911956C7F8F3861C34DEF9B8FA63813,MD5=2EEEEC89E705F73FFBCAE014E1828788,SHA256=A8A4C4719113B071BB50D67F6E12C188B92C70EEAFDFCD6F5DA69B6AAA99A7FD,IMPHASH=7FF0758B766F747CE57DFAC70743FB88
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.619000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,172.18.39.5,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		3472
+	Application Name:	\device\harddiskvolume2\packages\plugins\microsoft.azure.networkwatcher.networkwatcheragentwindows\1.4.1587.1\networkwatcheragent\networkwatcheragent.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		172.18.39.5
+	Source Port:		52810
+	Destination Address:	169.254.169.254
+	Destination Port:		80
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	69424
+	Layer Name:		Connect
+	Layer Run-Time ID:	48"
+2020-08-07T14:32:47.622000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\rpcrt4.dll
+FileVersion: 10.0.18362.628 (WinBuild.160101.0800)
+Description: Remote Procedure Call Runtime
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: rpcrt4.dll
+Hashes: SHA1=D2AD4D4A061147CA2102FD1198A1AB5E81089687,MD5=8282B62C9241DAD339EDCFEDB59A0B83,SHA256=775FAEA773B0A023C724A93A3692CE5A237DC8B4B7C5A93C95412A4493CAFAA0,IMPHASH=88E7E7C7FA90052EC162DD37F2B7C7BD
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.622000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,172.18.39.5,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		3472
+	Application Name:	\device\harddiskvolume2\packages\plugins\microsoft.azure.networkwatcher.networkwatcheragentwindows\1.4.1587.1\networkwatcheragent\networkwatcheragent.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		172.18.39.5
+	Source Port:		52810
+	Destination Address:	169.254.169.254
+	Destination Port:		80
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	69424
+	Layer Name:		Connect
+	Layer Run-Time ID:	48"
+2020-08-07T14:32:47.624000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\user32.dll
+FileVersion: 10.0.18362.959 (WinBuild.160101.0800)
+Description: Multi-User Windows USER API Client DLL
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: user32
+Hashes: SHA1=D44AD3E30CB63818C6558FF0218EF6F5682BF225,MD5=161B818B9DC72EDE0D160E49FCFD56B4,SHA256=EE22CE3375C2E2EFA9205D08A518D149084E36142E942A0E1697D7AF74435E06,IMPHASH=70F6F0466DB32D0AA9E18434AE996907
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.626000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\win32u.dll
+FileVersion: 10.0.18362.959 (WinBuild.160101.0800)
+Description: Win32u
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: Win32u.DLL
+Hashes: SHA1=CCD1C81ADB145891C8C71EC39145C6C2F2AC90F9,MD5=534A11687B149DF79FD1ECACA1C3622C,SHA256=1A4EC9BFE094D363444D6B6A5FBCC1532FC0B166689C37687D4B61AA4ADA66E5,IMPHASH=00000000000000000000000000000000
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.627000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\gdi32.dll
+FileVersion: 10.0.18362.1 (WinBuild.160101.0800)
+Description: GDI Client DLL
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: gdi32
+Hashes: SHA1=9E91D74D5B9BF64A3D4BE8C5EA3594F5DA2BC299,MD5=2839609118F48DEA292084E43FAA72D8,SHA256=4FC9460147D5A3AA1F9498863CF10BB7BE6099BEF1A3D55503164CA51E36E27E,IMPHASH=C5F30E6A06AB646153863B68366FE58A
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.628000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\gdi32full.dll
+FileVersion: 10.0.18362.959 (WinBuild.160101.0800)
+Description: GDI Client DLL
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: gdi32
+Hashes: SHA1=6B15B544A6FA7786BEE05AAE7479874209071264,MD5=74237F16D369EA16BE981D10FE4C14E6,SHA256=39B84306F5BBEA44FDE17A2FB4B067832AD880316AF39564AF2483E80C4C0BF0,IMPHASH=4D32F6E2211CD04CA28C2CD4FAC607E8
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.630000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\msvcp_win.dll
+FileVersion: 10.0.18362.815 (WinBuild.160101.0800)
+Description: Microsoft® C Runtime Library
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: msvcp_win.dll
+Hashes: SHA1=3C9938AFD7E9E2427750B0BBF21D3905502C2416,MD5=D327A488FF346D2A2ACC7D018F80A615,SHA256=F60BA64AF20B44D13275955ECA2949C471F2C812CD3908AF63B145DEAEB4E4F3,IMPHASH=7F555C87AEA488E97B6067A0419ED3B4
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.637000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\ucrtbase.dll
+FileVersion: 10.0.18362.815 (WinBuild.160101.0800)
+Description: Microsoft® C Runtime Library
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: ucrtbase.dll
+Hashes: SHA1=53F8B431D10FDB2C001D58120280A417B01073BE,MD5=F0DA14E390F0CCB58EAAD34D9B309E4B,SHA256=7EE229626B22799FAA28CD7C22D4FF2AD0603C17E5F5EE9086FA7CF6483331FB,IMPHASH=5AE9A136FAFA10321F3D48251BF4F6A1
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.638000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\ws2_32.dll
+FileVersion: 10.0.18362.387 (WinBuild.160101.0800)
+Description: Windows Socket 2.0 32-Bit DLL
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: ws2_32.dll
+Hashes: SHA1=0E931ED820C96CCAD23D4AFCB0ACD97C99155D11,MD5=C0F8DA7568D2F1534E0ABB0E69DC3280,SHA256=E419A4BBDF1D5E0601E90BAFC1558DBD7414CD44E098B581C1915EF2C6E38D0B,IMPHASH=70D7A835AF4CA9F98A94AAF1B60BF88F
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.640000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\shlwapi.dll
+FileVersion: 10.0.18362.1 (WinBuild.160101.0800)
+Description: Shell Light-weight Utility Library
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: SHLWAPI.DLL
+Hashes: SHA1=9074DF3335B785BB00B43AE76ACC66B799118FAE,MD5=BFB85A9022324E41FCEC5011BCB5FD23,SHA256=3CDA144CFB6278DA47267FE1E1FE258716A074C3D3DD8413B259DA7DA1039871,IMPHASH=6659A49ABF33952444C5A7FA22FD9032
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.642000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\combase.dll
+FileVersion: 10.0.18362.900 (WinBuild.160101.0800)
+Description: Microsoft COM for Windows
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: COMBASE.DLL
+Hashes: SHA1=ED26F4A1062B1312B43C1FF45AE98F37EBD50CEC,MD5=B884EC8D2915A40264689EDEB7F970AA,SHA256=C39024553D50B6F901481CF4C7D4609A616A2F6A3E60450F36FE231EFA1C7B32,IMPHASH=D1A511866766E387FD0DAF3ACBB54B12
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.644000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\bcryptprimitives.dll
+FileVersion: 10.0.18362.836 (WinBuild.160101.0800)
+Description: Windows Cryptographic Primitives Library
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: bcryptprimitives.dll
+Hashes: SHA1=B4222C8DC3274CFC3FE54F322D827B2F01FFF036,MD5=EF2BBEAFF07D32A2EC77FB4602FA9664,SHA256=6B47F3E88CDEDF8F31F91940E38A4544818C79D153323262F9F46B21F41D262C,IMPHASH=402DA460E2AC467F4489C588A9941032
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.646000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\version.dll
+FileVersion: 10.0.18362.1 (WinBuild.160101.0800)
+Description: Version Checking and File Installation Libraries
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: VERSION.DLL
+Hashes: SHA1=119724CC09BB52731D86A6B9F94003ED88E0E3FE,MD5=2C7C14627CFF3384C52E61D4DBD0ECC3,SHA256=41B4D85D84A86E41B948694B9B5F398A0D79F47629D6D969EB5B461D4F5D0347,IMPHASH=34340C2C4E9AA6EF6AD12BB695FC695B
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.647000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\sspicli.dll
+FileVersion: 10.0.18362.1 (WinBuild.160101.0800)
+Description: Security Support Provider Interface
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: sspicli.dll
+Hashes: SHA1=7965D4A2E57A263621662A921B7270B7B773FFEF,MD5=3E966F088D46A0EB482E3DC4AF266C0F,SHA256=106C7873DB17E4542022245EEA148F815CE547C36523861DDDB50103C65D8B07,IMPHASH=1A813D04520E602A9E31CB5E06F81D1D
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.649000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\wkscli.dll
+FileVersion: 10.0.18362.1 (WinBuild.160101.0800)
+Description: Workstation Service Client DLL
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: WKSCLI.DLL
+Hashes: SHA1=A857A75B030C2E2031EBFD26E23B2A8E69E4999A,MD5=9C24FF0EDBEB9DCDF269C0E8C2BA7EBB,SHA256=4E901CEA73190D8FA0F2A8AF40855215F8E4416CB5D9813BFF3E4432A4FC3F5C,IMPHASH=6C8F580B502F3E16CF5699B98EAEA4C9
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.651000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\bcrypt.dll
+FileVersion: 10.0.18362.267 (WinBuild.160101.0800)
+Description: Windows Cryptographic Primitives Library
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: bcrypt.dll
+Hashes: SHA1=421C35E0949143DE72C8F98776565D24815AD47E,MD5=F46778029BE7D755EBDCDF048EA62A4B,SHA256=907A4D1D405283AD24BBA1F9A763C5118A33574F3E0EC7FC543F65B24CC0A748,IMPHASH=E5649DCD6FA9472DB9A89CCD123913C0
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.652000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\netutils.dll
+FileVersion: 10.0.18362.1 (WinBuild.160101.0800)
+Description: Net Win32 API Helpers DLL
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: NETUTILS.DLL
+Hashes: SHA1=F2859AF15CED4F162359CC8C1BA1B1FE85DC8867,MD5=56B24BF15E6E88A2D6EF9AFC26BF7FCF,SHA256=74DC0C738188BBF385E9C3295C9904A6CEF4A947AFB71F2A0825037BBB27C92A,IMPHASH=06BB7C9ADD27BBA7B9DE3ADCE76673AB
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.661000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.911
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\imm32.dll
+FileVersion: 10.0.18362.387 (WinBuild.160101.0800)
+Description: Multi-User Windows IMM32 API Client DLL
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: imm32
+Hashes: SHA1=76BB2AB8D3CB6DB6D23F4771334C9AA9C231B03A,MD5=025CC332EDC4B1A38290F3E36BCEF4FB,SHA256=0FE3C1C575EA1B0257B2EB12527EC35E3004CD88EA5BAEC7095386A9F9EB70AD,IMPHASH=24F54B6761C10BA12481CF6C780605BF
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.663000+00:00,wec.internal.cloudapp.net,SYSTEM,7,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Image loaded:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.896
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe
+ImageLoaded: C:\Windows\System32\authz.dll
+FileVersion: 10.0.18362.1 (WinBuild.160101.0800)
+Description: Authorization Framework
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: authz.dll
+Hashes: SHA1=A9D0855857DD0A946BC2B5982353574776EC957A,MD5=984173FF935793794A817ABA374B8B1B,SHA256=AA6F5C2741E76F614932188DDF88320417B40C8DDACF2B044F52D7759FD612FD,IMPHASH=2B609AAA2143BB40347912D3E7AC6AB0
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid"
+2020-08-07T14:32:47.664000+00:00,wec.internal.cloudapp.net,SYSTEM,5,Microsoft-Windows-Sysmon/Operational,C:\Windows\System32\whoami.exe,,,,,,"Process terminated:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.927
+ProcessGuid: {297bc33e-660d-5f2d-8407-000000000400}
+ProcessId: 6504
+Image: C:\Windows\System32\whoami.exe"
+2020-08-07T14:32:47.668000+00:00,wec.internal.cloudapp.net,SYSTEM,11,Microsoft-Windows-Sysmon/Operational,C:\windows\system32\svchost.exe,,,C:\Windows\Prefetch\WHOAMI.EXE-B8288E39.pf,,,"File created:
+RuleName: -
+UtcTime: 2020-08-07 14:32:45.927
+ProcessGuid: {297bc33e-5c31-5f2b-2b00-000000000400}
+ProcessId: 1784
+Image: C:\windows\system32\svchost.exe
+TargetFilename: C:\Windows\Prefetch\WHOAMI.EXE-B8288E39.pf
+CreationUtcTime: 2020-08-07 14:32:45.927"
+2020-08-07T14:32:47.669000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:45.942
+ProcessGuid: {297bc33e-65d0-5f2d-8207-000000000400}
+ProcessId: 1648
+Image: C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters"
+2020-08-07T14:32:47.669000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:45.942
+ProcessGuid: {297bc33e-65d0-5f2d-8207-000000000400}
+ProcessId: 1648
+Image: C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters"
+2020-08-07T14:32:47.670000+00:00,wec.internal.cloudapp.net,SYSTEM,12,Microsoft-Windows-Sysmon/Operational,C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-08-07 14:32:45.942
+ProcessGuid: {297bc33e-65d0-5f2d-8207-000000000400}
+ProcessId: 1648
+Image: C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters"
+2020-08-07T14:32:47.789000+00:00,wec.internal.cloudapp.net,NETWORK SERVICE,5857,Microsoft-Windows-WMI-Activity/Operational,,,,,,,CIMWin32 provider started with result code 0x0. HostProcess = wmiprvse.exe; ProcessID = 1400; ProviderPath = %systemroot%\system32\wbem\cimwin32.dll
+2020-08-07T14:32:47.807000+00:00,wec.internal.cloudapp.net,MORDORDC$,4690,Security,,,,,,,"An attempt was made to duplicate a handle to an object.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Source Handle Information:
+	Source Handle ID:	0x4b4
+	Source Process ID:	0x6a0
+
+New Handle Information:
+	Target Handle ID:	0x27bc
+	Target Process ID:	0x4"
+2020-08-07T14:32:47.807000+00:00,wec.internal.cloudapp.net,MORDORDC$,4658,Security,C:\Windows\System32\svchost.exe,,,,,,"The handle to an object was closed.
+
+Subject :
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Object:
+	Object Server:		Security
+	Handle ID:		0x27bc
+
+Process Information:
+	Process ID:		0x6a0
+	Process Name:		C:\Windows\System32\svchost.exe"
+2020-08-07T14:32:47.808000+00:00,wec.internal.cloudapp.net,MORDORDC$,4656,Security,C:\Windows\System32\svchost.exe,,,,,,"A handle to an object was requested.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Object:
+	Object Server:		Security
+	Object Type:		Key
+	Object Name:		\REGISTRY\MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+	Handle ID:		0x4b4
+	Resource Attributes:	-
+
+Process Information:
+	Process ID:		0x6a0
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Access Request Information:
+	Transaction ID:		{00000000-0000-0000-0000-000000000000}
+	Accesses:		READ_CONTROL
+				Query key value
+				Enumerate sub-keys
+				Notify about changes to keys
+				
+	Access Reasons:		-
+	Access Mask:		0x20019
+	Privileges Used for Access Check:	-
+	Restricted SID Count:	0"
+2020-08-07T14:32:47.808000+00:00,wec.internal.cloudapp.net,MORDORDC$,4663,Security,C:\Windows\System32\svchost.exe,,,,,,"An attempt was made to access an object.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Object:
+	Object Server:		Security
+	Object Type:		Key
+	Object Name:		\REGISTRY\MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+	Handle ID:		0x4b4
+	Resource Attributes:	-
+
+Process Information:
+	Process ID:		0x6a0
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Access Request Information:
+	Accesses:		Query key value
+				
+	Access Mask:		0x1"
+2020-08-07T14:32:47.811000+00:00,wec.internal.cloudapp.net,MORDORDC$,4658,Security,C:\Windows\System32\svchost.exe,,,,,,"The handle to an object was closed.
+
+Subject :
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Object:
+	Object Server:		Security
+	Handle ID:		0x4b4
+
+Process Information:
+	Process ID:		0x6a0
+	Process Name:		C:\Windows\System32\svchost.exe"
+2020-08-07T14:32:47.811000+00:00,wec.internal.cloudapp.net,MORDORDC$,4690,Security,,,,,,,"An attempt was made to duplicate a handle to an object.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Source Handle Information:
+	Source Handle ID:	0x4bc
+	Source Process ID:	0x6a0
+
+New Handle Information:
+	Target Handle ID:	0x20c8
+	Target Process ID:	0x4"
+2020-08-07T14:32:47.811000+00:00,wec.internal.cloudapp.net,MORDORDC$,4658,Security,C:\Windows\System32\svchost.exe,,,,,,"The handle to an object was closed.
+
+Subject :
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Object:
+	Object Server:		Security
+	Handle ID:		0x20c8
+
+Process Information:
+	Process ID:		0x6a0
+	Process Name:		C:\Windows\System32\svchost.exe"
+2020-08-07T14:32:47.811000+00:00,wec.internal.cloudapp.net,MORDORDC$,4656,Security,C:\Windows\System32\svchost.exe,,,,,,"A handle to an object was requested.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Object:
+	Object Server:		Security
+	Object Type:		Key
+	Object Name:		\REGISTRY\MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+	Handle ID:		0x4bc
+	Resource Attributes:	-
+
+Process Information:
+	Process ID:		0x6a0
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Access Request Information:
+	Transaction ID:		{00000000-0000-0000-0000-000000000000}
+	Accesses:		READ_CONTROL
+				Query key value
+				Enumerate sub-keys
+				Notify about changes to keys
+				
+	Access Reasons:		-
+	Access Mask:		0x20019
+	Privileges Used for Access Check:	-
+	Restricted SID Count:	0"
+2020-08-07T14:32:47.817000+00:00,wec.internal.cloudapp.net,MORDORDC$,4663,Security,C:\Windows\System32\svchost.exe,,,,,,"An attempt was made to access an object.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Object:
+	Object Server:		Security
+	Object Type:		Key
+	Object Name:		\REGISTRY\MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+	Handle ID:		0x4bc
+	Resource Attributes:	-
+
+Process Information:
+	Process ID:		0x6a0
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Access Request Information:
+	Accesses:		Query key value
+				
+	Access Mask:		0x1"
+2020-08-07T14:32:47.817000+00:00,wec.internal.cloudapp.net,MORDORDC$,4658,Security,C:\Windows\System32\svchost.exe,,,,,,"The handle to an object was closed.
+
+Subject :
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Object:
+	Object Server:		Security
+	Handle ID:		0x4bc
+
+Process Information:
+	Process ID:		0x6a0
+	Process Name:		C:\Windows\System32\svchost.exe"
+2020-08-07T14:32:47.818000+00:00,wec.internal.cloudapp.net,MORDORDC$,4690,Security,,,,,,,"An attempt was made to duplicate a handle to an object.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Source Handle Information:
+	Source Handle ID:	0x4b4
+	Source Process ID:	0x6a0
+
+New Handle Information:
+	Target Handle ID:	0x27a4
+	Target Process ID:	0x4"
+2020-08-07T14:32:47.818000+00:00,wec.internal.cloudapp.net,MORDORDC$,4658,Security,C:\Windows\System32\svchost.exe,,,,,,"The handle to an object was closed.
+
+Subject :
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Object:
+	Object Server:		Security
+	Handle ID:		0x27a4
+
+Process Information:
+	Process ID:		0x6a0
+	Process Name:		C:\Windows\System32\svchost.exe"
+2020-08-07T14:32:47.818000+00:00,wec.internal.cloudapp.net,MORDORDC$,4656,Security,C:\Windows\System32\svchost.exe,,,,,,"A handle to an object was requested.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Object:
+	Object Server:		Security
+	Object Type:		Key
+	Object Name:		\REGISTRY\MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+	Handle ID:		0x4b4
+	Resource Attributes:	-
+
+Process Information:
+	Process ID:		0x6a0
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Access Request Information:
+	Transaction ID:		{00000000-0000-0000-0000-000000000000}
+	Accesses:		READ_CONTROL
+				Query key value
+				Enumerate sub-keys
+				Notify about changes to keys
+				
+	Access Reasons:		-
+	Access Mask:		0x20019
+	Privileges Used for Access Check:	-
+	Restricted SID Count:	0"
+2020-08-07T14:32:47.819000+00:00,wec.internal.cloudapp.net,MORDORDC$,4663,Security,C:\Windows\System32\svchost.exe,,,,,,"An attempt was made to access an object.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Object:
+	Object Server:		Security
+	Object Type:		Key
+	Object Name:		\REGISTRY\MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+	Handle ID:		0x4b4
+	Resource Attributes:	-
+
+Process Information:
+	Process ID:		0x6a0
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Access Request Information:
+	Accesses:		Query key value
+				
+	Access Mask:		0x1"
+2020-08-07T14:32:47.821000+00:00,wec.internal.cloudapp.net,MORDORDC$,4658,Security,C:\Windows\System32\svchost.exe,,,,,,"The handle to an object was closed.
+
+Subject :
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Object:
+	Object Server:		Security
+	Handle ID:		0x4b4
+
+Process Information:
+	Process ID:		0x6a0
+	Process Name:		C:\Windows\System32\svchost.exe"
+2020-08-07T14:32:47.821000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,::,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		1696
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		::
+	Source Port:		54213
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	38"
+2020-08-07T14:32:47.821000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,fe80::3816:b2ee:1b9b:324b,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		1696
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		fe80::3816:b2ee:1b9b:324b
+	Source Port:		54213
+	Destination Address:	fe80::3816:b2ee:1b9b:324b
+	Destination Port:		389
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	65853
+	Layer Name:		Connect
+	Layer Run-Time ID:	50"
+2020-08-07T14:32:47.821000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,fe80::3816:b2ee:1b9b:324b,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		704
+	Application Name:	\device\harddiskvolume2\windows\system32\lsass.exe
+
+Network Information:
+	Direction:		Inbound
+	Source Address:		fe80::3816:b2ee:1b9b:324b
+	Source Port:		54213
+	Destination Address:	fe80::3816:b2ee:1b9b:324b
+	Destination Port:		389
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	65851
+	Layer Name:		Receive/Accept
+	Layer Run-Time ID:	46"
+2020-08-07T14:32:47.824000+00:00,wec.internal.cloudapp.net,MORDORDC$,4672,Security,,,,,,,"Special privileges assigned to new logon.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x2B6BB78
+
+Privileges:		SeSecurityPrivilege
+			SeBackupPrivilege
+			SeRestorePrivilege
+			SeTakeOwnershipPrivilege
+			SeDebugPrivilege
+			SeSystemEnvironmentPrivilege
+			SeLoadDriverPrivilege
+			SeImpersonatePrivilege
+			SeDelegateSessionUserImpersonatePrivilege
+			SeEnableDelegationPrivilege"
+2020-08-07T14:32:47.824000+00:00,wec.internal.cloudapp.net,MORDORDC$,4624,Security,-,,,,fe80::3816:b2ee:1b9b:324b,,"An account was successfully logged on.
+
+Subject:
+	Security ID:		S-1-0-0
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Information:
+	Logon Type:		3
+	Restricted Admin Mode:	-
+	Virtual Account:		No
+	Elevated Token:		Yes
+
+Impersonation Level:		Impersonation
+
+New Logon:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE.LOCAL
+	Logon ID:		0x2B6BB78
+	Linked Logon ID:		0x0
+	Network Account Name:	-
+	Network Account Domain:	-
+	Logon GUID:		{cb57a83c-383c-eb3a-703b-c7c9ffd72f9c}
+
+Process Information:
+	Process ID:		0x0
+	Process Name:		-
+
+Network Information:
+	Workstation Name:	-
+	Source Network Address:	fe80::3816:b2ee:1b9b:324b
+	Source Port:		54213
+
+Detailed Authentication Information:
+	Logon Process:		Kerberos
+	Authentication Package:	Kerberos
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon session is created. It is generated on the computer that was accessed.
+
+The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+
+The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+
+The network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The impersonation level field indicates the extent to which a process in the logon session can impersonate.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+2020-08-07T14:32:47.824000+00:00,wec.internal.cloudapp.net,MORDORDC$,4627,Security,,,,,,,"Group membership information.
+
+Subject:
+	Security ID:		S-1-0-0
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Type:			3
+
+New Logon:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE.LOCAL
+	Logon ID:		0x2B6BB78
+
+Event in sequence:		1 of 1
+
+Group Membership:			
+		%{S-1-5-32-544}
+		%{S-1-1-0}
+		%{S-1-5-32-554}
+		%{S-1-5-32-545}
+		%{S-1-5-32-555}
+		%{S-1-5-32-560}
+		%{S-1-5-2}
+		%{S-1-5-11}
+		%{S-1-5-15}
+		%{S-1-5-21-1363495622-3806888128-621328882-1000}
+		%{S-1-5-21-1363495622-3806888128-621328882-516}
+		%{S-1-5-9}
+		%{S-1-18-1}
+		%{S-1-5-21-1363495622-3806888128-621328882-572}
+		%{S-1-16-16384}
+
+The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+
+The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+
+This event is generated when the Audit Group Membership subcategory is configured.  The Logon ID field can be used to correlate this event with the corresponding user logon event as well as to any other security audit events generated during this logon session."
+2020-08-07T14:32:47.824000+00:00,wec.internal.cloudapp.net,MORDORDC$,4672,Security,,,,,,,"Special privileges assigned to new logon.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x2B6BC9C
+
+Privileges:		SeSecurityPrivilege
+			SeBackupPrivilege
+			SeRestorePrivilege
+			SeTakeOwnershipPrivilege
+			SeDebugPrivilege
+			SeSystemEnvironmentPrivilege
+			SeLoadDriverPrivilege
+			SeImpersonatePrivilege
+			SeDelegateSessionUserImpersonatePrivilege
+			SeEnableDelegationPrivilege"
+2020-08-07T14:32:47.826000+00:00,wec.internal.cloudapp.net,MORDORDC$,4624,Security,-,,,,::1,,"An account was successfully logged on.
+
+Subject:
+	Security ID:		S-1-0-0
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Information:
+	Logon Type:		3
+	Restricted Admin Mode:	-
+	Virtual Account:		No
+	Elevated Token:		Yes
+
+Impersonation Level:		Impersonation
+
+New Logon:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE.LOCAL
+	Logon ID:		0x2B6BC9C
+	Linked Logon ID:		0x0
+	Network Account Name:	-
+	Network Account Domain:	-
+	Logon GUID:		{cb57a83c-383c-eb3a-703b-c7c9ffd72f9c}
+
+Process Information:
+	Process ID:		0x0
+	Process Name:		-
+
+Network Information:
+	Workstation Name:	-
+	Source Network Address:	::1
+	Source Port:		0
+
+Detailed Authentication Information:
+	Logon Process:		Kerberos
+	Authentication Package:	Kerberos
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon session is created. It is generated on the computer that was accessed.
+
+The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+
+The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+
+The network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The impersonation level field indicates the extent to which a process in the logon session can impersonate.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+2020-08-07T14:32:47.826000+00:00,wec.internal.cloudapp.net,MORDORDC$,4627,Security,,,,,,,"Group membership information.
+
+Subject:
+	Security ID:		S-1-0-0
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Type:			3
+
+New Logon:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE.LOCAL
+	Logon ID:		0x2B6BC9C
+
+Event in sequence:		1 of 1
+
+Group Membership:			
+		%{S-1-5-32-544}
+		%{S-1-1-0}
+		%{S-1-5-32-554}
+		%{S-1-5-32-545}
+		%{S-1-5-32-555}
+		%{S-1-5-32-560}
+		%{S-1-5-2}
+		%{S-1-5-11}
+		%{S-1-5-15}
+		%{S-1-5-21-1363495622-3806888128-621328882-1000}
+		%{S-1-5-21-1363495622-3806888128-621328882-516}
+		%{S-1-5-9}
+		%{S-1-18-1}
+		%{S-1-5-21-1363495622-3806888128-621328882-572}
+		%{S-1-16-16384}
+
+The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+
+The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+
+This event is generated when the Audit Group Membership subcategory is configured.  The Logon ID field can be used to correlate this event with the corresponding user logon event as well as to any other security audit events generated during this logon session."
+2020-08-07T14:32:47.826000+00:00,wec.internal.cloudapp.net,,5158,Security,,,,,0.0.0.0,,"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		1696
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		54214
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36"
+2020-08-07T14:32:47.827000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,172.18.38.5,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		1696
+	Application Name:	\device\harddiskvolume2\windows\system32\svchost.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		172.18.38.5
+	Source Port:		54214
+	Destination Address:	172.18.38.5
+	Destination Port:		389
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	65854
+	Layer Name:		Connect
+	Layer Run-Time ID:	48"
+2020-08-07T14:32:47.828000+00:00,wec.internal.cloudapp.net,,5156,Security,,,,,172.18.38.5,,"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		704
+	Application Name:	\device\harddiskvolume2\windows\system32\lsass.exe
+
+Network Information:
+	Direction:		Inbound
+	Source Address:		172.18.38.5
+	Source Port:		54214
+	Destination Address:	172.18.38.5
+	Destination Port:		389
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	65852
+	Layer Name:		Receive/Accept
+	Layer Run-Time ID:	44"
+2020-08-07T14:32:47.835000+00:00,wec.internal.cloudapp.net,MORDORDC$,4672,Security,,,,,,,"Special privileges assigned to new logon.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x2B6BCE7
+
+Privileges:		SeSecurityPrivilege
+			SeBackupPrivilege
+			SeRestorePrivilege
+			SeTakeOwnershipPrivilege
+			SeDebugPrivilege
+			SeSystemEnvironmentPrivilege
+			SeLoadDriverPrivilege
+			SeImpersonatePrivilege
+			SeDelegateSessionUserImpersonatePrivilege
+			SeEnableDelegationPrivilege"
+2020-08-07T14:32:47.836000+00:00,wec.internal.cloudapp.net,MORDORDC$,4624,Security,-,,,,172.18.38.5,,"An account was successfully logged on.
+
+Subject:
+	Security ID:		S-1-0-0
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Information:
+	Logon Type:		3
+	Restricted Admin Mode:	-
+	Virtual Account:		No
+	Elevated Token:		Yes
+
+Impersonation Level:		Impersonation
+
+New Logon:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE.LOCAL
+	Logon ID:		0x2B6BCE7
+	Linked Logon ID:		0x0
+	Network Account Name:	-
+	Network Account Domain:	-
+	Logon GUID:		{cb57a83c-383c-eb3a-703b-c7c9ffd72f9c}
+
+Process Information:
+	Process ID:		0x0
+	Process Name:		-
+
+Network Information:
+	Workstation Name:	-
+	Source Network Address:	172.18.38.5
+	Source Port:		54214
+
+Detailed Authentication Information:
+	Logon Process:		Kerberos
+	Authentication Package:	Kerberos
+	Transited Services:	-
+	Package Name (NTLM only):	-
+	Key Length:		0
+
+This event is generated when a logon session is created. It is generated on the computer that was accessed.
+
+The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+
+The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+
+The network fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some cases.
+
+The impersonation level field indicates the extent to which a process in the logon session can impersonate.
+
+The authentication information fields provide detailed information about this specific logon request.
+	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+	- Transited services indicate which intermediate services have participated in this logon request.
+	- Package name indicates which sub-protocol was used among the NTLM protocols.
+	- Key length indicates the length of the generated session key. This will be 0 if no session key was requested."
+2020-08-07T14:32:47.836000+00:00,wec.internal.cloudapp.net,MORDORDC$,4627,Security,,,,,,,"Group membership information.
+
+Subject:
+	Security ID:		S-1-0-0
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Logon Type:			3
+
+New Logon:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE.LOCAL
+	Logon ID:		0x2B6BCE7
+
+Event in sequence:		1 of 1
+
+Group Membership:			
+		%{S-1-5-32-544}
+		%{S-1-1-0}
+		%{S-1-5-32-554}
+		%{S-1-5-32-545}
+		%{S-1-5-32-555}
+		%{S-1-5-32-560}
+		%{S-1-5-2}
+		%{S-1-5-11}
+		%{S-1-5-15}
+		%{S-1-5-21-1363495622-3806888128-621328882-1000}
+		%{S-1-5-21-1363495622-3806888128-621328882-516}
+		%{S-1-5-9}
+		%{S-1-18-1}
+		%{S-1-5-21-1363495622-3806888128-621328882-572}
+		%{S-1-16-16384}
+
+The subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+The logon type field indicates the kind of logon that occurred. The most common types are 2 (interactive) and 3 (network).
+
+The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was logged on.
+
+This event is generated when the Audit Group Membership subcategory is configured.  The Logon ID field can be used to correlate this event with the corresponding user logon event as well as to any other security audit events generated during this logon session."
+2020-08-07T14:32:47.837000+00:00,wec.internal.cloudapp.net,MORDORDC$,4690,Security,,,,,,,"An attempt was made to duplicate a handle to an object.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Source Handle Information:
+	Source Handle ID:	0x5e8
+	Source Process ID:	0x6a0
+
+New Handle Information:
+	Target Handle ID:	0x27bc
+	Target Process ID:	0x4"
+2020-08-07T14:32:47.838000+00:00,wec.internal.cloudapp.net,MORDORDC$,4658,Security,C:\Windows\System32\svchost.exe,,,,,,"The handle to an object was closed.
+
+Subject :
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Object:
+	Object Server:		Security
+	Handle ID:		0x27bc
+
+Process Information:
+	Process ID:		0x6a0
+	Process Name:		C:\Windows\System32\svchost.exe"
+2020-08-07T14:32:47.838000+00:00,wec.internal.cloudapp.net,MORDORDC$,4656,Security,C:\Windows\System32\svchost.exe,,,,,,"A handle to an object was requested.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Object:
+	Object Server:		Security
+	Object Type:		Key
+	Object Name:		\REGISTRY\MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+	Handle ID:		0x5e8
+	Resource Attributes:	-
+
+Process Information:
+	Process ID:		0x6a0
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Access Request Information:
+	Transaction ID:		{00000000-0000-0000-0000-000000000000}
+	Accesses:		READ_CONTROL
+				Query key value
+				Enumerate sub-keys
+				Notify about changes to keys
+				
+	Access Reasons:		-
+	Access Mask:		0x20019
+	Privileges Used for Access Check:	-
+	Restricted SID Count:	0"
+2020-08-07T14:32:47.840000+00:00,wec.internal.cloudapp.net,MORDORDC$,4663,Security,C:\Windows\System32\svchost.exe,,,,,,"An attempt was made to access an object.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		MORDORDC$
+	Account Domain:		THESHIRE
+	Logon ID:		0x3E7
+
+Object:
+	Object Server:		Security
+	Object Type:		Key
+	Object Name:		\REGISTRY\MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon
+	Handle ID:		0x5e8
+	Resource Attributes:	-
+
+Process Information:
+	Process ID:		0x6a0
+	Process Name:		C:\Windows\System32\svchost.exe
+
+Access Request Information:
+	Accesses:		Query key value
+				
+	Access Mask:		0x1"

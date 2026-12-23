@@ -1,0 +1,14 @@
+{
+  "scenario_id": "incident_mimikatz",
+  "title": "Vol d'identifiants LSASS (Mimikatz)",
+  "kind": "incident",
+  "expected_techniques": [
+    "T1003.001",
+    "T1003"
+  ],
+  "expected_min_priority": "haute",
+  "n_events": 1200,
+  "source_url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/empire_mimikatz_logonpasswords.zip",
+  "construction": "Échantillon OTRF réel centré sur la fenêtre d'attaque.",
+  "label_incident": 1
+}

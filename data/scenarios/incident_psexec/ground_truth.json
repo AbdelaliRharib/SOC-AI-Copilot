@@ -1,0 +1,15 @@
+{
+  "scenario_id": "incident_psexec",
+  "title": "Mouvement latéral PsExec",
+  "kind": "incident",
+  "expected_techniques": [
+    "T1021.002",
+    "T1021",
+    "T1569.002"
+  ],
+  "expected_min_priority": "haute",
+  "n_events": 1200,
+  "source_url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/empire_psexec_dcerpc_tcp_svcctl.zip",
+  "construction": "Échantillon OTRF réel centré sur la fenêtre d'attaque.",
+  "label_incident": 1
+}

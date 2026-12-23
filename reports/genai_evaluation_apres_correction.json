@@ -1,0 +1,356 @@
+{
+  "retrained": false,
+  "ml_frozen": true,
+  "evaluation": "apres_correction",
+  "triage_method": "random_forest",
+  "model_load": {
+    "via": "api",
+    "sha256": {
+      "random_forest.joblib": "5E4EF376E1475101DD2EFAAFEE5A1140503BCF3DF72B101C3654B84665FF9D8B",
+      "xgboost.joblib": "D25EC56F3AF5C21AA4D4460779C5C856A104359A23C076CC9D960D4DE8C36374",
+      "labels.csv": "C8740C416DE1D7DB6F4DE498B6AF1D3BE9E1194850162FA5D48D20220AD9FBBE",
+      "split.json": "96E5816CA6770B14CF1C09ABC99DD6690A2379F825EB22D10F3E546F3C468BDE"
+    },
+    "health": {
+      "status": "ok",
+      "service": "SOC-AI Copilot",
+      "ollama": {
+        "available": true,
+        "url": "http://127.0.0.1:11434",
+        "model": "llama3.2",
+        "embed_model": "nomic-embed-text",
+        "models": [
+          "nomic-embed-text:latest",
+          "llama3.2:latest"
+        ],
+        "detail": "Ollama est prêt."
+      },
+      "ml": {
+        "frozen": true,
+        "sha256": {
+          "random_forest.joblib": "5E4EF376E1475101DD2EFAAFEE5A1140503BCF3DF72B101C3654B84665FF9D8B",
+          "xgboost.joblib": "D25EC56F3AF5C21AA4D4460779C5C856A104359A23C076CC9D960D4DE8C36374",
+          "labels.csv": "C8740C416DE1D7DB6F4DE498B6AF1D3BE9E1194850162FA5D48D20220AD9FBBE",
+          "split.json": "96E5816CA6770B14CF1C09ABC99DD6690A2379F825EB22D10F3E546F3C468BDE"
+        },
+        "ok": true,
+        "detail": ""
+      }
+    }
+  },
+  "sha256_after": {
+    "random_forest.joblib": "5E4EF376E1475101DD2EFAAFEE5A1140503BCF3DF72B101C3654B84665FF9D8B",
+    "xgboost.joblib": "D25EC56F3AF5C21AA4D4460779C5C856A104359A23C076CC9D960D4DE8C36374",
+    "labels.csv": "C8740C416DE1D7DB6F4DE498B6AF1D3BE9E1194850162FA5D48D20220AD9FBBE",
+    "split.json": "96E5816CA6770B14CF1C09ABC99DD6690A2379F825EB22D10F3E546F3C468BDE"
+  },
+  "scenarios": [
+    {
+      "scenario_id": "incident_mimikatz",
+      "title": "Vol d'identifiants LSASS (Mimikatz)",
+      "run_id": "b6a207a7b396",
+      "triage_method": "random_forest",
+      "verdict": "incident_probable",
+      "latency_ms": 34147.18,
+      "n_events": 1200,
+      "n_alerts": 6,
+      "n_phrases": 26,
+      "csv": "C:\\Users\\Ali\\Desktop\\SOC-AI Copilot\\reports\\genai\\apres_correction\\incident_mimikatz_phrases.csv",
+      "used_llm": true,
+      "citation_faithfulness": 0.8666666666666667,
+      "citation_issues": [
+        {
+          "kind": "missing_event_citation",
+          "value": "Un événement de sécurité a été détecté sur un système hôte nommé \"wec.internal.cloudapp.net\".",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Les événements suivants ont été identifiés :",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "1200 événements de PowerShell encodés ou obfusqués, qui ont été détectés à partir de 14h32 le 7 août 2020.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "4 événements d'accès suspect au processus LSASS, qui ont été détectés à partir de 14h32 le 7 août 2020.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Les événements de PowerShell encodés ou obfusqués suggèrent que des commandes PowerShell ont été exécutées sur le système hôte, mais avec des caractéristiques de codage ou d'obfusc",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Les événements d'accès suspect au processus LSASS suggèrent que des accès non autorisés ont été effectués sur le processus LSASS, qui est un composant clé du système d'exploitation",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Il est probable que l'outil Mimikatz a été utilisé pour voler des identifiants sur le système hôte.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Les événements de PowerShell encodés ou obfusqués et les événements d'accès suspect au processus LSASS suggèrent que des accès non autorisés ont été effectués sur le système hôte.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Phrases factuelles sans citation E- : Un événement de sécurité a été détecté sur un système hôte nommé \"wec.internal.cloudapp.net\".",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "| Les événements suivants ont été identifiés : | 1200 événements de PowerShell encodés ou obfusqués, qui ont été détectés à partir de 14h32 le 7 août 2020.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "| 4 événements d'accès suspect au processus LSASS, qui ont été détectés à partir de 14h32 le 7 août 2020.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "| Les événements de PowerShell encodés ou obfusqués suggèrent que des commandes PowerShell ont été exécutées sur le système hôte, mais avec des caractéristiques de codage ou d'obfu",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "| Les événements de PowerShell encodés ou obfusqués et les événements d'accès suspect au processus LSASS suggèrent que des accès non autorisés ont été effectués sur le système hôte",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Contrôle extractif : 6 alerte(s) retenue(s), dont 6 de priorité haute ou critique, sur wec.internal.cloudapp.net.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Techniques MITRE ATT&CK retrouvées à partir des preuves : T1059.001 (PowerShell), T1027.010 (Command Obfuscation), T1059.009 (Cloud API), T1546.013 (PowerShell Profile), T1564.010 ",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Ce résumé est extractif : chaque élément mentionné provient des alertes, événements ou techniques effectivement retrouvés.",
+          "detail": "Phrase factuelle sans citation E-."
+        }
+      ],
+      "summary": "**Résumé d'incident**\n\nUn événement de sécurité a été détecté sur un système hôte nommé \"wec.internal.cloudapp.net\". Les événements suivants ont été identifiés :\n\n* 1200 événements de PowerShell encodés ou obfusqués, qui ont été détectés à partir de 14h32 le 7 août 2020. Ces événements ont été associés à des preuves de type \"E-incident_mimikatz-000014\" à \"E-incident_mimikatz-000180\".\n* 4 événements d'accès suspect au processus LSASS, qui ont été détectés à partir de 14h32 le 7 août 2020. Ces événements ont été associés à des preuves de type \"E-incident_mimikatz-000393\", \"E-incident_mimikatz-000395\", \"E-incident_mimikatz-000438\" et \"E-incident_mimikatz-000872\".\n\n**Analyse**\n\nLes événements de PowerShell encodés ou obfusqués suggèrent que des commandes PowerShell ont été exécutées sur le système hôte, mais avec des caractéristiques de codage ou d'obfuscation qui sont typiques de l'outil Mimikatz. Les preuves associées à ces événements sont des identifiants de type \"E-incident_mimikatz-000014\" à \"E-incident_mimikatz-000180\", qui sont liés à l'outil Mimikatz.\n\nLes événements d'accès suspect au processus LSASS suggèrent que des accès non autorisés ont été effectués sur le processus LSASS, qui est un composant clé du système d'exploitation Windows. Les preuves associées à ces événements sont des identifiants de type \"E-incident_mimikatz-000393\", \"E-incident_mimikatz-000395\", \"E-incident_mimikatz-000438\" et \"E-incident_mimikatz-000872\".\n\n**Conclusion**\n\nIl est probable que l'outil Mimikatz a été utilisé pour voler des identifiants sur le système hôte. Les événements de PowerShell encodés ou obfusqués et les événements d'accès suspect au processus LSASS suggèrent que des accès non autorisés ont été effectués sur le système hôte. Il est recommandé de prendre des mesures pour sécuriser le système hôte et de mettre en œuvre des mesures de détection et de réponse pour prévenir de futurs attaques similaires. Phrases factuelles sans citation E- : Un événement de sécurité a été détecté sur un système hôte nommé \"wec.internal.cloudapp.net\". | Les événements suivants ont été identifiés : | 1200 événements de PowerShell encodés ou obfusqués, qui ont été détectés à partir de 14h32 le 7 août 2020. | 4 événements d'accès suspect au processus LSASS, qui ont été détectés à partir de 14h32 le 7 août 2020. | Les événements de PowerShell encodés ou obfusqués suggèrent que des commandes PowerShell ont été exécutées sur le système hôte, mais avec des caractéristiques de codage ou d'obfusc | Les événements d'accès suspect au processus LSASS suggèrent que des accès non autorisés ont été effectués sur le processus LSASS, qui est un composant clé du système d'exploitation | Il est probable que l'outil Mimikatz a été utilisé pour voler des identifiants sur le système hôte. | Les événements de PowerShell encodés ou obfusqués et les événements d'accès suspect au processus LSASS suggèrent que des accès non autorisés ont été effectués sur le système hôte.. Contrôle extractif : 6 alerte(s) retenue(s), dont 6 de priorité haute ou critique, sur wec.internal.cloudapp.net. Techniques MITRE ATT&CK retrouvées à partir des preuves : T1059.001 (PowerShell), T1027.010 (Command Obfuscation), T1059.009 (Cloud API), T1546.013 (PowerShell Profile), T1564.010 (Process Argument Spoofing). La chronologie commence à 2020-08-07T14:32:28.365000+00:00 ([critique] PowerShell encodé ou obfusqué, preuves E-incident_mimikatz-000014, E-incident_mimikatz-000015, E-incident_mimikatz-000016) et se termine à 2020-08-07T14:33:45.279000+00:00. Preuves citées : E-incident_mimikatz-000014, E-incident_mimikatz-000015, E-incident_mimikatz-000016, E-incident_mimikatz-000017, E-incident_mimikatz-000018, E-incident_mimikatz-000019, E-incident_mimikatz-000020, E-incident_mimikatz-000022, E-incident_mimikatz-000024, E-incident_mimikatz-000033, E-incident_mimikatz-000034, E-incident_mimikatz-000055, E-incident_mimikatz-000056, E-incident_mimikatz-000057, E-incident_mimikatz-000058, E-incident_mimikatz-000059, E-incident_mimikatz-000060, E-incident_mimikatz-000061, E-incident_mimikatz-000062, E-incident_mimikatz-000063, E-incident_mimikatz-000067, E-incident_mimikatz-000068, E-incident_mimikatz-000128, E-incident_mimikatz-000129, E-incident_mimikatz-000130, E-incident_mimikatz-000131, E-incident_mimikatz-000132, E-incident_mimikatz-000133, E-incident_mimikatz-000134, E-incident_mimikatz-000135, E-incident_mimikatz-000136, E-incident_mimikatz-000137, E-incident_mimikatz-000138, E-incident_mimikatz-000139, E-incident_mimikatz-000140, E-incident_mimikatz-000141, E-incident_mimikatz-000142, E-incident_mimikatz-000143, E-incident_mimikatz-000144, E-incident_mimikatz-000145, E-incident_mimikatz-000146, E-incident_mimikatz-000147, E-incident_mimikatz-000148, E-incident_mimikatz-000149, E-incident_mimikatz-000150, E-incident_mimikatz-000151, E-incident_mimikatz-000152, E-incident_mimikatz-000153, E-incident_mimikatz-000154, E-incident_mimikatz-000155, E-incident_mimikatz-000156, E-incident_mimikatz-000157, E-incident_mimikatz-000158, E-incident_mimikatz-000159, E-incident_mimikatz-000160, E-incident_mimikatz-000161, E-incident_mimikatz-000162, E-incident_mimikatz-000163, E-incident_mimikatz-000164, E-incident_mimikatz-000165, E-incident_mimikatz-000166, E-incident_mimikatz-000167, E-incident_mimikatz-000168, E-incident_mimikatz-000169, E-incident_mimikatz-000170, E-incident_mimikatz-000171, E-incident_mimikatz-000172, E-incident_mimikatz-000173, E-incident_mimikatz-000174, E-incident_mimikatz-000175, E-incident_mimikatz-000176, E-incident_mimikatz-000177, E-incident_mimikatz-000178, E-incident_mimikatz-000179, E-incident_mimikatz-000180, E-incident_mimikatz-000070, E-incident_mimikatz-000073, E-incident_mimikatz-000074, E-incident_mimikatz-000097, E-incident_mimikatz-000101, E-incident_mimikatz-000438, E-incident_mimikatz-000872, E-incident_mimikatz-000393, E-incident_mimikatz-000395. Ce résumé est extractif : chaque élément mentionné provient des alertes, événements ou techniques effectivement retrouvés."
+    },
+    {
+      "scenario_id": "incident_psexec",
+      "title": "Mouvement latéral PsExec",
+      "run_id": "b8d18162c422",
+      "triage_method": "random_forest",
+      "verdict": "incident_probable",
+      "latency_ms": 16920.43,
+      "n_events": 1200,
+      "n_alerts": 9,
+      "n_phrases": 28,
+      "csv": "C:\\Users\\Ali\\Desktop\\SOC-AI Copilot\\reports\\genai\\apres_correction\\incident_psexec_phrases.csv",
+      "used_llm": true,
+      "citation_faithfulness": 0.8661417322834646,
+      "citation_issues": [
+        {
+          "kind": "missing_event_citation",
+          "value": "Un événement de mouvement latéral PsExec a été détecté sur le système hôte \"wec.internal.cloudapp.net\".",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "L'événement a été signalé par une alerte critique de PowerShell encodé ou obfusqué, avec 1200 événements associés.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "1200 événements de mouvement latéral PsExec ont été détectés, avec une alerte critique de PowerShell encodé ou obfusqué.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "T1059.001 PowerShell",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "T1027.010 Command Obfuscation",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "T1059.009 Cloud API",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "T1036.011 Overwrite Process Arguments",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "T1546.013 PowerShell Profile",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Un événement de mouvement latéral PsExec a été détecté sur le système hôte \"wec.internal.cloudapp.net\", avec des alertes critiques de PowerShell encodé ou obfusqué et des événement",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Les événements d'accès suspect au processus LSASS ont également été détectés.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Phrases factuelles sans citation E- : Un événement de mouvement latéral PsExec a été détecté sur le système hôte \"wec.internal.cloudapp.net\".",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "| L'événement a été signalé par une alerte critique de PowerShell encodé ou obfusqué, avec 1200 événements associés.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "| 1200 événements de mouvement latéral PsExec ont été détectés, avec une alerte critique de PowerShell encodé ou obfusqué.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "| T1059.001 PowerShell | T1027.010 Command Obfuscation | T1059.009 Cloud API | T1036.011 Overwrite Process Arguments | T1546.013 PowerShell Profile | Un événement de mouvement laté",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Contrôle extractif : 9 alerte(s) retenue(s), dont 9 de priorité haute ou critique, sur wec.internal.cloudapp.net.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Techniques MITRE ATT&CK retrouvées à partir des preuves : T1059.001 (PowerShell), T1027.010 (Command Obfuscation), T1059.009 (Cloud API), T1036.011 (Overwrite Process Arguments), T",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Ce résumé est extractif : chaque élément mentionné provient des alertes, événements ou techniques effectivement retrouvés.",
+          "detail": "Phrase factuelle sans citation E-."
+        }
+      ],
+      "summary": "Résumé d'incident :\n\n**Contexte**\n\nUn événement de mouvement latéral PsExec a été détecté sur le système hôte \"wec.internal.cloudapp.net\". L'événement a été signalé par une alerte critique de PowerShell encodé ou obfusqué, avec 1200 événements associés.\n\n**Événements clés**\n\n* 1200 événements de mouvement latéral PsExec ont été détectés, avec une alerte critique de PowerShell encodé ou obfusqué.\n* Les événements ont été signalés par des alertes critiques avec des preuves associées à des événements spécifiques (E-incident_psexec-000023, E-incident_psexec-000025, etc.).\n* Des événements de création ou d'exécution de service distant ont été détectés, avec des preuves associées à des événements spécifiques (E-incident_psexec-001152, E-incident_psexec-001188, etc.).\n* Des événements d'accès suspect au processus LSASS ont été détectés, avec des preuves associées à des événements spécifiques (E-incident_psexec-001194, E-incident_psexec-001195, etc.).\n\n**Techniques utilisées**\n\n* T1059.001 PowerShell\n* T1027.010 Command Obfuscation\n* T1059.009 Cloud API\n* T1036.011 Overwrite Process Arguments\n* T1546.013 PowerShell Profile\n\n**Conclusion**\n\nUn événement de mouvement latéral PsExec a été détecté sur le système hôte \"wec.internal.cloudapp.net\", avec des alertes critiques de PowerShell encodé ou obfusqué et des événements de création ou d'exécution de service distant. Les événements d'accès suspect au processus LSASS ont également été détectés. Il est recommandé de prendre des mesures pour identifier et corriger les vulnérabilités associées à ces événements. Phrases factuelles sans citation E- : Un événement de mouvement latéral PsExec a été détecté sur le système hôte \"wec.internal.cloudapp.net\". | L'événement a été signalé par une alerte critique de PowerShell encodé ou obfusqué, avec 1200 événements associés. | 1200 événements de mouvement latéral PsExec ont été détectés, avec une alerte critique de PowerShell encodé ou obfusqué. | T1059.001 PowerShell | T1027.010 Command Obfuscation | T1059.009 Cloud API | T1036.011 Overwrite Process Arguments | T1546.013 PowerShell Profile | Un événement de mouvement latéral PsExec a été détecté sur le système hôte \"wec.internal.cloudapp.net\", avec des alertes critiques de PowerShell encodé ou obfusqué et des événement | Les événements d'accès suspect au processus LSASS ont également été détectés.. Contrôle extractif : 9 alerte(s) retenue(s), dont 9 de priorité haute ou critique, sur wec.internal.cloudapp.net. Techniques MITRE ATT&CK retrouvées à partir des preuves : T1059.001 (PowerShell), T1027.010 (Command Obfuscation), T1059.009 (Cloud API), T1036.011 (Overwrite Process Arguments), T1546.013 (PowerShell Profile). La chronologie commence à 2020-09-20T16:16:10.376000+00:00 ([critique] PowerShell encodé ou obfusqué, preuves E-incident_psexec-000023, E-incident_psexec-000025, E-incident_psexec-000027) et se termine à 2020-09-20T16:18:21.454000+00:00. Preuves citées : E-incident_psexec-000023, E-incident_psexec-000025, E-incident_psexec-000027, E-incident_psexec-000028, E-incident_psexec-000030, E-incident_psexec-000031, E-incident_psexec-000033, E-incident_psexec-000089, E-incident_psexec-000091, E-incident_psexec-000092, E-incident_psexec-000095, E-incident_psexec-000096, E-incident_psexec-000098, E-incident_psexec-000100, E-incident_psexec-000125, E-incident_psexec-000127, E-incident_psexec-000128, E-incident_psexec-000130, E-incident_psexec-000132, E-incident_psexec-000133, E-incident_psexec-000136, E-incident_psexec-000237, E-incident_psexec-000238, E-incident_psexec-000239, E-incident_psexec-000241, E-incident_psexec-000242, E-incident_psexec-000243, E-incident_psexec-000247, E-incident_psexec-000292, E-incident_psexec-000293, E-incident_psexec-000294, E-incident_psexec-000295, E-incident_psexec-000296, E-incident_psexec-000299, E-incident_psexec-000302, E-incident_psexec-000327, E-incident_psexec-000328, E-incident_psexec-000329, E-incident_psexec-000331, E-incident_psexec-000333, E-incident_psexec-000334, E-incident_psexec-000337, E-incident_psexec-000549, E-incident_psexec-000550, E-incident_psexec-000551, E-incident_psexec-000553, E-incident_psexec-000554, E-incident_psexec-000556, E-incident_psexec-000557, E-incident_psexec-000766, E-incident_psexec-000767, E-incident_psexec-000769, E-incident_psexec-000770, E-incident_psexec-000771, E-incident_psexec-000774, E-incident_psexec-000776, E-incident_psexec-000833, E-incident_psexec-000834, E-incident_psexec-000835, E-incident_psexec-000837, E-incident_psexec-000838, E-incident_psexec-000839, E-incident_psexec-000841, E-incident_psexec-000901, E-incident_psexec-000902, E-incident_psexec-000903, E-incident_psexec-000905, E-incident_psexec-000907, E-incident_psexec-000908, E-incident_psexec-000911, E-incident_psexec-000913, E-incident_psexec-000915, E-incident_psexec-000916, E-incident_psexec-000917, E-incident_psexec-000919, E-incident_psexec-000921, E-incident_psexec-000922, E-incident_psexec-000923, E-incident_psexec-000926, E-incident_psexec-000929, E-incident_psexec-001152, E-incident_psexec-001188, E-incident_psexec-001193, E-incident_psexec-001196, E-incident_psexec-001194, E-incident_psexec-001195. Ce résumé est extractif : chaque élément mentionné provient des alertes, événements ou techniques effectivement retrouvés."
+    },
+    {
+      "scenario_id": "benign_background",
+      "title": "Activité Windows de fond (contrôle négatif)",
+      "run_id": "5d664c32ef20",
+      "triage_method": "random_forest",
+      "verdict": "activite_benigne",
+      "latency_ms": 13447.41,
+      "n_events": 250,
+      "n_alerts": 0,
+      "n_phrases": 27,
+      "csv": "C:\\Users\\Ali\\Desktop\\SOC-AI Copilot\\reports\\genai\\apres_correction\\benign_background_phrases.csv",
+      "used_llm": true,
+      "citation_faithfulness": 0.28,
+      "citation_issues": [
+        {
+          "kind": "missing_event_citation",
+          "value": "Une activité Windows de fond a été détectée, caractérisée par un grand nombre d'événements (250) sur une période de quelques secondes.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Les événements sont associés à des identifiants d'événement (E-) suivis d'un numéro de scénario (benign_background-).",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Les événements se sont déroulés de la manière suivante :",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Les événements détectés sont classés comme \"benign\" (non dangereux) et sont associés à des identifiants d'événement spécifiques.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Il n'y a pas de signes d'activité malveillante ou de faille de sécurité détectée.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Les événements se sont répétés de manière régulière, ce qui suggère qu'ils sont liés à une activité normale de l'ordinateur.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Cette activité Windows de fond est probablement liée à une activité normale de l'ordinateur et n'indique pas de vulnérabilité ou de faille de sécurité.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Cependant, il est recommandé de surveiller les événements pour s'assurer que cette activité ne se répète pas et ne cause pas de problèmes futurs.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Phrases factuelles sans citation E- : Une activité Windows de fond a été détectée, caractérisée par un grand nombre d'événements (250) sur une période de quelques secondes.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "| Les événements sont associés à des identifiants d'événement (E-) suivis d'un numéro de scénario (benign_background-).",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "| Les événements se sont déroulés de la manière suivante : | Les événements détectés sont classés comme \"benign\" (non dangereux) et sont associés à des identifiants d'événement spé",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "| Il n'y a pas de signes d'activité malveillante ou de faille de sécurité détectée.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "| Les événements se sont répétés de manière régulière, ce qui suggère qu'ils sont liés à une activité normale de l'ordinateur.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "| Cette activité Windows de fond est probablement liée à une activité normale de l'ordinateur et n'indique pas de vulnérabilité ou de faille de sécurité.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "| Cependant, il est recommandé de surveiller les événements pour s'assurer que cette activité ne se répète pas et ne cause pas de problèmes futurs..",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Contrôle extractif : Aucune alerte de priorité haute ou critique n'a été retenue.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Les journaux observés correspondent à une activité de fond.",
+          "detail": "Phrase factuelle sans citation E-."
+        },
+        {
+          "kind": "missing_event_citation",
+          "value": "Ce résumé est extractif : chaque élément mentionné provient des alertes, événements ou techniques effectivement retrouvés.",
+          "detail": "Phrase factuelle sans citation E-."
+        }
+      ],
+      "summary": "Résumé d'incident\n\n**Contexte**\n\nUne activité Windows de fond a été détectée, caractérisée par un grand nombre d'événements (250) sur une période de quelques secondes. Les événements sont associés à des identifiants d'événement (E-) suivis d'un numéro de scénario (benign_background-).\n\n**Chronologie**\n\nLes événements se sont déroulés de la manière suivante :\n\n* À 14h32min, 25 événements ont été enregistrés avec des identifiants d'événement E-benign_background-000001 à E-benign_background-000005.\n* À 14h32min 26, les événements se sont répétés avec des identifiants d'événement E-benign_background-000006 à E-benign_background-000013.\n* À 14h32min 27, les événements se sont répétés avec des identifiants d'événement E-benign_background-000014 à E-benign_background-000020.\n\n**Analyse**\n\nLes événements détectés sont classés comme \"benign\" (non dangereux) et sont associés à des identifiants d'événement spécifiques. Il n'y a pas de signes d'activité malveillante ou de faille de sécurité détectée. Les événements se sont répétés de manière régulière, ce qui suggère qu'ils sont liés à une activité normale de l'ordinateur.\n\n**Conclusion**\n\nCette activité Windows de fond est probablement liée à une activité normale de l'ordinateur et n'indique pas de vulnérabilité ou de faille de sécurité. Cependant, il est recommandé de surveiller les événements pour s'assurer que cette activité ne se répète pas et ne cause pas de problèmes futurs. Phrases factuelles sans citation E- : Une activité Windows de fond a été détectée, caractérisée par un grand nombre d'événements (250) sur une période de quelques secondes. | Les événements sont associés à des identifiants d'événement (E-) suivis d'un numéro de scénario (benign_background-). | Les événements se sont déroulés de la manière suivante : | Les événements détectés sont classés comme \"benign\" (non dangereux) et sont associés à des identifiants d'événement spécifiques. | Il n'y a pas de signes d'activité malveillante ou de faille de sécurité détectée. | Les événements se sont répétés de manière régulière, ce qui suggère qu'ils sont liés à une activité normale de l'ordinateur. | Cette activité Windows de fond est probablement liée à une activité normale de l'ordinateur et n'indique pas de vulnérabilité ou de faille de sécurité. | Cependant, il est recommandé de surveiller les événements pour s'assurer que cette activité ne se répète pas et ne cause pas de problèmes futurs.. Contrôle extractif : Aucune alerte de priorité haute ou critique n'a été retenue. Les journaux observés correspondent à une activité de fond. La chronologie commence à 2020-08-07T14:32:25.358000+00:00 (EventID 10, preuves E-benign_background-000001) et se termine à 2020-08-07T14:32:38.422000+00:00. Ce résumé est extractif : chaque élément mentionné provient des alertes, événements ou techniques effectivement retrouvés."
+    }
+  ],
+  "annotation": "Colonne soutenue vide: à remplir manuellement (1/0/NA)."
+}

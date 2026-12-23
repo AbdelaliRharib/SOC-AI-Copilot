@@ -1,0 +1,195 @@
+{
+  "demo_scenarios_excluded_from_ml": [
+    "benign_background",
+    "incident_mimikatz",
+    "incident_psexec"
+  ],
+  "demo_otrf_datasets_excluded_from_ml": [
+    "empire_mimikatz_logonpasswords",
+    "empire_psexec_dcerpc_tcp_svcctl"
+  ],
+  "normal_activity_source": {
+    "dataset_id": "nextron_win2022_evtx",
+    "split": "test",
+    "source_kind": "normal_activity",
+    "url": "https://github.com/NextronSystems/evtx-baseline/releases/download/v0.8.5/win2022-evtx.tgz",
+    "description": "Journaux EVTX goodware Windows Server 2022 : installation de logiciels et interaction utilisateur de base (NextronSystems/evtx-baseline)."
+  },
+  "datasets": [
+    {
+      "dataset_id": "psh_lsass_memory_dump_comsvcs",
+      "split": "train",
+      "source_kind": "otrf_attack",
+      "url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/psh_lsass_memory_dump_comsvcs.zip",
+      "log_path": "data/ml/corpus/psh_lsass_memory_dump_comsvcs.csv",
+      "n_events": 184,
+      "n_alerts": 2,
+      "tactic": "credential_access"
+    },
+    {
+      "dataset_id": "empire_mimikatz_sam_access",
+      "split": "train",
+      "source_kind": "otrf_attack",
+      "url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/empire_mimikatz_sam_access.zip",
+      "log_path": "data/ml/corpus/empire_mimikatz_sam_access.csv",
+      "n_events": 12349,
+      "n_alerts": 11,
+      "tactic": "credential_access"
+    },
+    {
+      "dataset_id": "empire_shell_net_localgroup_administrators",
+      "split": "train",
+      "source_kind": "otrf_attack",
+      "url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/discovery/host/empire_shell_net_localgroup_administrators.zip",
+      "log_path": "data/ml/corpus/empire_shell_net_localgroup_administrators.csv",
+      "n_events": 884,
+      "n_alerts": 4,
+      "tactic": "discovery"
+    },
+    {
+      "dataset_id": "cmd_seatbelt_group_user",
+      "split": "train",
+      "source_kind": "otrf_attack",
+      "url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/discovery/host/cmd_seatbelt_group_user.zip",
+      "log_path": "data/ml/corpus/cmd_seatbelt_group_user.csv",
+      "n_events": 451,
+      "n_alerts": 1,
+      "tactic": "discovery"
+    },
+    {
+      "dataset_id": "empire_launcher_vbs",
+      "split": "train",
+      "source_kind": "otrf_attack",
+      "url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/execution/host/empire_launcher_vbs.zip",
+      "log_path": "data/ml/corpus/empire_launcher_vbs.csv",
+      "n_events": 2067,
+      "n_alerts": 8,
+      "tactic": "execution"
+    },
+    {
+      "dataset_id": "psh_powershell_httplistener",
+      "split": "train",
+      "source_kind": "otrf_attack",
+      "url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/execution/host/psh_powershell_httplistener.zip",
+      "log_path": "data/ml/corpus/psh_powershell_httplistener.csv",
+      "n_events": 110,
+      "n_alerts": 0,
+      "tactic": "execution"
+    },
+    {
+      "dataset_id": "empire_persistence_registry_modification_run_keys_standard_user",
+      "split": "train",
+      "source_kind": "otrf_attack",
+      "url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/persistence/host/empire_persistence_registry_modification_run_keys_standard_user.zip",
+      "log_path": "data/ml/corpus/empire_persistence_registry_modification_run_keys_standard_user.csv",
+      "n_events": 40569,
+      "n_alerts": 23,
+      "tactic": "persistence"
+    },
+    {
+      "dataset_id": "cmd_mshta_javascript_getobject_sct",
+      "split": "train",
+      "source_kind": "otrf_attack",
+      "url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/cmd_mshta_javascript_getobject_sct.zip",
+      "log_path": "data/ml/corpus/cmd_mshta_javascript_getobject_sct.csv",
+      "n_events": 1151,
+      "n_alerts": 1,
+      "tactic": "defense_evasion"
+    },
+    {
+      "dataset_id": "empire_uac_shellapi_fodhelper",
+      "split": "train",
+      "source_kind": "otrf_attack",
+      "url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/privilege_escalation/host/empire_uac_shellapi_fodhelper.zip",
+      "log_path": "data/ml/corpus/empire_uac_shellapi_fodhelper.csv",
+      "n_events": 4139,
+      "n_alerts": 12,
+      "tactic": "privilege_escalation"
+    },
+    {
+      "dataset_id": "msf_record_mic",
+      "split": "train",
+      "source_kind": "otrf_attack",
+      "url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/collection/host/msf_record_mic.zip",
+      "log_path": "data/ml/corpus/msf_record_mic.csv",
+      "n_events": 6202,
+      "n_alerts": 2,
+      "tactic": "collection"
+    },
+    {
+      "dataset_id": "rdp_interactive_taskmanager_lsass_dump",
+      "split": "test",
+      "source_kind": "otrf_attack",
+      "url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/credential_access/host/rdp_interactive_taskmanager_lsass_dump.zip",
+      "log_path": "data/ml/corpus/rdp_interactive_taskmanager_lsass_dump.csv",
+      "n_events": 5489,
+      "n_alerts": 3,
+      "tactic": "credential_access"
+    },
+    {
+      "dataset_id": "cmd_wevtutil_modify_security_eventlog_path",
+      "split": "test",
+      "source_kind": "otrf_attack",
+      "url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/defense_evasion/host/cmd_wevtutil_modify_security_eventlog_path.zip",
+      "log_path": "data/ml/corpus/cmd_wevtutil_modify_security_eventlog_path.csv",
+      "n_events": 25208,
+      "n_alerts": 12,
+      "tactic": "defense_evasion"
+    },
+    {
+      "dataset_id": "covenant_dcom_registerxll",
+      "split": "test",
+      "source_kind": "otrf_attack",
+      "url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/covenant_dcom_registerxll.zip",
+      "log_path": "data/ml/corpus/covenant_dcom_registerxll.csv",
+      "n_events": 5504,
+      "n_alerts": 3,
+      "tactic": "lateral_movement"
+    },
+    {
+      "dataset_id": "empire_smbexec_dcerpc_smb_svcctl",
+      "split": "test",
+      "source_kind": "otrf_attack",
+      "url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/empire_smbexec_dcerpc_smb_svcctl.zip",
+      "log_path": "data/ml/corpus/empire_smbexec_dcerpc_smb_svcctl.csv",
+      "n_events": 7504,
+      "n_alerts": 18,
+      "tactic": "lateral_movement"
+    },
+    {
+      "dataset_id": "covenant_psremoting_command",
+      "split": "test",
+      "source_kind": "otrf_attack",
+      "url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/covenant_psremoting_command.zip",
+      "log_path": "data/ml/corpus/covenant_psremoting_command.csv",
+      "n_events": 4284,
+      "n_alerts": 3,
+      "tactic": "lateral_movement"
+    },
+    {
+      "dataset_id": "schtask_create",
+      "split": "test",
+      "source_kind": "otrf_attack",
+      "url": "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/datasets/atomic/windows/lateral_movement/host/schtask_create.zip",
+      "log_path": "data/ml/corpus/schtask_create.csv",
+      "n_events": 1041,
+      "n_alerts": 0,
+      "tactic": "lateral_movement"
+    },
+    {
+      "dataset_id": "nextron_win2022_evtx",
+      "split": "test",
+      "source_kind": "normal_activity",
+      "url": "https://github.com/NextronSystems/evtx-baseline/releases/download/v0.8.5/win2022-evtx.tgz",
+      "log_path": "data/ml/corpus/nextron_win2022_evtx.jsonl",
+      "n_events": 182868,
+      "n_alerts": 13,
+      "tactic": null
+    }
+  ],
+  "notes": [
+    "Le split est fait par dataset, jamais par alerte.",
+    "Les 3 scénarios de démo ne font pas partie du corpus ML.",
+    "La colonne label de labels.csv est volontairement vide."
+  ]
+}
