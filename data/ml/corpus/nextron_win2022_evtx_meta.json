@@ -1,0 +1,12 @@
+{
+  "output": "C:\\Users\\Ali\\Desktop\\SOC-AI Copilot\\data\\ml\\corpus\\nextron_win2022_evtx.jsonl",
+  "channel_counts": {
+    "Microsoft-Windows-Sysmon%4Operational.evtx": 158770,
+    "Security.evtx": 22085,
+    "System.evtx": 1663,
+    "Microsoft-Windows-PowerShell%4Operational.evtx": 42,
+    "Windows PowerShell.evtx": 54,
+    "Application.evtx": 254
+  },
+  "n_events": 182868
+}

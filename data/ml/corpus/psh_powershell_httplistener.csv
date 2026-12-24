@@ -1,0 +1,1265 @@
+Message,EventID,SourceName,TimeCreated,Hostname,Task,Level,Keywords,Channel,ProviderGuid,@timestamp,SourcePort,LayerName,SourceAddress,Protocol,ProcessId,LayerRTID,FilterRTID,Application,RemoteMachineID,Direction,DestPort,RemoteUserID,DestAddress,ProcessID,GrantedAccess,SourceThreadId,SourceImage,CallTrace,UtcTime,TargetProcessGUID,SourceProcessId,RuleName,SourceProcessGUID,TargetProcessId,TargetImage,ProcessGuid,Image,Details,EventType,TargetObject,Hashes,Signature,Company,ImageLoaded,FileVersion,Description,SignatureStatus,Product,Signed,OriginalFileName,QueryName,QueryStatus,QueryResults
+"The audit log was cleared.
+Subject:
+	Security ID:	S-1-5-21-3940915590-64593676-1414006259-500
+	Account Name:	wardog
+	Domain Name:	WORKSTATION5
+	Logon ID:	0xC61D9",1102,Microsoft-Windows-Eventlog,2020-11-02T04:12:58.211Z,WORKSTATION5,104,4,0x4020000000000000,Security,{fc65ddd8-d6ef-4962-83d5-6e5cfe9ce148},2020-11-02T04:12:58.211Z,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		3428
+	Application Name:	\device\harddiskvolume2\windowsazure\guestagent_2.7.41491.993_2020-10-08_063613\guestagent\windowsazureguestagent.exe
+
+Network Information:
+	Source Address:		0.0.0.0
+	Source Port:		52625
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36",5158,Microsoft-Windows-Security-Auditing,2020-11-02T04:12:59.321Z,WORKSTATION5,12810,0,0x8020000000000000,Security,{54849625-5478-4994-a5ba-3e3b0328c30d},2020-11-02T04:12:59.321Z,52625,%%14608,0.0.0.0,6,3428,36,0,\device\harddiskvolume2\windowsazure\guestagent_2.7.41491.993_2020-10-08_063613\guestagent\windowsazureguestagent.exe,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+"The Windows Filtering Platform has permitted a connection.
+
+Application Information:
+	Process ID:		3428
+	Application Name:	\device\harddiskvolume2\windowsazure\guestagent_2.7.41491.993_2020-10-08_063613\guestagent\windowsazureguestagent.exe
+
+Network Information:
+	Direction:		Outbound
+	Source Address:		192.168.2.5
+	Source Port:		52625
+	Destination Address:	168.63.129.16
+	Destination Port:		80
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	69895
+	Layer Name:		Connect
+	Layer Run-Time ID:	48",5156,Microsoft-Windows-Security-Auditing,2020-11-02T04:12:59.321Z,WORKSTATION5,12810,0,0x8020000000000000,Security,{54849625-5478-4994-a5ba-3e3b0328c30d},2020-11-02T04:12:59.321Z,52625,%%14611,192.168.2.5,6,,48,69895,\device\harddiskvolume2\windowsazure\guestagent_2.7.41491.993_2020-10-08_063613\guestagent\windowsazureguestagent.exe,S-1-0-0,%%14593,80,S-1-0-0,168.63.129.16,3428,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		4
+	Application Name:	System
+
+Network Information:
+	Source Address:		::
+	Source Port:		8000
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	36",5158,Microsoft-Windows-Security-Auditing,2020-11-02T04:13:01.819Z,WORKSTATION5,12810,0,0x8020000000000000,Security,{54849625-5478-4994-a5ba-3e3b0328c30d},2020-11-02T04:13:01.819Z,8000,%%14608,::,6,4,36,0,System,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+"The Windows Filtering Platform has permitted a bind to a local port.
+
+Application Information:
+	Process ID:		4
+	Application Name:	System
+
+Network Information:
+	Source Address:		::
+	Source Port:		8000
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Resource Assignment
+	Layer Run-Time ID:	38",5158,Microsoft-Windows-Security-Auditing,2020-11-02T04:13:01.819Z,WORKSTATION5,12810,0,0x8020000000000000,Security,{54849625-5478-4994-a5ba-3e3b0328c30d},2020-11-02T04:13:01.819Z,8000,%%14608,::,6,4,38,0,System,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+"The Windows Filtering Platform has permitted an application or service to listen on a port for incoming connections.
+
+Application Information:
+	Process ID:		4
+	Application Name:	System
+
+Network Information:
+	Source Address:		::
+	Source Port:		8000
+	Protocol:		6
+
+Filter Information:
+	Filter Run-Time ID:	0
+	Layer Name:		Listen
+	Layer Run-Time ID:	42",5154,Microsoft-Windows-Security-Auditing,2020-11-02T04:13:01.819Z,WORKSTATION5,12810,0,0x8020000000000000,Security,{54849625-5478-4994-a5ba-3e3b0328c30d},2020-11-02T04:13:01.819Z,8000,%%14609,::,6,4,42,0,System,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:12:57.961
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 1060
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f247-5f8b-d300-000000000700}
+TargetProcessId: 4368
+TargetImage: C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:12:57.963Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:12:57.963Z,,,,,,,,,,,,,,,0x1000,1060,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:12:57.961,{39e4a257-f247-5f8b-d300-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},4368,C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:12:57.961
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 1060
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-cd84-5f9f-fb49-000000000700}
+TargetProcessId: 14064
+TargetImage: C:\windows\system32\backgroundTaskHost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:12:57.963Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:12:57.963Z,,,,,,,,,,,,,,,0x1000,1060,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:12:57.961,{39e4a257-cd84-5f9f-fb49-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},14064,C:\windows\system32\backgroundTaskHost.exe,,,,,,,,,,,,,,,,,,
+"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-11-02 09:12:58.164
+ProcessGuid: {39e4a257-f1b3-5f8b-a700-000000000700}
+ProcessId: 1072
+Image: C:\windows\Explorer.EXE
+TargetObject: HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\Count\{1NP14R77-02R7-4R5Q-O744-2RO1NR5198O7}\JvaqbjfCbjreFuryy\i1.0\cbjrefuryy.rkr
+Details: Binary Data",13,Microsoft-Windows-Sysmon,2020-11-02T04:12:58.165Z,WORKSTATION5,13,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:12:58.165Z,,,,,1072,,,,,,,,,,,,,,2020-11-02 09:12:58.164,,,-,,,,{39e4a257-f1b3-5f8b-a700-000000000700},C:\windows\Explorer.EXE,Binary Data,SetValue,HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\Count\{1NP14R77-02R7-4R5Q-O744-2RO1NR5198O7}\JvaqbjfCbjreFuryy\i1.0\cbjrefuryy.rkr,,,,,,,,,,,,,
+"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-11-02 09:12:58.164
+ProcessGuid: {39e4a257-f1b3-5f8b-a700-000000000700}
+ProcessId: 1072
+Image: C:\windows\Explorer.EXE
+TargetObject: HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\Count\HRZR_PGYFRFFVBA
+Details: Binary Data",13,Microsoft-Windows-Sysmon,2020-11-02T04:12:58.165Z,WORKSTATION5,13,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:12:58.165Z,,,,,1072,,,,,,,,,,,,,,2020-11-02 09:12:58.164,,,-,,,,{39e4a257-f1b3-5f8b-a700-000000000700},C:\windows\Explorer.EXE,Binary Data,SetValue,HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\Count\HRZR_PGYFRFFVBA,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:12:58.961
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 1060
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f247-5f8b-d300-000000000700}
+TargetProcessId: 4368
+TargetImage: C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:12:58.964Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:12:58.964Z,,,,,,,,,,,,,,,0x1000,1060,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:12:58.961,{39e4a257-f247-5f8b-d300-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},4368,C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:12:58.961
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 1060
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-cd84-5f9f-fb49-000000000700}
+TargetProcessId: 14064
+TargetImage: C:\windows\system32\backgroundTaskHost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:12:58.964Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:12:58.964Z,,,,,,,,,,,,,,,0x1000,1060,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:12:58.961,{39e4a257-cd84-5f9f-fb49-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},14064,C:\windows\system32\backgroundTaskHost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:12:59.743
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 12740
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-f247-5f8b-d300-000000000700}
+TargetProcessId: 4368
+TargetImage: C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\SYSTEM32\ntdll.dll+30729|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:12:59.744Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:12:59.744Z,,,,,,,,,,,,,,,0x2000,12740,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\SYSTEM32\ntdll.dll+30729|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:12:59.743,{39e4a257-f247-5f8b-d300-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},4368,C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:12:59.743
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 12740
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-41a0-5f9a-2d36-000000000700}
+TargetProcessId: 13264
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\SYSTEM32\ntdll.dll+30729|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:12:59.744Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:12:59.744Z,,,,,,,,,,,,,,,0x2000,12740,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\SYSTEM32\ntdll.dll+30729|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:12:59.743,{39e4a257-41a0-5f9a-2d36-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},13264,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:12:59.743
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 12740
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-cd82-5f9f-f949-000000000700}
+TargetProcessId: 10668
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\SYSTEM32\ntdll.dll+30729|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:12:59.744Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:12:59.744Z,,,,,,,,,,,,,,,0x2000,12740,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\SYSTEM32\ntdll.dll+30729|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:12:59.743,{39e4a257-cd82-5f9f-f949-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},10668,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:12:59.961
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 1060
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f247-5f8b-d300-000000000700}
+TargetProcessId: 4368
+TargetImage: C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:12:59.964Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:12:59.964Z,,,,,,,,,,,,,,,0x1000,1060,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:12:59.961,{39e4a257-f247-5f8b-d300-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},4368,C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:12:59.961
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 1060
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-cd84-5f9f-fb49-000000000700}
+TargetProcessId: 14064
+TargetImage: C:\windows\system32\backgroundTaskHost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:12:59.964Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:12:59.964Z,,,,,,,,,,,,,,,0x1000,1060,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:12:59.961,{39e4a257-cd84-5f9f-fb49-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},14064,C:\windows\system32\backgroundTaskHost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.008
+SourceProcessGUID: {39e4a257-f132-5f8b-1200-000000000700}
+SourceProcessId: 404
+SourceThreadId: 12880
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f137-5f8b-4c00-000000000700}
+TargetProcessId: 3172
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+10225|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.010Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.010Z,,,,,,,,,,,,,,,0x1000,12880,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+10225|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:00.008,{39e4a257-f137-5f8b-4c00-000000000700},404,-,{39e4a257-f132-5f8b-1200-000000000700},3172,C:\windows\System32\svchost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.008
+SourceProcessGUID: {39e4a257-f132-5f8b-1200-000000000700}
+SourceProcessId: 404
+SourceThreadId: 12880
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f137-5f8b-4c00-000000000700}
+TargetProcessId: 3172
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+108a0|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.010Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.010Z,,,,,,,,,,,,,,,0x1000,12880,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+108a0|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:00.008,{39e4a257-f137-5f8b-4c00-000000000700},404,-,{39e4a257-f132-5f8b-1200-000000000700},3172,C:\windows\System32\svchost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.008
+SourceProcessGUID: {39e4a257-f132-5f8b-1200-000000000700}
+SourceProcessId: 404
+SourceThreadId: 12880
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f137-5f8b-4c00-000000000700}
+TargetProcessId: 3172
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+106fe|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.010Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.010Z,,,,,,,,,,,,,,,0x1000,12880,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+106fe|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:00.008,{39e4a257-f137-5f8b-4c00-000000000700},404,-,{39e4a257-f132-5f8b-1200-000000000700},3172,C:\windows\System32\svchost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.008
+SourceProcessGUID: {39e4a257-f132-5f8b-1200-000000000700}
+SourceProcessId: 404
+SourceThreadId: 6188
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f137-5f8b-4c00-000000000700}
+TargetProcessId: 3172
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+f6ba|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.010Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.010Z,,,,,,,,,,,,,,,0x1000,6188,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+f6ba|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:00.008,{39e4a257-f137-5f8b-4c00-000000000700},404,-,{39e4a257-f132-5f8b-1200-000000000700},3172,C:\windows\System32\svchost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.008
+SourceProcessGUID: {39e4a257-f132-5f8b-1200-000000000700}
+SourceProcessId: 404
+SourceThreadId: 6188
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f137-5f8b-4c00-000000000700}
+TargetProcessId: 3172
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+f97f|c:\windows\system32\lsm.dll+f7ad|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.010Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.010Z,,,,,,,,,,,,,,,0x1000,6188,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+f97f|c:\windows\system32\lsm.dll+f7ad|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:00.008,{39e4a257-f137-5f8b-4c00-000000000700},404,-,{39e4a257-f132-5f8b-1200-000000000700},3172,C:\windows\System32\svchost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.008
+SourceProcessGUID: {39e4a257-f132-5f8b-1200-000000000700}
+SourceProcessId: 404
+SourceThreadId: 6188
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f137-5f8b-4c00-000000000700}
+TargetProcessId: 3172
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+f6ba|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.011Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.011Z,,,,,,,,,,,,,,,0x1000,6188,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+f6ba|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:00.008,{39e4a257-f137-5f8b-4c00-000000000700},404,-,{39e4a257-f132-5f8b-1200-000000000700},3172,C:\windows\System32\svchost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.008
+SourceProcessGUID: {39e4a257-f132-5f8b-1200-000000000700}
+SourceProcessId: 404
+SourceThreadId: 6188
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f137-5f8b-4c00-000000000700}
+TargetProcessId: 3172
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+f97f|c:\windows\system32\lsm.dll+f7ad|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.011Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.011Z,,,,,,,,,,,,,,,0x1000,6188,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+f97f|c:\windows\system32\lsm.dll+f7ad|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:00.008,{39e4a257-f137-5f8b-4c00-000000000700},404,-,{39e4a257-f132-5f8b-1200-000000000700},3172,C:\windows\System32\svchost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.008
+SourceProcessGUID: {39e4a257-f132-5f8b-1200-000000000700}
+SourceProcessId: 404
+SourceThreadId: 12880
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f137-5f8b-4c00-000000000700}
+TargetProcessId: 3172
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+111b6|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.011Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.011Z,,,,,,,,,,,,,,,0x1000,12880,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+111b6|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:00.008,{39e4a257-f137-5f8b-4c00-000000000700},404,-,{39e4a257-f132-5f8b-1200-000000000700},3172,C:\windows\System32\svchost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.008
+SourceProcessGUID: {39e4a257-f132-5f8b-1200-000000000700}
+SourceProcessId: 404
+SourceThreadId: 12880
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f132-5f8b-1600-000000000700}
+TargetProcessId: 1040
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x40
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|c:\windows\system32\lsm.dll+1a207|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+383b9|C:\windows\System32\combase.dll+a5cff|C:\windows\System32\combase.dll+8d0e3|C:\windows\System32\combase.dll+8ced3|C:\windows\System32\combase.dll+a9556|C:\windows\System32\combase.dll+8a4fa|C:\windows\System32\combase.dll+a47ed|C:\windows\System32\combase.dll+401ac|C:\windows\System32\combase.dll+40a11|C:\windows\System32\combase.dll+421b8|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c500|C:\windows\System32\RPCRT4.dll+1a71f|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.012Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.012Z,,,,,,,,,,,,,,,0x40,12880,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|c:\windows\system32\lsm.dll+1a207|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+383b9|C:\windows\System32\combase.dll+a5cff|C:\windows\System32\combase.dll+8d0e3|C:\windows\System32\combase.dll+8ced3|C:\windows\System32\combase.dll+a9556|C:\windows\System32\combase.dll+8a4fa|C:\windows\System32\combase.dll+a47ed|C:\windows\System32\combase.dll+401ac|C:\windows\System32\combase.dll+40a11|C:\windows\System32\combase.dll+421b8|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c500|C:\windows\System32\RPCRT4.dll+1a71f|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed,2020-11-02 09:13:00.008,{39e4a257-f132-5f8b-1600-000000000700},404,-,{39e4a257-f132-5f8b-1200-000000000700},1040,C:\windows\System32\svchost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.008
+SourceProcessGUID: {39e4a257-f132-5f8b-1200-000000000700}
+SourceProcessId: 404
+SourceThreadId: 12880
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f137-5f8b-4c00-000000000700}
+TargetProcessId: 3172
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+111b6|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.012Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.012Z,,,,,,,,,,,,,,,0x1000,12880,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+111b6|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:00.008,{39e4a257-f137-5f8b-4c00-000000000700},404,-,{39e4a257-f132-5f8b-1200-000000000700},3172,C:\windows\System32\svchost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.008
+SourceProcessGUID: {39e4a257-f132-5f8b-1200-000000000700}
+SourceProcessId: 404
+SourceThreadId: 12880
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f132-5f8b-1600-000000000700}
+TargetProcessId: 1040
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x40
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|c:\windows\system32\lsm.dll+1a207|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+383b9|C:\windows\System32\combase.dll+a5cff|C:\windows\System32\combase.dll+8d0e3|C:\windows\System32\combase.dll+8ced3|C:\windows\System32\combase.dll+a9556|C:\windows\System32\combase.dll+8a4fa|C:\windows\System32\combase.dll+a47ed|C:\windows\System32\combase.dll+401ac|C:\windows\System32\combase.dll+40a11|C:\windows\System32\combase.dll+421b8|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c500|C:\windows\System32\RPCRT4.dll+1a71f|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.013Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.013Z,,,,,,,,,,,,,,,0x40,12880,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|c:\windows\system32\lsm.dll+1a207|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+383b9|C:\windows\System32\combase.dll+a5cff|C:\windows\System32\combase.dll+8d0e3|C:\windows\System32\combase.dll+8ced3|C:\windows\System32\combase.dll+a9556|C:\windows\System32\combase.dll+8a4fa|C:\windows\System32\combase.dll+a47ed|C:\windows\System32\combase.dll+401ac|C:\windows\System32\combase.dll+40a11|C:\windows\System32\combase.dll+421b8|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c500|C:\windows\System32\RPCRT4.dll+1a71f|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed,2020-11-02 09:13:00.008,{39e4a257-f132-5f8b-1600-000000000700},404,-,{39e4a257-f132-5f8b-1200-000000000700},1040,C:\windows\System32\svchost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.008
+SourceProcessGUID: {39e4a257-f132-5f8b-1200-000000000700}
+SourceProcessId: 404
+SourceThreadId: 12880
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f137-5f8b-4c00-000000000700}
+TargetProcessId: 3172
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+111b6|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.014Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.014Z,,,,,,,,,,,,,,,0x1000,12880,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+111b6|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:00.008,{39e4a257-f137-5f8b-4c00-000000000700},404,-,{39e4a257-f132-5f8b-1200-000000000700},3172,C:\windows\System32\svchost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.008
+SourceProcessGUID: {39e4a257-f132-5f8b-1200-000000000700}
+SourceProcessId: 404
+SourceThreadId: 12880
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f137-5f8b-4c00-000000000700}
+TargetProcessId: 3172
+TargetImage: C:\windows\System32\svchost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+111b6|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.015Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.015Z,,,,,,,,,,,,,,,0x1000,12880,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+6af15|c:\windows\system32\lsm.dll+111b6|C:\windows\System32\RPCRT4.dll+76a63|C:\windows\System32\RPCRT4.dll+da036|C:\windows\System32\RPCRT4.dll+37b7c|C:\windows\System32\RPCRT4.dll+549f8|C:\windows\System32\RPCRT4.dll+2c9b1|C:\windows\System32\RPCRT4.dll+2c26b|C:\windows\System32\RPCRT4.dll+1a8cf|C:\windows\System32\RPCRT4.dll+19d7a|C:\windows\System32\RPCRT4.dll+19361|C:\windows\System32\RPCRT4.dll+18dce|C:\windows\System32\RPCRT4.dll+16a05|C:\windows\SYSTEM32\ntdll.dll+333ed|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:00.008,{39e4a257-f137-5f8b-4c00-000000000700},404,-,{39e4a257-f132-5f8b-1200-000000000700},3172,C:\windows\System32\svchost.exe,,,,,,,,,,,,,,,,,,
+"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-11-02 09:13:00.008
+ProcessGuid: {39e4a257-f137-5f8b-4c00-000000000700}
+ProcessId: 3172
+Image: C:\windows\System32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\VFUProvider",12,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.018Z,WORKSTATION5,12,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.018Z,,,,,3172,,,,,,,,,,,,,,2020-11-02 09:13:00.008,,,-,,,,{39e4a257-f137-5f8b-4c00-000000000700},C:\windows\System32\svchost.exe,,CreateKey,HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\VFUProvider,,,,,,,,,,,,,
+"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-11-02 09:13:00.008
+ProcessGuid: {39e4a257-f137-5f8b-4c00-000000000700}
+ProcessId: 3172
+Image: C:\windows\System32\svchost.exe
+TargetObject: HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\VFUProvider\StartTime
+Details: QWORD (0x01d6b0f8-0x5c400ebe)",13,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.018Z,WORKSTATION5,13,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.018Z,,,,,3172,,,,,,,,,,,,,,2020-11-02 09:13:00.008,,,-,,,,{39e4a257-f137-5f8b-4c00-000000000700},C:\windows\System32\svchost.exe,QWORD (0x01d6b0f8-0x5c400ebe),SetValue,HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\VFUProvider\StartTime,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.633
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 11104
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+TargetProcessId: 1072
+TargetImage: C:\windows\Explorer.EXE
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+310c0|C:\windows\SYSTEM32\psmserviceexthost.dll+30dbf|C:\windows\SYSTEM32\ntdll.dll+6ba5|C:\windows\SYSTEM32\ntdll.dll+67f1|C:\windows\SYSTEM32\ntdll.dll+6650|C:\windows\SYSTEM32\ntdll.dll+3052c|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.648Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.648Z,,,,,,,,,,,,,,,0x2000,11104,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+310c0|C:\windows\SYSTEM32\psmserviceexthost.dll+30dbf|C:\windows\SYSTEM32\ntdll.dll+6ba5|C:\windows\SYSTEM32\ntdll.dll+67f1|C:\windows\SYSTEM32\ntdll.dll+6650|C:\windows\SYSTEM32\ntdll.dll+3052c|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:00.633,{39e4a257-f1b3-5f8b-a700-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},1072,C:\windows\Explorer.EXE,,,,,,,,,,,,,,,,,,
+"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-11-02 09:13:00.649
+ProcessGuid: {39e4a257-f1b1-5f8b-a500-000000000700}
+ProcessId: 5112
+Image: C:\windows\system32\ctfmon.exe
+TargetObject: HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Input\Settings",12,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.657Z,WORKSTATION5,12,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.657Z,,,,,5112,,,,,,,,,,,,,,2020-11-02 09:13:00.649,,,-,,,,{39e4a257-f1b1-5f8b-a500-000000000700},C:\windows\system32\ctfmon.exe,,CreateKey,HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Input\Settings,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.649
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 4688
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-f247-5f8b-d300-000000000700}
+TargetProcessId: 4368
+TargetImage: C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\system32\twinui.dll+785b2|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.657Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.657Z,,,,,,,,,,,,,,,0x2000,4688,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\system32\twinui.dll+785b2|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:00.649,{39e4a257-f247-5f8b-d300-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},4368,C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.649
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 4688
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-41a0-5f9a-2d36-000000000700}
+TargetProcessId: 13264
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\system32\twinui.dll+785b2|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.657Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.657Z,,,,,,,,,,,,,,,0x2000,4688,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\system32\twinui.dll+785b2|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:00.649,{39e4a257-41a0-5f9a-2d36-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},13264,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.649
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 4688
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-cd82-5f9f-f949-000000000700}
+TargetProcessId: 10668
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\system32\twinui.dll+785b2|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.657Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.657Z,,,,,,,,,,,,,,,0x2000,4688,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\system32\twinui.dll+785b2|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:00.649,{39e4a257-cd82-5f9f-f949-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},10668,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-11-02 09:13:00.649
+ProcessGuid: {39e4a257-f1b3-5f8b-a700-000000000700}
+ProcessId: 1072
+Image: C:\windows\Explorer.EXE
+TargetObject: HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\Count\{1NP14R77-02R7-4R5Q-O744-2RO1NR5198O7}\JvaqbjfCbjreFuryy\i1.0\cbjrefuryy.rkr
+Details: Binary Data",13,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.657Z,WORKSTATION5,13,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.657Z,,,,,1072,,,,,,,,,,,,,,2020-11-02 09:13:00.649,,,-,,,,{39e4a257-f1b3-5f8b-a700-000000000700},C:\windows\Explorer.EXE,Binary Data,SetValue,HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\Count\{1NP14R77-02R7-4R5Q-O744-2RO1NR5198O7}\JvaqbjfCbjreFuryy\i1.0\cbjrefuryy.rkr,,,,,,,,,,,,,
+"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-11-02 09:13:00.649
+ProcessGuid: {39e4a257-f1b3-5f8b-a700-000000000700}
+ProcessId: 1072
+Image: C:\windows\Explorer.EXE
+TargetObject: HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\Count\HRZR_PGYFRFFVBA
+Details: Binary Data",13,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.657Z,WORKSTATION5,13,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.657Z,,,,,1072,,,,,,,,,,,,,,2020-11-02 09:13:00.649,,,-,,,,{39e4a257-f1b3-5f8b-a700-000000000700},C:\windows\Explorer.EXE,Binary Data,SetValue,HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\Count\HRZR_PGYFRFFVBA,,,,,,,,,,,,,
+"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-11-02 09:13:00.664
+ProcessGuid: {39e4a257-f1b3-5f8b-a700-000000000700}
+ProcessId: 1072
+Image: C:\windows\Explorer.EXE
+TargetObject: HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\ActivityDataModel\ReaderRevisionInfo\A972977C-95EC-9F21-DCC4-595CA3A0E033
+Details: Binary Data",13,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.668Z,WORKSTATION5,13,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.668Z,,,,,1072,,,,,,,,,,,,,,2020-11-02 09:13:00.664,,,-,,,,{39e4a257-f1b3-5f8b-a700-000000000700},C:\windows\Explorer.EXE,Binary Data,SetValue,HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\ActivityDataModel\ReaderRevisionInfo\A972977C-95EC-9F21-DCC4-595CA3A0E033,,,,,,,,,,,,,
+"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-11-02 09:13:00.664
+ProcessGuid: {39e4a257-f1b3-5f8b-a700-000000000700}
+ProcessId: 1072
+Image: C:\windows\Explorer.EXE
+TargetObject: HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\ActivityDataModel\ReaderRevisionInfo\A972977C-95EC-9F21-DCC4-595CA3A0E033
+Details: Binary Data",13,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.671Z,WORKSTATION5,13,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.671Z,,,,,1072,,,,,,,,,,,,,,2020-11-02 09:13:00.664,,,-,,,,{39e4a257-f1b3-5f8b-a700-000000000700},C:\windows\Explorer.EXE,Binary Data,SetValue,HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\ActivityDataModel\ReaderRevisionInfo\A972977C-95EC-9F21-DCC4-595CA3A0E033,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.977
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 1060
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f247-5f8b-d300-000000000700}
+TargetProcessId: 4368
+TargetImage: C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.979Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.979Z,,,,,,,,,,,,,,,0x1000,1060,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:00.977,{39e4a257-f247-5f8b-d300-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},4368,C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:00.977
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 1060
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-cd84-5f9f-fb49-000000000700}
+TargetProcessId: 14064
+TargetImage: C:\windows\system32\backgroundTaskHost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:00.979Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:00.979Z,,,,,,,,,,,,,,,0x1000,1060,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:00.977,{39e4a257-cd84-5f9f-fb49-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},14064,C:\windows\system32\backgroundTaskHost.exe,,,,,,,,,,,,,,,,,,
+"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-11-02 09:13:01.071
+ProcessGuid: {39e4a257-f1b3-5f8b-a700-000000000700}
+ProcessId: 1072
+Image: C:\windows\Explorer.EXE
+TargetObject: HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\FeatureUsage\AppSwitched",12,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.072Z,WORKSTATION5,12,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.072Z,,,,,1072,,,,,,,,,,,,,,2020-11-02 09:13:01.071,,,-,,,,{39e4a257-f1b3-5f8b-a700-000000000700},C:\windows\Explorer.EXE,,CreateKey,HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\FeatureUsage\AppSwitched,,,,,,,,,,,,,
+"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-11-02 09:13:01.071
+ProcessGuid: {39e4a257-f1b3-5f8b-a700-000000000700}
+ProcessId: 1072
+Image: C:\windows\Explorer.EXE
+TargetObject: HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\FeatureUsage\AppSwitched\{1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\WindowsPowerShell\v1.0\powershell.exe
+Details: DWORD (0x000000f8)",13,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.072Z,WORKSTATION5,13,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.072Z,,,,,1072,,,,,,,,,,,,,,2020-11-02 09:13:01.071,,,-,,,,{39e4a257-f1b3-5f8b-a700-000000000700},C:\windows\Explorer.EXE,DWORD (0x000000f8),SetValue,HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\FeatureUsage\AppSwitched\{1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.071
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 1388
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-cd82-5f9f-fa49-000000000700}
+TargetProcessId: 12692
+TargetImage: C:\windows\system32\conhost.exe
+GrantedAccess: 0x1410
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.pcshell.dll+1d207|C:\windows\system32\twinui.pcshell.dll+fadd0|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.084Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.084Z,,,,,,,,,,,,,,,0x1410,1388,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.pcshell.dll+1d207|C:\windows\system32\twinui.pcshell.dll+fadd0|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:01.071,{39e4a257-cd82-5f9f-fa49-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},12692,C:\windows\system32\conhost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.071
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 1388
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-cd82-5f9f-fa49-000000000700}
+TargetProcessId: 12692
+TargetImage: C:\windows\system32\conhost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+221c5|C:\Windows\System32\appresolver.dll+1edcc|C:\windows\system32\twinui.pcshell.dll+1d434|C:\windows\system32\twinui.pcshell.dll+fadd0|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.084Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.084Z,,,,,,,,,,,,,,,0x1000,1388,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+221c5|C:\Windows\System32\appresolver.dll+1edcc|C:\windows\system32\twinui.pcshell.dll+1d434|C:\windows\system32\twinui.pcshell.dll+fadd0|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:01.071,{39e4a257-cd82-5f9f-fa49-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},12692,C:\windows\system32\conhost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.071
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 1388
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-cd82-5f9f-fa49-000000000700}
+TargetProcessId: 12692
+TargetImage: C:\windows\system32\conhost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+1ee93|C:\windows\system32\twinui.pcshell.dll+1d434|C:\windows\system32\twinui.pcshell.dll+fadd0|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.084Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.084Z,,,,,,,,,,,,,,,0x1000,1388,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+1ee93|C:\windows\system32\twinui.pcshell.dll+1d434|C:\windows\system32\twinui.pcshell.dll+fadd0|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:01.071,{39e4a257-cd82-5f9f-fa49-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},12692,C:\windows\system32\conhost.exe,,,,,,,,,,,,,,,,,,
+"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-11-02 09:13:01.071
+ProcessGuid: {39e4a257-f1b1-5f8b-a500-000000000700}
+ProcessId: 5112
+Image: C:\windows\system32\ctfmon.exe
+TargetObject: HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Input\Settings",12,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.084Z,WORKSTATION5,12,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.084Z,,,,,5112,,,,,,,,,,,,,,2020-11-02 09:13:01.071,,,-,,,,{39e4a257-f1b1-5f8b-a500-000000000700},C:\windows\system32\ctfmon.exe,,CreateKey,HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Input\Settings,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.071
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 1388
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-cd82-5f9f-fa49-000000000700}
+TargetProcessId: 12692
+TargetImage: C:\windows\system32\conhost.exe
+GrantedAccess: 0x1410
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+21ee8|C:\Windows\System32\appresolver.dll+1ef46|C:\windows\system32\twinui.pcshell.dll+1d434|C:\windows\system32\twinui.pcshell.dll+fadd0|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.084Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.084Z,,,,,,,,,,,,,,,0x1410,1388,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+21ee8|C:\Windows\System32\appresolver.dll+1ef46|C:\windows\system32\twinui.pcshell.dll+1d434|C:\windows\system32\twinui.pcshell.dll+fadd0|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:01.071,{39e4a257-cd82-5f9f-fa49-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},12692,C:\windows\system32\conhost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.071
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 13268
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-cd82-5f9f-fa49-000000000700}
+TargetProcessId: 12692
+TargetImage: C:\windows\system32\conhost.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+310c0|C:\windows\SYSTEM32\psmserviceexthost.dll+30dbf|C:\windows\SYSTEM32\ntdll.dll+6ba5|C:\windows\SYSTEM32\ntdll.dll+67f1|C:\windows\SYSTEM32\ntdll.dll+6650|C:\windows\SYSTEM32\ntdll.dll+3052c|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.084Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.084Z,,,,,,,,,,,,,,,0x2000,13268,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+310c0|C:\windows\SYSTEM32\psmserviceexthost.dll+30dbf|C:\windows\SYSTEM32\ntdll.dll+6ba5|C:\windows\SYSTEM32\ntdll.dll+67f1|C:\windows\SYSTEM32\ntdll.dll+6650|C:\windows\SYSTEM32\ntdll.dll+3052c|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:01.071,{39e4a257-cd82-5f9f-fa49-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},12692,C:\windows\system32\conhost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.071
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 11428
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-cd82-5f9f-f949-000000000700}
+TargetProcessId: 10668
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+221c5|C:\Windows\System32\appresolver.dll+1edcc|C:\Windows\System32\appresolver.dll+1ecb7|C:\windows\Explorer.EXE+5b1a7|C:\windows\Explorer.EXE+5b0a4|C:\windows\Explorer.EXE+29a50|C:\windows\System32\windows.storage.dll+16e1c4|C:\windows\System32\windows.storage.dll+16de05|C:\windows\System32\windows.storage.dll+16dce5|C:\windows\System32\shcore.dll+31636|C:\windows\SYSTEM32\ntdll.dll+2f655|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.085Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.085Z,,,,,,,,,,,,,,,0x1000,11428,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+221c5|C:\Windows\System32\appresolver.dll+1edcc|C:\Windows\System32\appresolver.dll+1ecb7|C:\windows\Explorer.EXE+5b1a7|C:\windows\Explorer.EXE+5b0a4|C:\windows\Explorer.EXE+29a50|C:\windows\System32\windows.storage.dll+16e1c4|C:\windows\System32\windows.storage.dll+16de05|C:\windows\System32\windows.storage.dll+16dce5|C:\windows\System32\shcore.dll+31636|C:\windows\SYSTEM32\ntdll.dll+2f655|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:01.071,{39e4a257-cd82-5f9f-f949-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},10668,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.071
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 11428
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-cd82-5f9f-f949-000000000700}
+TargetProcessId: 10668
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x1400
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+1c4d6|C:\Windows\System32\appresolver.dll+22383|C:\Windows\System32\appresolver.dll+1edcc|C:\Windows\System32\appresolver.dll+1ecb7|C:\windows\Explorer.EXE+5b1a7|C:\windows\Explorer.EXE+5b0a4|C:\windows\Explorer.EXE+29a50|C:\windows\System32\windows.storage.dll+16e1c4|C:\windows\System32\windows.storage.dll+16de05|C:\windows\System32\windows.storage.dll+16dce5|C:\windows\System32\shcore.dll+31636|C:\windows\SYSTEM32\ntdll.dll+2f655|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.085Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.085Z,,,,,,,,,,,,,,,0x1400,11428,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+1c4d6|C:\Windows\System32\appresolver.dll+22383|C:\Windows\System32\appresolver.dll+1edcc|C:\Windows\System32\appresolver.dll+1ecb7|C:\windows\Explorer.EXE+5b1a7|C:\windows\Explorer.EXE+5b0a4|C:\windows\Explorer.EXE+29a50|C:\windows\System32\windows.storage.dll+16e1c4|C:\windows\System32\windows.storage.dll+16de05|C:\windows\System32\windows.storage.dll+16dce5|C:\windows\System32\shcore.dll+31636|C:\windows\SYSTEM32\ntdll.dll+2f655|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:01.071,{39e4a257-cd82-5f9f-f949-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},10668,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.071
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 4688
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-cd82-5f9f-f949-000000000700}
+TargetProcessId: 10668
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\SYSTEM32\TWINAPI.dll+6d4c|C:\windows\system32\twinui.pcshell.dll+20880|C:\windows\system32\twinui.pcshell.dll+20082|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.085Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.085Z,,,,,,,,,,,,,,,0x1000,4688,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\SYSTEM32\TWINAPI.dll+6d4c|C:\windows\system32\twinui.pcshell.dll+20880|C:\windows\system32\twinui.pcshell.dll+20082|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:01.071,{39e4a257-cd82-5f9f-f949-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},10668,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.071
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 4688
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-cd82-5f9f-f949-000000000700}
+TargetProcessId: 10668
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+783a3|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.085Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.085Z,,,,,,,,,,,,,,,0x2000,4688,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+783a3|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:01.071,{39e4a257-cd82-5f9f-f949-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},10668,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.071
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 4688
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-f247-5f8b-d300-000000000700}
+TargetProcessId: 4368
+TargetImage: C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\system32\twinui.dll+785b2|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.085Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.085Z,,,,,,,,,,,,,,,0x2000,4688,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\system32\twinui.dll+785b2|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:01.071,{39e4a257-f247-5f8b-d300-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},4368,C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.071
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 4688
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-cd82-5f9f-f949-000000000700}
+TargetProcessId: 10668
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\system32\twinui.dll+785b2|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.086Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.086Z,,,,,,,,,,,,,,,0x2000,4688,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\system32\twinui.dll+785b2|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:01.071,{39e4a257-cd82-5f9f-f949-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},10668,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.071
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 4688
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-41a0-5f9a-2d36-000000000700}
+TargetProcessId: 13264
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\system32\twinui.dll+785b2|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.091Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.091Z,,,,,,,,,,,,,,,0x2000,4688,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\system32\twinui.dll+785b2|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:01.071,{39e4a257-41a0-5f9a-2d36-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},13264,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.071
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 10552
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-cd82-5f9f-f949-000000000700}
+TargetProcessId: 10668
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\TaskFlowDataEngine.dll+cf160|C:\Windows\System32\TaskFlowDataEngine.dll+9827b|C:\Windows\System32\TaskFlowDataEngine.dll+978ff|C:\Windows\System32\TaskFlowDataEngine.dll+973f9|C:\Windows\System32\TaskFlowDataEngine.dll+96e25|C:\Windows\System32\TaskFlowDataEngine.dll+94c85|C:\Windows\System32\TaskFlowDataEngine.dll+93658|C:\Windows\System32\TaskFlowDataEngine.dll+9dfb1|C:\windows\System32\shcore.dll+c540|C:\windows\System32\shcore.dll+c1c8|C:\windows\System32\shcore.dll+ac61|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.091Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.091Z,,,,,,,,,,,,,,,0x1000,10552,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\TaskFlowDataEngine.dll+cf160|C:\Windows\System32\TaskFlowDataEngine.dll+9827b|C:\Windows\System32\TaskFlowDataEngine.dll+978ff|C:\Windows\System32\TaskFlowDataEngine.dll+973f9|C:\Windows\System32\TaskFlowDataEngine.dll+96e25|C:\Windows\System32\TaskFlowDataEngine.dll+94c85|C:\Windows\System32\TaskFlowDataEngine.dll+93658|C:\Windows\System32\TaskFlowDataEngine.dll+9dfb1|C:\windows\System32\shcore.dll+c540|C:\windows\System32\shcore.dll+c1c8|C:\windows\System32\shcore.dll+ac61|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:01.071,{39e4a257-cd82-5f9f-f949-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},10668,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.071
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 7496
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-cd82-5f9f-f949-000000000700}
+TargetProcessId: 10668
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\System32\NPSMDesktopProvider.dll+1dbfa|C:\windows\System32\NPSMDesktopProvider.dll+139e2|C:\windows\System32\NPSMDesktopProvider.dll+1415b|C:\windows\System32\shcore.dll+c540|C:\windows\System32\shcore.dll+c1c8|C:\windows\System32\shcore.dll+ac61|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.091Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.091Z,,,,,,,,,,,,,,,0x1000,7496,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\System32\NPSMDesktopProvider.dll+1dbfa|C:\windows\System32\NPSMDesktopProvider.dll+139e2|C:\windows\System32\NPSMDesktopProvider.dll+1415b|C:\windows\System32\shcore.dll+c540|C:\windows\System32\shcore.dll+c1c8|C:\windows\System32\shcore.dll+ac61|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:01.071,{39e4a257-cd82-5f9f-f949-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},10668,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-11-02 09:13:01.149
+ProcessGuid: {39e4a257-f1b3-5f8b-a700-000000000700}
+ProcessId: 1072
+Image: C:\windows\Explorer.EXE
+TargetObject: HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\SessionInfo\2\ApplicationViewManagement\W32:00000000004902B2",12,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.149Z,WORKSTATION5,12,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.149Z,,,,,1072,,,,,,,,,,,,,,2020-11-02 09:13:01.149,,,-,,,,{39e4a257-f1b3-5f8b-a700-000000000700},C:\windows\Explorer.EXE,,CreateKey,HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\SessionInfo\2\ApplicationViewManagement\W32:00000000004902B2,,,,,,,,,,,,,
+"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-11-02 09:13:01.149
+ProcessGuid: {39e4a257-f1b3-5f8b-a700-000000000700}
+ProcessId: 1072
+Image: C:\windows\Explorer.EXE
+TargetObject: HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\SessionInfo\2\ApplicationViewManagement\W32:00000000004902B2\VirtualDesktop
+Details: Binary Data",13,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.150Z,WORKSTATION5,13,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.150Z,,,,,1072,,,,,,,,,,,,,,2020-11-02 09:13:01.149,,,-,,,,{39e4a257-f1b3-5f8b-a700-000000000700},C:\windows\Explorer.EXE,Binary Data,SetValue,HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\SessionInfo\2\ApplicationViewManagement\W32:00000000004902B2\VirtualDesktop,,,,,,,,,,,,,
+"Image loaded:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.571
+ProcessGuid: {39e4a257-cd82-5f9f-fa49-000000000700}
+ProcessId: 12692
+Image: C:\Windows\System32\conhost.exe
+ImageLoaded: C:\Windows\System32\edputil.dll
+FileVersion: 10.0.18362.1 (WinBuild.160101.0800)
+Description: EDP util
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: EDPUTIL.DLL
+Hashes: SHA1=13D34F2596A43A2467CFC901CEEBE8457B7F195F,MD5=85B87A7B4F529EC541818C241B8C0F43,SHA256=2505CBAB7459C0ECD8EDDCD3E2C09827B08D718BAF197AB24BB4E69B3948A27F,IMPHASH=3173150472840D83979F027AE2D1081C
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid",7,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.576Z,WORKSTATION5,7,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.576Z,,,,,12692,,,,,,,,,,,,,,2020-11-02 09:13:01.571,,,-,,,,{39e4a257-cd82-5f9f-fa49-000000000700},C:\Windows\System32\conhost.exe,,,,"SHA1=13D34F2596A43A2467CFC901CEEBE8457B7F195F,MD5=85B87A7B4F529EC541818C241B8C0F43,SHA256=2505CBAB7459C0ECD8EDDCD3E2C09827B08D718BAF197AB24BB4E69B3948A27F,IMPHASH=3173150472840D83979F027AE2D1081C",Microsoft Windows,Microsoft Corporation,C:\Windows\System32\edputil.dll,10.0.18362.1 (WinBuild.160101.0800),EDP util,Valid,Microsoft® Windows® Operating System,true,EDPUTIL.DLL,,,
+"Image loaded:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.695
+ProcessGuid: {39e4a257-cd82-5f9f-f949-000000000700}
+ProcessId: 10668
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ImageLoaded: C:\Windows\System32\httpapi.dll
+FileVersion: 10.0.18362.1 (WinBuild.160101.0800)
+Description: HTTP Protocol Stack API
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: httpapi.dll
+Hashes: SHA1=C608B077806D8B905C50FC023B8A4666CC35A1B3,MD5=38AFA52FD7161B95F3927CC6B95896B6,SHA256=5B47DBE7FFF515409EC916AEB152503798CE453871BE34823870BD50C38643F0,IMPHASH=CC2E69927A5241B7E666C7698B40F6AE
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid",7,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.711Z,WORKSTATION5,7,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.711Z,,,,,10668,,,,,,,,,,,,,,2020-11-02 09:13:01.695,,,-,,,,{39e4a257-cd82-5f9f-f949-000000000700},C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,"SHA1=C608B077806D8B905C50FC023B8A4666CC35A1B3,MD5=38AFA52FD7161B95F3927CC6B95896B6,SHA256=5B47DBE7FFF515409EC916AEB152503798CE453871BE34823870BD50C38643F0,IMPHASH=CC2E69927A5241B7E666C7698B40F6AE",Microsoft Windows,Microsoft Corporation,C:\Windows\System32\httpapi.dll,10.0.18362.1 (WinBuild.160101.0800),HTTP Protocol Stack API,Valid,Microsoft® Windows® Operating System,true,httpapi.dll,,,
+"Image loaded:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.790
+ProcessGuid: {39e4a257-cd82-5f9f-f949-000000000700}
+ProcessId: 10668
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ImageLoaded: C:\Windows\System32\mswsock.dll
+FileVersion: 10.0.18362.815 (WinBuild.160101.0800)
+Description: Microsoft Windows Sockets 2.0 Service Provider
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: mswsock.dll
+Hashes: SHA1=2E03CA141D735D13491049B4D6C2DC2B928B4C01,MD5=8578F1F72C6550CF62965D520FA7C6E9,SHA256=20008AAB6285FB2B24DE1E72D11654316FF601918FD05B7DF2F9894C64A16956,IMPHASH=E5E26C86BC73F56D7EDD17D98802AA21
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid",7,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.798Z,WORKSTATION5,7,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.798Z,,,,,10668,,,,,,,,,,,,,,2020-11-02 09:13:01.790,,,-,,,,{39e4a257-cd82-5f9f-f949-000000000700},C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,"SHA1=2E03CA141D735D13491049B4D6C2DC2B928B4C01,MD5=8578F1F72C6550CF62965D520FA7C6E9,SHA256=20008AAB6285FB2B24DE1E72D11654316FF601918FD05B7DF2F9894C64A16956,IMPHASH=E5E26C86BC73F56D7EDD17D98802AA21",Microsoft Windows,Microsoft Corporation,C:\Windows\System32\mswsock.dll,10.0.18362.815 (WinBuild.160101.0800),Microsoft Windows Sockets 2.0 Service Provider,Valid,Microsoft® Windows® Operating System,true,mswsock.dll,,,
+"Image loaded:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.790
+ProcessGuid: {39e4a257-cd82-5f9f-f949-000000000700}
+ProcessId: 10668
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ImageLoaded: C:\Windows\System32\dnsapi.dll
+FileVersion: 10.0.18362.1082 (WinBuild.160101.0800)
+Description: DNS Client API DLL
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: dnsapi
+Hashes: SHA1=F1909EDE6F17B5B31AFA580DFE3C28485CAA2037,MD5=F1286919D541FF93F1174B0B1F1CF7FD,SHA256=3453BD57B23A211FD45A1BBA0EF84FD3B61E174112D16974B9481A0818C372E5,IMPHASH=D8803D749EB329542778B6CC38924BBA
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid",7,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.801Z,WORKSTATION5,7,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.801Z,,,,,10668,,,,,,,,,,,,,,2020-11-02 09:13:01.790,,,-,,,,{39e4a257-cd82-5f9f-f949-000000000700},C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,"SHA1=F1909EDE6F17B5B31AFA580DFE3C28485CAA2037,MD5=F1286919D541FF93F1174B0B1F1CF7FD,SHA256=3453BD57B23A211FD45A1BBA0EF84FD3B61E174112D16974B9481A0818C372E5,IMPHASH=D8803D749EB329542778B6CC38924BBA",Microsoft Windows,Microsoft Corporation,C:\Windows\System32\dnsapi.dll,10.0.18362.1082 (WinBuild.160101.0800),DNS Client API DLL,Valid,Microsoft® Windows® Operating System,true,dnsapi,,,
+"Image loaded:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.790
+ProcessGuid: {39e4a257-cd82-5f9f-f949-000000000700}
+ProcessId: 10668
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ImageLoaded: C:\Windows\System32\nsi.dll
+FileVersion: 10.0.18362.449 (WinBuild.160101.0800)
+Description: NSI User-mode interface DLL
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: nsi.dll
+Hashes: SHA1=4118D7E1C3531A1A01FB8924E1A1D470066EEA3F,MD5=9EB93B389D055FA045FC91D2B763B3AC,SHA256=AB620EE31FB65F1A51B2FA28F30BC31329966CB27E3570812138DF99E4D7CC8D,IMPHASH=DEFB8C5BB37FCD63DC790B55724FDE42
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid",7,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.802Z,WORKSTATION5,7,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.802Z,,,,,10668,,,,,,,,,,,,,,2020-11-02 09:13:01.790,,,-,,,,{39e4a257-cd82-5f9f-f949-000000000700},C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,"SHA1=4118D7E1C3531A1A01FB8924E1A1D470066EEA3F,MD5=9EB93B389D055FA045FC91D2B763B3AC,SHA256=AB620EE31FB65F1A51B2FA28F30BC31329966CB27E3570812138DF99E4D7CC8D,IMPHASH=DEFB8C5BB37FCD63DC790B55724FDE42",Microsoft Windows,Microsoft Corporation,C:\Windows\System32\nsi.dll,10.0.18362.449 (WinBuild.160101.0800),NSI User-mode interface DLL,Valid,Microsoft® Windows® Operating System,true,nsi.dll,,,
+"Image loaded:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.790
+ProcessGuid: {39e4a257-cd82-5f9f-f949-000000000700}
+ProcessId: 10668
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ImageLoaded: C:\Windows\System32\IPHLPAPI.DLL
+FileVersion: 10.0.18362.1 (WinBuild.160101.0800)
+Description: IP Helper API
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: iphlpapi.dll
+Hashes: SHA1=9414EC114C3389E0A7BC2FD986E00946E1A2A299,MD5=3929147A2A34B0902152C7D0F241B02A,SHA256=AD1C5309AA873F6A284EABE382812868E20C3D3D64197F3E6EF9D015EA060CAA,IMPHASH=6EC28633CC4ECB9F457795DD7E00B34B
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid",7,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.802Z,WORKSTATION5,7,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.802Z,,,,,10668,,,,,,,,,,,,,,2020-11-02 09:13:01.790,,,-,,,,{39e4a257-cd82-5f9f-f949-000000000700},C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,"SHA1=9414EC114C3389E0A7BC2FD986E00946E1A2A299,MD5=3929147A2A34B0902152C7D0F241B02A,SHA256=AD1C5309AA873F6A284EABE382812868E20C3D3D64197F3E6EF9D015EA060CAA,IMPHASH=6EC28633CC4ECB9F457795DD7E00B34B",Microsoft Windows,Microsoft Corporation,C:\Windows\System32\IPHLPAPI.DLL,10.0.18362.1 (WinBuild.160101.0800),IP Helper API,Valid,Microsoft® Windows® Operating System,true,iphlpapi.dll,,,
+"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-11-02 09:13:01.790
+ProcessGuid: {39e4a257-cd82-5f9f-f949-000000000700}
+ProcessId: 10668
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters",12,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.802Z,WORKSTATION5,12,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.802Z,,,,,10668,,,,,,,,,,,,,,2020-11-02 09:13:01.790,,,-,,,,{39e4a257-cd82-5f9f-f949-000000000700},C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,CreateKey,HKLM\System\CurrentControlSet\Services\Tcpip\Parameters,,,,,,,,,,,,,
+"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-11-02 09:13:01.790
+ProcessGuid: {39e4a257-cd82-5f9f-f949-000000000700}
+ProcessId: 10668
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters",12,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.802Z,WORKSTATION5,12,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.802Z,,,,,10668,,,,,,,,,,,,,,2020-11-02 09:13:01.790,,,-,,,,{39e4a257-cd82-5f9f-f949-000000000700},C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,CreateKey,HKLM\System\CurrentControlSet\Services\Tcpip\Parameters,,,,,,,,,,,,,
+"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-11-02 09:13:01.790
+ProcessGuid: {39e4a257-cd82-5f9f-f949-000000000700}
+ProcessId: 10668
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters",12,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.803Z,WORKSTATION5,12,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.803Z,,,,,10668,,,,,,,,,,,,,,2020-11-02 09:13:01.790,,,-,,,,{39e4a257-cd82-5f9f-f949-000000000700},C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,CreateKey,HKLM\System\CurrentControlSet\Services\Tcpip\Parameters,,,,,,,,,,,,,
+"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-11-02 09:13:01.790
+ProcessGuid: {39e4a257-cd82-5f9f-f949-000000000700}
+ProcessId: 10668
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters",12,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.803Z,WORKSTATION5,12,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.803Z,,,,,10668,,,,,,,,,,,,,,2020-11-02 09:13:01.790,,,-,,,,{39e4a257-cd82-5f9f-f949-000000000700},C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,CreateKey,HKLM\System\CurrentControlSet\Services\Tcpip\Parameters,,,,,,,,,,,,,
+"Image loaded:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.790
+ProcessGuid: {39e4a257-cd82-5f9f-f949-000000000700}
+ProcessId: 10668
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ImageLoaded: C:\Windows\System32\rasadhlp.dll
+FileVersion: 10.0.18362.1 (WinBuild.160101.0800)
+Description: Remote Access AutoDial Helper
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: rasadhlp.dll
+Hashes: SHA1=1BC9FA692CFFE0F829EF0093FC1EC1A7CDE0FEDF,MD5=285EB69E85F9C587B55DDD5816B827A4,SHA256=B009AF1CFFE8441149B1903B7841DA14B15BEE931F6709C20655668F2019F9D8,IMPHASH=FEAF8EF2A61D5237FD324D1624A3894B
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid",7,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.803Z,WORKSTATION5,7,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.803Z,,,,,10668,,,,,,,,,,,,,,2020-11-02 09:13:01.790,,,-,,,,{39e4a257-cd82-5f9f-f949-000000000700},C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,"SHA1=1BC9FA692CFFE0F829EF0093FC1EC1A7CDE0FEDF,MD5=285EB69E85F9C587B55DDD5816B827A4,SHA256=B009AF1CFFE8441149B1903B7841DA14B15BEE931F6709C20655668F2019F9D8,IMPHASH=FEAF8EF2A61D5237FD324D1624A3894B",Microsoft Windows,Microsoft Corporation,C:\Windows\System32\rasadhlp.dll,10.0.18362.1 (WinBuild.160101.0800),Remote Access AutoDial Helper,Valid,Microsoft® Windows® Operating System,true,rasadhlp.dll,,,
+"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-11-02 09:13:01.790
+ProcessGuid: {39e4a257-cd82-5f9f-f949-000000000700}
+ProcessId: 10668
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters",12,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.803Z,WORKSTATION5,12,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.803Z,,,,,10668,,,,,,,,,,,,,,2020-11-02 09:13:01.790,,,-,,,,{39e4a257-cd82-5f9f-f949-000000000700},C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,CreateKey,HKLM\System\CurrentControlSet\Services\Tcpip\Parameters,,,,,,,,,,,,,
+"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-11-02 09:13:01.790
+ProcessGuid: {39e4a257-cd82-5f9f-f949-000000000700}
+ProcessId: 10668
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters",12,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.803Z,WORKSTATION5,12,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.803Z,,,,,10668,,,,,,,,,,,,,,2020-11-02 09:13:01.790,,,-,,,,{39e4a257-cd82-5f9f-f949-000000000700},C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,CreateKey,HKLM\System\CurrentControlSet\Services\Tcpip\Parameters,,,,,,,,,,,,,
+"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-11-02 09:13:01.790
+ProcessGuid: {39e4a257-cd82-5f9f-f949-000000000700}
+ProcessId: 10668
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters",12,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.804Z,WORKSTATION5,12,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.804Z,,,,,10668,,,,,,,,,,,,,,2020-11-02 09:13:01.790,,,-,,,,{39e4a257-cd82-5f9f-f949-000000000700},C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,CreateKey,HKLM\System\CurrentControlSet\Services\Tcpip\Parameters,,,,,,,,,,,,,
+"Registry object added or deleted:
+RuleName: -
+EventType: CreateKey
+UtcTime: 2020-11-02 09:13:01.790
+ProcessGuid: {39e4a257-cd82-5f9f-f949-000000000700}
+ProcessId: 10668
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+TargetObject: HKLM\System\CurrentControlSet\Services\Tcpip\Parameters",12,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.804Z,WORKSTATION5,12,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.804Z,,,,,10668,,,,,,,,,,,,,,2020-11-02 09:13:01.790,,,-,,,,{39e4a257-cd82-5f9f-f949-000000000700},C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,CreateKey,HKLM\System\CurrentControlSet\Services\Tcpip\Parameters,,,,,,,,,,,,,
+"Image loaded:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.790
+ProcessGuid: {39e4a257-cd82-5f9f-f949-000000000700}
+ProcessId: 10668
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ImageLoaded: C:\Windows\System32\FWPUCLNT.DLL
+FileVersion: 10.0.18362.1110 (WinBuild.160101.0800)
+Description: FWP/IPsec User-Mode API
+Product: Microsoft® Windows® Operating System
+Company: Microsoft Corporation
+OriginalFileName: fwpuclnt.dll
+Hashes: SHA1=A28C972B02687B3B4AC7B03A0B275580039D130B,MD5=B09AEAF6E34557F371609E8C5349CEED,SHA256=EF6A74EBB63FE5B8108BE3B296C86C0C3AE14E240110B78D27E7D3EA491B1F9D,IMPHASH=AFD4C9F86C7354898594DD6BBF32C51F
+Signed: true
+Signature: Microsoft Windows
+SignatureStatus: Valid",7,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.805Z,WORKSTATION5,7,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.805Z,,,,,10668,,,,,,,,,,,,,,2020-11-02 09:13:01.790,,,-,,,,{39e4a257-cd82-5f9f-f949-000000000700},C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,"SHA1=A28C972B02687B3B4AC7B03A0B275580039D130B,MD5=B09AEAF6E34557F371609E8C5349CEED,SHA256=EF6A74EBB63FE5B8108BE3B296C86C0C3AE14E240110B78D27E7D3EA491B1F9D,IMPHASH=AFD4C9F86C7354898594DD6BBF32C51F",Microsoft Windows,Microsoft Corporation,C:\Windows\System32\FWPUCLNT.DLL,10.0.18362.1110 (WinBuild.160101.0800),FWP/IPsec User-Mode API,Valid,Microsoft® Windows® Operating System,true,fwpuclnt.dll,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.992
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 1060
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f247-5f8b-d300-000000000700}
+TargetProcessId: 4368
+TargetImage: C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.995Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.995Z,,,,,,,,,,,,,,,0x1000,1060,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:01.992,{39e4a257-f247-5f8b-d300-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},4368,C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:01.992
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 1060
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-cd84-5f9f-fb49-000000000700}
+TargetProcessId: 14064
+TargetImage: C:\windows\system32\backgroundTaskHost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:01.995Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:01.995Z,,,,,,,,,,,,,,,0x1000,1060,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:01.992,{39e4a257-cd84-5f9f-fb49-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},14064,C:\windows\system32\backgroundTaskHost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:02.992
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 1060
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f247-5f8b-d300-000000000700}
+TargetProcessId: 4368
+TargetImage: C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:02.994Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:02.994Z,,,,,,,,,,,,,,,0x1000,1060,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:02.992,{39e4a257-f247-5f8b-d300-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},4368,C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:02.992
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 1060
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-cd84-5f9f-fb49-000000000700}
+TargetProcessId: 14064
+TargetImage: C:\windows\system32\backgroundTaskHost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:02.994Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:02.994Z,,,,,,,,,,,,,,,0x1000,1060,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:02.992,{39e4a257-cd84-5f9f-fb49-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},14064,C:\windows\system32\backgroundTaskHost.exe,,,,,,,,,,,,,,,,,,
+"Dns query:
+RuleName: -
+UtcTime: 2020-11-02 09:12:57.391
+ProcessGuid: {39e4a257-cd82-5f9f-f949-000000000700}
+ProcessId: 10668
+QueryName: WORKSTATION5
+QueryStatus: 0
+QueryResults: fe80::90e:17af:263c:5209;::ffff:192.168.2.5;
+Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe",22,Microsoft-Windows-Sysmon,2020-11-02T04:13:03.806Z,WORKSTATION5,22,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:03.806Z,,,,,10668,,,,,,,,,,,,,,2020-11-02 09:12:57.391,,,-,,,,{39e4a257-cd82-5f9f-f949-000000000700},C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,WORKSTATION5,0,fe80::90e:17af:263c:5209;::ffff:192.168.2.5;
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:03.993
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 1060
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f247-5f8b-d300-000000000700}
+TargetProcessId: 4368
+TargetImage: C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:03.995Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:03.995Z,,,,,,,,,,,,,,,0x1000,1060,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:03.993,{39e4a257-f247-5f8b-d300-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},4368,C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:03.993
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 1060
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-cd84-5f9f-fb49-000000000700}
+TargetProcessId: 14064
+TargetImage: C:\windows\system32\backgroundTaskHost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:03.995Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:03.995Z,,,,,,,,,,,,,,,0x1000,1060,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:03.993,{39e4a257-cd84-5f9f-fb49-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},14064,C:\windows\system32\backgroundTaskHost.exe,,,,,,,,,,,,,,,,,,
+"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-11-02 09:13:04.071
+ProcessGuid: {39e4a257-f1b3-5f8b-a700-000000000700}
+ProcessId: 1072
+Image: C:\windows\Explorer.EXE
+TargetObject: HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\Count\{1NP14R77-02R7-4R5Q-O744-2RO1NR5198O7}\JvaqbjfCbjreFuryy\i1.0\cbjrefuryy.rkr
+Details: Binary Data",13,Microsoft-Windows-Sysmon,2020-11-02T04:13:04.071Z,WORKSTATION5,13,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:04.071Z,,,,,1072,,,,,,,,,,,,,,2020-11-02 09:13:04.071,,,-,,,,{39e4a257-f1b3-5f8b-a700-000000000700},C:\windows\Explorer.EXE,Binary Data,SetValue,HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\Count\{1NP14R77-02R7-4R5Q-O744-2RO1NR5198O7}\JvaqbjfCbjreFuryy\i1.0\cbjrefuryy.rkr,,,,,,,,,,,,,
+"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-11-02 09:13:04.071
+ProcessGuid: {39e4a257-f1b3-5f8b-a700-000000000700}
+ProcessId: 1072
+Image: C:\windows\Explorer.EXE
+TargetObject: HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\Count\HRZR_PGYFRFFVBA
+Details: Binary Data",13,Microsoft-Windows-Sysmon,2020-11-02T04:13:04.072Z,WORKSTATION5,13,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:04.072Z,,,,,1072,,,,,,,,,,,,,,2020-11-02 09:13:04.071,,,-,,,,{39e4a257-f1b3-5f8b-a700-000000000700},C:\windows\Explorer.EXE,Binary Data,SetValue,HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\Count\HRZR_PGYFRFFVBA,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:04.993
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 1060
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-f247-5f8b-d300-000000000700}
+TargetProcessId: 4368
+TargetImage: C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:04.995Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:04.995Z,,,,,,,,,,,,,,,0x1000,1060,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:04.993,{39e4a257-f247-5f8b-d300-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},4368,C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:04.993
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 1060
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-cd84-5f9f-fb49-000000000700}
+TargetProcessId: 14064
+TargetImage: C:\windows\system32\backgroundTaskHost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:04.996Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:04.996Z,,,,,,,,,,,,,,,0x1000,1060,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+222a3|C:\windows\SYSTEM32\psmserviceexthost.dll+37ea0|C:\windows\SYSTEM32\psmserviceexthost.dll+37929|C:\windows\SYSTEM32\psmserviceexthost.dll+686f8|C:\windows\SYSTEM32\psmserviceexthost.dll+6e84a|C:\windows\SYSTEM32\psmserviceexthost.dll+6f700|C:\windows\SYSTEM32\psmserviceexthost.dll+34be4|C:\windows\SYSTEM32\psmserviceexthost.dll+6f63e|C:\windows\SYSTEM32\psmserviceexthost.dll+713b5|C:\windows\SYSTEM32\psmserviceexthost.dll+50bda|C:\windows\SYSTEM32\psmserviceexthost.dll+4500a|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:04.993,{39e4a257-cd84-5f9f-fb49-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},14064,C:\windows\system32\backgroundTaskHost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:05.524
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 1388
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-41a0-5f9a-2e36-000000000700}
+TargetProcessId: 12832
+TargetImage: C:\windows\system32\conhost.exe
+GrantedAccess: 0x1410
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.pcshell.dll+1d207|C:\windows\system32\twinui.pcshell.dll+fadd0|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.543Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.543Z,,,,,,,,,,,,,,,0x1410,1388,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.pcshell.dll+1d207|C:\windows\system32\twinui.pcshell.dll+fadd0|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:05.524,{39e4a257-41a0-5f9a-2e36-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},12832,C:\windows\system32\conhost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:05.524
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 1388
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-41a0-5f9a-2e36-000000000700}
+TargetProcessId: 12832
+TargetImage: C:\windows\system32\conhost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+221c5|C:\Windows\System32\appresolver.dll+1edcc|C:\windows\system32\twinui.pcshell.dll+1d434|C:\windows\system32\twinui.pcshell.dll+fadd0|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.543Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.543Z,,,,,,,,,,,,,,,0x1000,1388,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+221c5|C:\Windows\System32\appresolver.dll+1edcc|C:\windows\system32\twinui.pcshell.dll+1d434|C:\windows\system32\twinui.pcshell.dll+fadd0|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:05.524,{39e4a257-41a0-5f9a-2e36-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},12832,C:\windows\system32\conhost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:05.524
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 1388
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-41a0-5f9a-2e36-000000000700}
+TargetProcessId: 12832
+TargetImage: C:\windows\system32\conhost.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+1ee93|C:\windows\system32\twinui.pcshell.dll+1d434|C:\windows\system32\twinui.pcshell.dll+fadd0|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.544Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.544Z,,,,,,,,,,,,,,,0x1000,1388,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+1ee93|C:\windows\system32\twinui.pcshell.dll+1d434|C:\windows\system32\twinui.pcshell.dll+fadd0|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:05.524,{39e4a257-41a0-5f9a-2e36-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},12832,C:\windows\system32\conhost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:05.524
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 1388
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-41a0-5f9a-2e36-000000000700}
+TargetProcessId: 12832
+TargetImage: C:\windows\system32\conhost.exe
+GrantedAccess: 0x1410
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+21ee8|C:\Windows\System32\appresolver.dll+1ef46|C:\windows\system32\twinui.pcshell.dll+1d434|C:\windows\system32\twinui.pcshell.dll+fadd0|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.544Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.544Z,,,,,,,,,,,,,,,0x1410,1388,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+21ee8|C:\Windows\System32\appresolver.dll+1ef46|C:\windows\system32\twinui.pcshell.dll+1d434|C:\windows\system32\twinui.pcshell.dll+fadd0|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:05.524,{39e4a257-41a0-5f9a-2e36-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},12832,C:\windows\system32\conhost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:05.524
+SourceProcessGUID: {39e4a257-f132-5f8b-1000-000000000700}
+SourceProcessId: 944
+SourceThreadId: 13268
+SourceImage: C:\windows\system32\svchost.exe
+TargetProcessGUID: {39e4a257-41a0-5f9a-2e36-000000000700}
+TargetProcessId: 12832
+TargetImage: C:\windows\system32\conhost.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+310c0|C:\windows\SYSTEM32\psmserviceexthost.dll+30dbf|C:\windows\SYSTEM32\ntdll.dll+6ba5|C:\windows\SYSTEM32\ntdll.dll+67f1|C:\windows\SYSTEM32\ntdll.dll+6650|C:\windows\SYSTEM32\ntdll.dll+3052c|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.544Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.544Z,,,,,,,,,,,,,,,0x2000,13268,C:\windows\system32\svchost.exe,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\SYSTEM32\psmserviceexthost.dll+310c0|C:\windows\SYSTEM32\psmserviceexthost.dll+30dbf|C:\windows\SYSTEM32\ntdll.dll+6ba5|C:\windows\SYSTEM32\ntdll.dll+67f1|C:\windows\SYSTEM32\ntdll.dll+6650|C:\windows\SYSTEM32\ntdll.dll+3052c|C:\windows\SYSTEM32\ntdll.dll+34142|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:05.524,{39e4a257-41a0-5f9a-2e36-000000000700},944,-,{39e4a257-f132-5f8b-1000-000000000700},12832,C:\windows\system32\conhost.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:05.524
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 11428
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-41a0-5f9a-2d36-000000000700}
+TargetProcessId: 13264
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+221c5|C:\Windows\System32\appresolver.dll+1edcc|C:\Windows\System32\appresolver.dll+1ecb7|C:\windows\Explorer.EXE+5b1a7|C:\windows\Explorer.EXE+5b0a4|C:\windows\Explorer.EXE+29a50|C:\windows\System32\windows.storage.dll+16e1c4|C:\windows\System32\windows.storage.dll+16de05|C:\windows\System32\windows.storage.dll+16dce5|C:\windows\System32\shcore.dll+31636|C:\windows\SYSTEM32\ntdll.dll+2f655|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.544Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.544Z,,,,,,,,,,,,,,,0x1000,11428,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+221c5|C:\Windows\System32\appresolver.dll+1edcc|C:\Windows\System32\appresolver.dll+1ecb7|C:\windows\Explorer.EXE+5b1a7|C:\windows\Explorer.EXE+5b0a4|C:\windows\Explorer.EXE+29a50|C:\windows\System32\windows.storage.dll+16e1c4|C:\windows\System32\windows.storage.dll+16de05|C:\windows\System32\windows.storage.dll+16dce5|C:\windows\System32\shcore.dll+31636|C:\windows\SYSTEM32\ntdll.dll+2f655|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:05.524,{39e4a257-41a0-5f9a-2d36-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},13264,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:05.524
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 11428
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-41a0-5f9a-2d36-000000000700}
+TargetProcessId: 13264
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x1400
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+1c4d6|C:\Windows\System32\appresolver.dll+22383|C:\Windows\System32\appresolver.dll+1edcc|C:\Windows\System32\appresolver.dll+1ecb7|C:\windows\Explorer.EXE+5b1a7|C:\windows\Explorer.EXE+5b0a4|C:\windows\Explorer.EXE+29a50|C:\windows\System32\windows.storage.dll+16e1c4|C:\windows\System32\windows.storage.dll+16de05|C:\windows\System32\windows.storage.dll+16dce5|C:\windows\System32\shcore.dll+31636|C:\windows\SYSTEM32\ntdll.dll+2f655|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.544Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.544Z,,,,,,,,,,,,,,,0x1400,11428,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\appresolver.dll+1c4d6|C:\Windows\System32\appresolver.dll+22383|C:\Windows\System32\appresolver.dll+1edcc|C:\Windows\System32\appresolver.dll+1ecb7|C:\windows\Explorer.EXE+5b1a7|C:\windows\Explorer.EXE+5b0a4|C:\windows\Explorer.EXE+29a50|C:\windows\System32\windows.storage.dll+16e1c4|C:\windows\System32\windows.storage.dll+16de05|C:\windows\System32\windows.storage.dll+16dce5|C:\windows\System32\shcore.dll+31636|C:\windows\SYSTEM32\ntdll.dll+2f655|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:05.524,{39e4a257-41a0-5f9a-2d36-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},13264,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-11-02 09:13:05.524
+ProcessGuid: {39e4a257-f1b3-5f8b-a700-000000000700}
+ProcessId: 1072
+Image: C:\windows\Explorer.EXE
+TargetObject: HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\Count\{1NP14R77-02R7-4R5Q-O744-2RO1NR5198O7}\JvaqbjfCbjreFuryy\i1.0\cbjrefuryy.rkr
+Details: Binary Data",13,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.544Z,WORKSTATION5,13,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.544Z,,,,,1072,,,,,,,,,,,,,,2020-11-02 09:13:05.524,,,-,,,,{39e4a257-f1b3-5f8b-a700-000000000700},C:\windows\Explorer.EXE,Binary Data,SetValue,HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\Count\{1NP14R77-02R7-4R5Q-O744-2RO1NR5198O7}\JvaqbjfCbjreFuryy\i1.0\cbjrefuryy.rkr,,,,,,,,,,,,,
+"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-11-02 09:13:05.524
+ProcessGuid: {39e4a257-f1b3-5f8b-a700-000000000700}
+ProcessId: 1072
+Image: C:\windows\Explorer.EXE
+TargetObject: HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\Count\HRZR_PGYFRFFVBA
+Details: Binary Data",13,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.544Z,WORKSTATION5,13,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.544Z,,,,,1072,,,,,,,,,,,,,,2020-11-02 09:13:05.524,,,-,,,,{39e4a257-f1b3-5f8b-a700-000000000700},C:\windows\Explorer.EXE,Binary Data,SetValue,HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\Count\HRZR_PGYFRFFVBA,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:05.524
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 4688
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-41a0-5f9a-2d36-000000000700}
+TargetProcessId: 13264
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\SYSTEM32\TWINAPI.dll+6d4c|C:\windows\system32\twinui.pcshell.dll+20880|C:\windows\system32\twinui.pcshell.dll+20082|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.544Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.544Z,,,,,,,,,,,,,,,0x1000,4688,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\SYSTEM32\TWINAPI.dll+6d4c|C:\windows\system32\twinui.pcshell.dll+20880|C:\windows\system32\twinui.pcshell.dll+20082|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:05.524,{39e4a257-41a0-5f9a-2d36-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},13264,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:05.524
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 4688
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-41a0-5f9a-2d36-000000000700}
+TargetProcessId: 13264
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+783a3|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.544Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.544Z,,,,,,,,,,,,,,,0x2000,4688,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+783a3|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:05.524,{39e4a257-41a0-5f9a-2d36-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},13264,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:05.540
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 4688
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-f247-5f8b-d300-000000000700}
+TargetProcessId: 4368
+TargetImage: C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\system32\twinui.dll+785b2|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.545Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.545Z,,,,,,,,,,,,,,,0x2000,4688,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\system32\twinui.dll+785b2|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:05.540,{39e4a257-f247-5f8b-d300-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},4368,C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:05.540
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 4688
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-41a0-5f9a-2d36-000000000700}
+TargetProcessId: 13264
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\system32\twinui.dll+785b2|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.545Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.545Z,,,,,,,,,,,,,,,0x2000,4688,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\system32\twinui.dll+785b2|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:05.540,{39e4a257-41a0-5f9a-2d36-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},13264,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:05.540
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 4688
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-cd82-5f9f-f949-000000000700}
+TargetProcessId: 10668
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\system32\twinui.dll+785b2|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.545Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.545Z,,,,,,,,,,,,,,,0x2000,4688,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\system32\twinui.dll+785b2|C:\windows\system32\twinui.dll+1780b|C:\windows\system32\twinui.dll+1734c|C:\windows\system32\twinui.dll+68f7a|C:\windows\system32\twinui.dll+16e09|C:\windows\system32\twinui.dll+16f4b|C:\windows\system32\twinui.dll+16ecd|C:\windows\System32\USER32.dll+15c1d|C:\windows\System32\USER32.dll+15612|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+45f0|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+41b9|C:\Windows\System32\windows.immersiveshell.serviceprovider.dll+3e4f|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:05.540,{39e4a257-cd82-5f9f-f949-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},10668,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:05.540
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 7496
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-41a0-5f9a-2d36-000000000700}
+TargetProcessId: 13264
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\System32\NPSMDesktopProvider.dll+1dbfa|C:\windows\System32\NPSMDesktopProvider.dll+139e2|C:\windows\System32\NPSMDesktopProvider.dll+1415b|C:\windows\System32\shcore.dll+c540|C:\windows\System32\shcore.dll+c1c8|C:\windows\System32\shcore.dll+ac61|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.545Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.545Z,,,,,,,,,,,,,,,0x1000,7496,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\System32\NPSMDesktopProvider.dll+1dbfa|C:\windows\System32\NPSMDesktopProvider.dll+139e2|C:\windows\System32\NPSMDesktopProvider.dll+1415b|C:\windows\System32\shcore.dll+c540|C:\windows\System32\shcore.dll+c1c8|C:\windows\System32\shcore.dll+ac61|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:05.540,{39e4a257-41a0-5f9a-2d36-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},13264,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:05.540
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 2480
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-41a0-5f9a-2d36-000000000700}
+TargetProcessId: 13264
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x1000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\TaskFlowDataEngine.dll+cf160|C:\Windows\System32\TaskFlowDataEngine.dll+9827b|C:\Windows\System32\TaskFlowDataEngine.dll+978ff|C:\Windows\System32\TaskFlowDataEngine.dll+973f9|C:\Windows\System32\TaskFlowDataEngine.dll+96e25|C:\Windows\System32\TaskFlowDataEngine.dll+94c85|C:\Windows\System32\TaskFlowDataEngine.dll+93658|C:\Windows\System32\TaskFlowDataEngine.dll+9dfb1|C:\windows\System32\shcore.dll+c540|C:\windows\System32\shcore.dll+c1c8|C:\windows\System32\shcore.dll+ac61|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.552Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.552Z,,,,,,,,,,,,,,,0x1000,2480,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\Windows\System32\TaskFlowDataEngine.dll+cf160|C:\Windows\System32\TaskFlowDataEngine.dll+9827b|C:\Windows\System32\TaskFlowDataEngine.dll+978ff|C:\Windows\System32\TaskFlowDataEngine.dll+973f9|C:\Windows\System32\TaskFlowDataEngine.dll+96e25|C:\Windows\System32\TaskFlowDataEngine.dll+94c85|C:\Windows\System32\TaskFlowDataEngine.dll+93658|C:\Windows\System32\TaskFlowDataEngine.dll+9dfb1|C:\windows\System32\shcore.dll+c540|C:\windows\System32\shcore.dll+c1c8|C:\windows\System32\shcore.dll+ac61|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:05.540,{39e4a257-41a0-5f9a-2d36-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},13264,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-11-02 09:13:05.555
+ProcessGuid: {39e4a257-f1b3-5f8b-a700-000000000700}
+ProcessId: 1072
+Image: C:\windows\Explorer.EXE
+TargetObject: HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\ActivityDataModel\ReaderRevisionInfo\A972977C-95EC-9F21-DCC4-595CA3A0E033
+Details: Binary Data",13,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.557Z,WORKSTATION5,13,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.557Z,,,,,1072,,,,,,,,,,,,,,2020-11-02 09:13:05.555,,,-,,,,{39e4a257-f1b3-5f8b-a700-000000000700},C:\windows\Explorer.EXE,Binary Data,SetValue,HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\ActivityDataModel\ReaderRevisionInfo\A972977C-95EC-9F21-DCC4-595CA3A0E033,,,,,,,,,,,,,
+"Registry value set:
+RuleName: -
+EventType: SetValue
+UtcTime: 2020-11-02 09:13:05.555
+ProcessGuid: {39e4a257-f1b3-5f8b-a700-000000000700}
+ProcessId: 1072
+Image: C:\windows\Explorer.EXE
+TargetObject: HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\ActivityDataModel\ReaderRevisionInfo\A972977C-95EC-9F21-DCC4-595CA3A0E033
+Details: Binary Data",13,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.559Z,WORKSTATION5,13,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.559Z,,,,,1072,,,,,,,,,,,,,,2020-11-02 09:13:05.555,,,-,,,,{39e4a257-f1b3-5f8b-a700-000000000700},C:\windows\Explorer.EXE,Binary Data,SetValue,HKU\S-1-5-21-3940915590-64593676-1414006259-500\Software\Microsoft\Windows\CurrentVersion\ActivityDataModel\ReaderRevisionInfo\A972977C-95EC-9F21-DCC4-595CA3A0E033,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:05.649
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 5388
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-f247-5f8b-d300-000000000700}
+TargetProcessId: 4368
+TargetImage: C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\SYSTEM32\ntdll.dll+30729|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.650Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.650Z,,,,,,,,,,,,,,,0x2000,5388,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\SYSTEM32\ntdll.dll+30729|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:05.649,{39e4a257-f247-5f8b-d300-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},4368,C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:05.649
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 5388
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-41a0-5f9a-2d36-000000000700}
+TargetProcessId: 13264
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\SYSTEM32\ntdll.dll+30729|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.650Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.650Z,,,,,,,,,,,,,,,0x2000,5388,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\SYSTEM32\ntdll.dll+30729|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:05.649,{39e4a257-41a0-5f9a-2d36-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},13264,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,
+"Process accessed:
+RuleName: -
+UtcTime: 2020-11-02 09:13:05.649
+SourceProcessGUID: {39e4a257-f1b3-5f8b-a700-000000000700}
+SourceProcessId: 1072
+SourceThreadId: 5388
+SourceImage: C:\windows\Explorer.EXE
+TargetProcessGUID: {39e4a257-cd82-5f9f-f949-000000000700}
+TargetProcessId: 10668
+TargetImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+GrantedAccess: 0x2000
+CallTrace: C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\SYSTEM32\ntdll.dll+30729|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1",10,Microsoft-Windows-Sysmon,2020-11-02T04:13:05.650Z,WORKSTATION5,10,4,0x8000000000000000,Microsoft-Windows-Sysmon/Operational,{5770385f-c22a-43e0-bf4c-06f5698ffbd9},2020-11-02T04:13:05.650Z,,,,,,,,,,,,,,,0x2000,5388,C:\windows\Explorer.EXE,C:\windows\SYSTEM32\ntdll.dll+9c584|C:\windows\System32\KERNELBASE.dll+305fe|C:\windows\system32\twinui.dll+72a89|C:\windows\SYSTEM32\ntdll.dll+30729|C:\windows\SYSTEM32\ntdll.dll+345b4|C:\windows\System32\KERNEL32.DLL+17c24|C:\windows\SYSTEM32\ntdll.dll+6cea1,2020-11-02 09:13:05.649,{39e4a257-cd82-5f9f-f949-000000000700},1072,-,{39e4a257-f1b3-5f8b-a700-000000000700},10668,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,,,,,,,,,,,,,,,,,

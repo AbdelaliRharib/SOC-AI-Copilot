@@ -9,16 +9,10 @@ __pycache__/
 data/raw/
 data/ml/raw/
 data/ml/normal/
-data/ml/corpus/
-data/ml/raw/
-data/ml/normal/
-data/ml/corpus/
 data/mitre/enterprise-attack.json
 data/mitre/techniques.json
 data/mitre/faiss.index
 data/mitre/embeddings.npy
-data/models/*.joblib
-data/models/*.json
 data/runs/
 reports/*.pdf
 reports/*.md

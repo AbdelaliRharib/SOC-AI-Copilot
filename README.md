@@ -18,20 +18,30 @@ La validation humaine bloque le téléchargement. Elle ne corrige pas le texte d
 
 ## Installation
 
-Python 3.12 est recommandé.
+Prérequis : Python 3.12, Git, Git LFS et Ollama.
+
+1. Installer Git LFS : [https://git-lfs.com](https://git-lfs.com)
+2. Installer Ollama : [https://ollama.com](https://ollama.com)
+3. Cloner le dépôt, créer l'environnement, puis préparer les données.
 
 ```powershell
+git lfs install
+git clone https://github.com/AbdelaliRharib/SOC-AI-Copilot.git
+cd SOC-AI-Copilot
+git lfs pull
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 python scripts/setup_data.py
 ```
 
-`setup_data.py` télécharge MITRE ATT&CK STIX et les datasets OTRF, prépare les 3 scénarios et construit l'index. Les modèles ML actuels sont gelés : ne pas les réentraîner.
+Les modèles Random Forest et XGBoost, `labels.csv`, `split.json` et le corpus ML sont déjà dans le dépôt. Ne pas les réentraîner. `setup_data.py` télécharge MITRE ATT&CK STIX, prépare les 3 scénarios et construit l'index. Si les modèles sont gelés, il ne lance aucun réentraînement.
+
+Git LFS est obligatoire : le fichier `data/ml/corpus/nextron_win2022_evtx.jsonl` dépasse 100 Mo. Sans `git lfs pull`, ce fichier reste un pointeur et `scripts/evaluate.py` échoue.
 
 ### Ollama (obligatoire)
 
-Ollama n'a pas besoin d'entraînement. Il exécute un modèle déjà entraîné, en local.
+Ollama n'a pas besoin d'entraînement. Il exécute un modèle déjà entraîné, en local. Après installation, dans un terminal séparé :
 
 ```powershell
 ollama pull llama3.2
@@ -41,7 +51,7 @@ ollama serve
 
 Sans Ollama, l'analyse GenAI est refusée. Le résumé extractif ne sert qu'à contrôler les citations du LLM.
 
-Les embeddings RAG passent d'abord par Ollama (`nomic-embed-text`).
+Les embeddings RAG passent d'abord par Ollama (`nomic-embed-text`). Laissez `ollama serve` actif pendant le lancement, les tests et l'évaluation GenAI.
 
 ## Lancement
 
@@ -59,7 +69,7 @@ Terminal 2 :
 streamlit run app/ui/streamlit_app.py
 ```
 
-Ouvrir l'interface Streamlit. Deux parcours d'injection existent :
+Ouvrir `http://127.0.0.1:8501`. Deux parcours d'injection existent :
 
 1. Cliquer **Analyser** sous l'un des trois scénarios.
 2. Ou charger un fichier JSON/JSONL/CSV dans **Charger un fichier JSON / CSV**, puis **Analyser le fichier**.
@@ -165,7 +175,10 @@ Ollama doit tourner sur l'hôte (`host.docker.internal:11434`). Docker reste fac
 
 ## Tests
 
+Ollama doit déjà tourner, avec `nomic-embed-text`, car un test RAG utilise les embeddings.
+
 ```powershell
+.\.venv\Scripts\Activate.ps1
 pytest -q
 ```
 

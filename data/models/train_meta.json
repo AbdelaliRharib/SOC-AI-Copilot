@@ -1,0 +1,9 @@
+{
+  "n_samples": 64,
+  "positifs": 46,
+  "negatifs": 18,
+  "positive_rate": 0.71875,
+  "trained_on": "labels.csv split=train",
+  "rf_class_weight": "balanced",
+  "xgb_scale_pos_weight": 0.391304347826087
+}
